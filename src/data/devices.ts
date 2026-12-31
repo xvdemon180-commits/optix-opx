@@ -6284,5 +6284,234 @@ export const devices: DeviceRecord[] = [
     "variant": "4G",
     "conflicts": []
   }
+,
+
+  {
+    "id": "oneplus-9-pro",
+    "manufacturer": "oneplus",
+    "name": "OnePlus 9 Pro",
+    "releaseYear": 2021,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 888",
+    "gpu": "Adreno 660",
+    "displayInches": 6.7,
+    "resolution": "3216x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 11, OxygenOS",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/global/9-pro/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global 12GB+256GB configuration.",
+    "variant": "Pro",
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-9",
+    "manufacturer": "oneplus",
+    "name": "OnePlus 9",
+    "releaseYear": 2021,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 888",
+    "gpu": "Adreno 660",
+    "displayInches": 6.55,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 11, OxygenOS",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/global/9/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; memory configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-nord-ce-3-lite-5g",
+    "manufacturer": "oneplus",
+    "name": "OnePlus Nord CE 3 Lite 5G",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 695",
+    "gpu": "Adreno 619",
+    "displayInches": 6.72,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, OxygenOS 13.1",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/om/nord-ce-3-lite-5g",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "refreshHz",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://www.oneplus.com/global/nord-ce-3-lite-5g/specs",
+        "type": "official",
+        "fields": [
+          "gpu",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Oman/global 5G version.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "xiaomi-mi-11",
+    "manufacturer": "xiaomi",
+    "name": "Xiaomi Mi 11",
+    "releaseYear": 2021,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 888",
+    "gpu": "Adreno 660",
+    "displayInches": 6.81,
+    "resolution": "3200x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4600,
+    "osAtLaunch": "Android 11, MIUI 12.5",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/mi-11/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global 8GB RAM configuration.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "redmi-note-10-pro",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 10 Pro",
+    "releaseYear": 2021,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 732G",
+    "gpu": "Adreno 618",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5020,
+    "osAtLaunch": "Android 11, MIUI 12.5",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/redmi-note-10-pro/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; memory configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "poco-f4",
+    "manufacturer": "poco",
+    "name": "POCO F4",
+    "releaseYear": 2022,
+    "category": "performance",
+    "processor": "Qualcomm Snapdragon 870",
+    "gpu": "Adreno 650",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": null,
+    "osAtLaunch": "Android 12, MIUI 13 for POCO",
+    "sources": [
+      {
+        "url": "https://www.mi.com/ae-en/product/poco-f4/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "UAE official specifications. Battery capacity left unknown in this record.",
+    "variant": null,
+    "conflicts": []
+  }
 
 ];
