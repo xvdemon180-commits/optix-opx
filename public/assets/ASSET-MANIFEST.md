@@ -29,9 +29,16 @@ The following entries are exact model matches from the referenced product pages.
 | huawei-pura-70 | HUAWEI CDN | https://consumer.huawei.com/mx/offer/telefonos/pura-70-buy/ |
 | infinix-gt-20-pro | Infinix CDN | https://id.infinixmobility.com/shop/792 |
 | tecno-camon-30 | MobileCity product CDN | https://mobilecity.vn/dien-thoai/tecno-camon-30-4g-helio-g99-ultimate.html |
+| google-pixel-7a | iMobily product CDN | https://www.imobily.eu/google-pixel-7a-8gb-128gb-sea-29767.html |
+| samsung-galaxy-a15-5g | Connected Devices product CDN | https://connecteddevices.co.za/products/samsung-galaxy-a15-5g-128gb-dual-sim-blue-special-import-copy |
+| samsung-galaxy-a25-5g | Virgin Megastore product CDN | https://www.virginmegastore.ae/en/electronics-accessories/mobiles-accessories/mobile-phones/smartphones/samsung-galaxy-a25-5g-smartphone-6gb-128gb-dual-sim---light-blue/p/333482 |
+| samsung-galaxy-a35-5g | Technodom product CDN | https://www.technodom.kz/p/smartfon-samsung-galaxy-a35-5g-128gbawesome-navy-279419 |
+| samsung-galaxy-s23 | Retailer CDN | https://www.gsmarena.com/samsung_galaxy_s23-12082.php |
+| samsung-galaxy-s24-ultra | Joojea product CDN | https://www.joojea.com/galaxy-s24-ultra/7214-galaxy-s24-ultra-256gb-grigio-8806095414485 |
+| apple-iphone-15 | Dateks product CDN | https://www.dateks.lv/cenas/viedtalruni/1385684-apple-iphone-15-128gb-blue |
 
 ## Remaining models
-The other 35 catalog entries intentionally display a designed fallback and the label PHOTO PENDING. No image is reused across different phone models, and no generic device illustration is presented as a specific model.
+The remaining 28 catalog entries intentionally display a designed fallback and the label PHOTO PENDING. No image is reused across different phone models, and no generic device illustration is presented as a specific model.
 
 ## Game artwork
 Free Fire and Free Fire MAX logos are currently hotlinked from a third-party hosted Garena event asset path. They are not bundled locally and may fail if the host changes or blocks requests. Replace with approved, locally hosted artwork before public launch.
