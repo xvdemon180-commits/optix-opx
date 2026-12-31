@@ -3494,5 +3494,277 @@ export const devices: DeviceRecord[] = [
     "variant": "MEA",
     "conflicts": []
   }
+,
+
+  {
+    "id": "samsung-galaxy-a56-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A56 5G",
+    "releaseYear": 2025,
+    "category": "midrange",
+    "processor": "Samsung Exynos 1580",
+    "gpu": null,
+    "displayInches": 6.7,
+    "resolution": "2340x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 15, One UI 7",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a56-5g-awesome-graphite-128gb-sm-a566bzkvmda/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://www.samsung.com/uk/support/mobile-devices/what-are-the-features-of-the-galaxy-a56-5g-a36-5g-and-a26-5g/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "RAM options vary by market; regional listings may differ.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a36-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A36 5G",
+    "releaseYear": 2025,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 6 Gen 3",
+    "gpu": null,
+    "displayInches": 6.7,
+    "resolution": "2340x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 15, One UI 7",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a36-5g-awesome-black-128gb-sm-a366bzkpmea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://www.samsung.com/uk/support/mobile-devices/what-are-the-features-of-the-galaxy-a56-5g-a36-5g-and-a26-5g/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "RAM options vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "oppo-find-x8",
+    "manufacturer": "oppo",
+    "name": "OPPO Find X8",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "MediaTek Dimensity 9400",
+    "gpu": null,
+    "displayInches": 6.59,
+    "resolution": "2760x1256",
+    "refreshHz": 120,
+    "ramGb": [
+      12,
+      16
+    ],
+    "batteryMah": null,
+    "osAtLaunch": "Android 15, ColorOS 15",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-find-x/find-x8/specs/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global CPH2651 model. Battery left unknown in this entry.",
+    "variant": "CPH2651",
+    "conflicts": []
+  },
+  {
+    "id": "oppo-find-x8-pro",
+    "manufacturer": "oppo",
+    "name": "OPPO Find X8 Pro",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "MediaTek Dimensity 9400",
+    "gpu": null,
+    "displayInches": 6.78,
+    "resolution": "2780x1264",
+    "refreshHz": 120,
+    "ramGb": [
+      16
+    ],
+    "batteryMah": null,
+    "osAtLaunch": "Android 15, ColorOS 15",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-find-x/find-x8-pro/specs/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global CPH2659 model. Battery capacity not populated from the cited page.",
+    "variant": "CPH2659",
+    "conflicts": []
+  },
+  {
+    "id": "vivo-x200",
+    "manufacturer": "vivo",
+    "name": "vivo X200",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "MediaTek Dimensity 9400",
+    "gpu": null,
+    "displayInches": 6.67,
+    "resolution": "2800x1260",
+    "refreshHz": 120,
+    "ramGb": [
+      12,
+      16
+    ],
+    "batteryMah": 5800,
+    "osAtLaunch": "Android 15, Funtouch OS 15",
+    "sources": [
+      {
+        "url": "https://www.vivo.com/en/products/param/x200",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Overseas version; configurations vary by market.",
+    "variant": "Global / overseas",
+    "conflicts": []
+  },
+  {
+    "id": "vivo-x200-pro",
+    "manufacturer": "vivo",
+    "name": "vivo X200 Pro",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "MediaTek Dimensity 9400",
+    "gpu": null,
+    "displayInches": 6.78,
+    "resolution": "2800x1260",
+    "refreshHz": 120,
+    "ramGb": [
+      16
+    ],
+    "batteryMah": 6000,
+    "osAtLaunch": "Android 15, Funtouch OS 15",
+    "sources": [
+      {
+        "url": "https://www.vivo.com/en/products/param/x200-pro",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Overseas version excluding specified regional exceptions.",
+    "variant": "Global / overseas",
+    "conflicts": []
+  },
+  {
+    "id": "honor-magic-v3",
+    "manufacturer": "honor",
+    "name": "HONOR Magic V3",
+    "releaseYear": 2024,
+    "category": "foldable",
+    "processor": "Qualcomm Snapdragon 8 Gen 3",
+    "gpu": "Adreno 750",
+    "displayInches": 7.92,
+    "resolution": "2344x2156",
+    "refreshHz": null,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": null,
+    "osAtLaunch": "Android 14, MagicOS 8.0.1",
+    "sources": [
+      {
+        "url": "https://www.honor.com/mea/phones/honor-magic-v3/spec/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://www.honor.com/global/phones/honor-magic-v3/spec/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Foldable: display fields refer to the inner display; outer display is 6.43 inches at 2376x1060. Refresh rate and battery are left unknown.",
+    "variant": "Global / MEA",
+    "conflicts": []
+  }
 
 ];
