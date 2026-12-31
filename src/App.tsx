@@ -58,7 +58,15 @@ export default function App() {
     "oneplus-12":"https://www.techbros.ae/cdn/shop/files/12-black.png?v=1773309037&width=1214",
     "realme-12-pro-plus-5g":"https://www.kaizer.gr/image/cache/catalog/proionta/kinhta-thlefona/realme/12%20PRO%20PLUS%205G/xlarge_20241023133154_realme_12_pro_5g_dual_sim_12gb_512gb_submarine_blue-1000x1000h.jpeg",
     "huawei-pura-70":"https://shop-cdncname.huawei.com/mx/uomcdn/MXHW/pms/202405/gbom/6942103123924/800_800_D8BD2686D79A2CB4D72B0E9662C973CCmp.png",
-    "tecno-camon-30":"https://cdn.mobilecity.vn/mobilecity-vn/images/2024/04/tecno-camon-30-4g-nau.jpg.webp"  };
+    "tecno-camon-30":"https://cdn.mobilecity.vn/mobilecity-vn/images/2024/04/tecno-camon-30-4g-nau.jpg.webp"  ,
+    "samsung-galaxy-a15-5g":"https://connecteddevices.co.za/cdn/shop/files/SamsungGalaxyA15_5G_-Blue_5000x_88b1a8e4-f43d-41dc-adde-a8d069e65187_1024x1024.jpg?v=1716885883",
+    "apple-iphone-15":"https://www.dateks.lv/images/pic/2400/2400/039/2251.jpg",
+    "samsung-galaxy-s24-ultra":"https://www.joojea.com/30281-home_default/galaxy-s24-ultra-256gb-grigio.jpg",
+    "samsung-galaxy-s23":"https://d1eh9yux7w8iql.cloudfront.net/product_images/1538429_d7355a31-7bcf-42dc-bbd1-ac7c276c015c.jpg",
+    "samsung-galaxy-a35-5g":"https://api.technodom.kz/f3/api/v1/images/800/800/smartfon_samsung_galaxy_a35_5g_128gbawesome_navy_279419_1.jpg",
+    "samsung-galaxy-a25-5g":"https://www.virginmegastore.ae/medias/333482-main.jpg?context=bWFzdGVyfHJvb3R8ODIwOTV8aW1hZ2UvanBlZ3xoMTkvaGFlLzEwNDcwNDY1NjAxNTY2LzMzMzQ4Ml9fbWFpbi5qcGd8MmFjMGI2MjgxNzM4ODhmZDNlMWVhZTc3NDk0YThiYzUzOTA4ZDQ0MDRiMjZjOTc3ZDNlZmNhYmVkMjQ1ZDQ0OA",
+    "google-pixel-7a":"https://www.imobily.eu/image/cache/catalog/Google/Pixel7a/Sea/1-800x800.jpg"
+  };
   const deviceImageSources: Record<string,string> = {
     "apple-iphone-13":"https://www.bestbuy.ca/fr-ca/produit/iphone-13-de-128-go-d-apple-offert-par-fido-bleu-financement-mensuel/15727229",
     "asus-rog-phone-8":"https://shop.villman.com/products/asus-rog-phone-8-12gb-256gb-phantom-black-pp",
@@ -75,7 +83,15 @@ export default function App() {
     "oneplus-12":"https://www.techbros.ae/products/oneplus-12-china-global-version",
     "realme-12-pro-plus-5g":"https://www.kaizer.gr/realme-12-pro-plus-5g-12gb-512gb-submarine-blue-eu",
     "huawei-pura-70":"https://consumer.huawei.com/mx/offer/telefonos/pura-70-buy/",
-    "tecno-camon-30":"https://mobilecity.vn/dien-thoai/tecno-camon-30-4g-helio-g99-ultimate.html"  };
+    "tecno-camon-30":"https://mobilecity.vn/dien-thoai/tecno-camon-30-4g-helio-g99-ultimate.html"  ,
+    "samsung-galaxy-a15-5g":"https://connecteddevices.co.za/products/samsung-galaxy-a15-5g-128gb-dual-sim-blue-special-import-copy",
+    "apple-iphone-15":"https://www.dateks.lv/cenas/viedtalruni/1385684-apple-iphone-15-128gb-blue",
+    "samsung-galaxy-s24-ultra":"https://www.joojea.com/galaxy-s24-ultra/7214-galaxy-s24-ultra-256gb-grigio-8806095414485",
+    "samsung-galaxy-s23":"https://www.gsmarena.com/samsung_galaxy_s23-12082.php",
+    "samsung-galaxy-a35-5g":"https://www.technodom.kz/p/smartfon-samsung-galaxy-a35-5g-128gbawesome-navy-279419",
+    "samsung-galaxy-a25-5g":"https://www.virginmegastore.ae/en/electronics-accessories/mobiles-accessories/mobile-phones/smartphones/samsung-galaxy-a25-5g-smartphone-6gb-128gb-dual-sim---light-blue/p/333482",
+    "google-pixel-7a":"https://www.imobily.eu/google-pixel-7a-8gb-128gb-sea-29767.html"
+  };
   const manufacturerNames: Record<string,string> = { apple:"Apple",google:"Google",asus:"ASUS",samsung:"Samsung",motorola:"Motorola",xiaomi:"Xiaomi",redmi:"Redmi",poco:"POCO",oneplus:"OnePlus",oppo:"OPPO",realme:"realme",vivo:"vivo",huawei:"HUAWEI",honor:"HONOR",infinix:"Infinix",tecno:"TECNO" };
   const manufacturerMarks: Record<string,string> = { apple:"●",google:"G",asus:"A",samsung:"S",motorola:"M",xiaomi:"mi",redmi:"R",poco:"PO",oneplus:"1+",oppo:"O",realme:"r",vivo:"v",huawei:"H",honor:"H",infinix:"i",tecno:"T" };
     const manufacturers = [...new Set(devices.map(device=>device.manufacturer))].sort((a,b)=>(manufacturerNames[a]||a).localeCompare(manufacturerNames[b]||b));
