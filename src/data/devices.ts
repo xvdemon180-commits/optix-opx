@@ -10678,5 +10678,271 @@ export const devices: DeviceRecord[] = [
     "variant": null,
     "conflicts": []
   }
+,
+
+  {
+    "id": "apple-iphone-6s",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 6s",
+    "releaseYear": 2015,
+    "category": "legacy",
+    "processor": "Apple A9",
+    "gpu": null,
+    "displayInches": 4.7,
+    "resolution": "1334x750",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 9",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-us/111952",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM or battery capacity in the technical specifications.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-6s-plus",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 6s Plus",
+    "releaseYear": 2015,
+    "category": "legacy",
+    "processor": "Apple A9",
+    "gpu": null,
+    "displayInches": 5.5,
+    "resolution": "1920x1080",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 9",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-ie/111996",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM or battery capacity in the technical specifications.",
+    "variant": "Plus",
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-2",
+    "manufacturer": "google",
+    "name": "Google Pixel 2",
+    "releaseYear": 2017,
+    "category": "legacy",
+    "processor": "Qualcomm Snapdragon 835",
+    "gpu": "Adreno 540",
+    "displayInches": 5,
+    "resolution": "1920x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 2700,
+    "osAtLaunch": "Android 8.0",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/16043605?hl=en",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google official Pixel hardware table; typical battery capacity.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-2-xl",
+    "manufacturer": "google",
+    "name": "Google Pixel 2 XL",
+    "releaseYear": 2017,
+    "category": "legacy",
+    "processor": "Qualcomm Snapdragon 835",
+    "gpu": "Adreno 540",
+    "displayInches": 6,
+    "resolution": "2880x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 3520,
+    "osAtLaunch": "Android 8.0",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/16043605?hl=en",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google official Pixel hardware table; typical battery capacity.",
+    "variant": "XL",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s9",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S9",
+    "releaseYear": 2018,
+    "category": "legacy",
+    "processor": "Samsung Exynos 9810",
+    "gpu": "Mali-G72 MP18",
+    "displayInches": 5.8,
+    "resolution": "2960x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 3000,
+    "osAtLaunch": "Android 8, Samsung Experience",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/media-assets/galaxy_s9?tab=specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Exynos regional variant; chipset differs in some markets.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s8",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S8",
+    "releaseYear": 2017,
+    "category": "legacy",
+    "processor": "Samsung Exynos 8895",
+    "gpu": "Mali-G71 MP20",
+    "displayInches": 5.8,
+    "resolution": "2960x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 3000,
+    "osAtLaunch": "Android 7.0",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/us/galaxy-s8-galaxy-s8-unlocked-samsung-pre-orders-begin-u-s/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Exynos regional variant; processor differs by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "redmi-6a",
+    "manufacturer": "redmi",
+    "name": "Redmi 6A",
+    "releaseYear": 2018,
+    "category": "legacy",
+    "processor": "MediaTek Helio A22",
+    "gpu": "PowerVR GE8320",
+    "displayInches": 5.45,
+    "resolution": "1440x720",
+    "refreshHz": 60,
+    "ramGb": [
+      2
+    ],
+    "batteryMah": 3000,
+    "osAtLaunch": "Android 8.1, MIUI 9",
+    "sources": [
+      {
+        "url": "https://www.mi.com/uk/redmi-6a/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global/UK model; 2GB+16GB configuration.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "redmi-note-6-pro",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 6 Pro",
+    "releaseYear": 2018,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 636",
+    "gpu": "Adreno 509",
+    "displayInches": 6.26,
+    "resolution": "2280x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      4,
+      6
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 8.1, MIUI 10",
+    "sources": [
+      {
+        "url": "https://www.mi.com/in/redmi-note-6-pro/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "India/global model; RAM variants vary by market.",
+    "variant": "Pro",
+    "conflicts": []
+  }
 
 ];
