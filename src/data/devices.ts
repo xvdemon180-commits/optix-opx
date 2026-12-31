@@ -5444,5 +5444,237 @@ export const devices: DeviceRecord[] = [
     "variant": null,
     "conflicts": []
   }
+,
+
+  {
+    "id": "apple-iphone-xr",
+    "manufacturer": "apple",
+    "name": "Apple iPhone XR",
+    "releaseYear": 2018,
+    "category": "legacy",
+    "processor": "Apple A12 Bionic",
+    "gpu": null,
+    "displayInches": 6.1,
+    "resolution": "1792x828",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 12",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-us/111868",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM or battery capacity in this technical specification page.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-xs",
+    "manufacturer": "apple",
+    "name": "Apple iPhone XS",
+    "releaseYear": 2018,
+    "category": "legacy",
+    "processor": "Apple A12 Bionic",
+    "gpu": null,
+    "displayInches": 5.8,
+    "resolution": "2436x1125",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 12",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-al/111881",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM or battery capacity in this technical specification page.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-12-mini",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 12 mini",
+    "releaseYear": 2020,
+    "category": "flagship",
+    "processor": "Apple A14 Bionic",
+    "gpu": null,
+    "displayInches": 5.4,
+    "resolution": "2340x1080",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 14",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-ae/111877",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM or battery capacity in this technical specification page.",
+    "variant": "mini",
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-13-mini",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 13 mini",
+    "releaseYear": 2021,
+    "category": "flagship",
+    "processor": "Apple A15 Bionic",
+    "gpu": null,
+    "displayInches": 5.4,
+    "resolution": "2340x1080",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 15",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-asia/111873",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM or battery capacity in this technical specification page.",
+    "variant": "mini",
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-6",
+    "manufacturer": "google",
+    "name": "Google Pixel 6",
+    "releaseYear": 2021,
+    "category": "flagship",
+    "processor": "Google Tensor",
+    "gpu": null,
+    "displayInches": 6.4,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4614,
+    "osAtLaunch": "Android 12",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/7158570?hl=ar-TN",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "processor",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google typical battery capacity; GPU model not stated in cited official specs.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-6-pro",
+    "manufacturer": "google",
+    "name": "Google Pixel 6 Pro",
+    "releaseYear": 2021,
+    "category": "flagship",
+    "processor": "Google Tensor",
+    "gpu": null,
+    "displayInches": 6.7,
+    "resolution": "3120x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5003,
+    "osAtLaunch": "Android 12",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/7158570?hl=ar-IL",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "processor",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google typical battery capacity; GPU model not stated in cited official specs.",
+    "variant": "Pro",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s22-ultra",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S22 Ultra",
+    "releaseYear": 2022,
+    "category": "flagship",
+    "processor": "Samsung Exynos 2200",
+    "gpu": "Samsung Xclipse 920",
+    "displayInches": 6.8,
+    "resolution": "3088x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 12, One UI 4.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/support/mobile-devices/enjoy-the-epic-standard-of-smartphone-experiences-with-the-galaxy-s22-series/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Regional chipset may differ; this record represents Exynos variant. S22 Ultra series display is 6.8-inch QHD+.",
+    "variant": "Exynos regional variant",
+    "conflicts": []
+  }
 
 ];
