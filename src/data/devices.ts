@@ -4779,5 +4779,230 @@ export const devices: DeviceRecord[] = [
     "variant": "128GB",
     "conflicts": []
   }
+,
+
+  {
+    "id": "redmi-note-12-pro-5g",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 12 Pro 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 1080",
+    "gpu": "Mali-G68",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 12, MIUI 13",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/redmi-note-12-pro-5g/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; RAM/storage options vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "redmi-note-12-5g",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 12 5G",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 4 Gen 1",
+    "gpu": "Adreno 619",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      4,
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 12, MIUI 14",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/redmi-note-12-5g/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; configurations vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "poco-x5-pro-5g",
+    "manufacturer": "poco",
+    "name": "POCO X5 Pro 5G",
+    "releaseYear": 2023,
+    "category": "performance",
+    "processor": "Qualcomm Snapdragon 778G",
+    "gpu": "Adreno 642L",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 12, MIUI 14 for POCO",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/poco-x5-pro-5g/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; memory configurations vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "poco-f6-pro",
+    "manufacturer": "poco",
+    "name": "POCO F6 Pro",
+    "releaseYear": 2024,
+    "category": "performance",
+    "processor": "Qualcomm Snapdragon 8 Gen 2",
+    "gpu": "Adreno GPU",
+    "displayInches": 6.67,
+    "resolution": "3200x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      12,
+      16
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14, Xiaomi HyperOS",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/poco-f6-pro/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; listed memory variants include 12GB and 16GB.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "honor-x8b",
+    "manufacturer": "honor",
+    "name": "HONOR X8b",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 680",
+    "gpu": "Adreno 610",
+    "displayInches": 6.7,
+    "resolution": "2412x1080",
+    "refreshHz": null,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 13, MagicOS 7.2",
+    "sources": [
+      {
+        "url": "https://www.honor.com/global/phones/honor-x8b/spec/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; refresh rate left unknown in this source record.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "honor-90",
+    "manufacturer": "honor",
+    "name": "HONOR 90",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 7 Gen 1 Accelerated Edition",
+    "gpu": "Adreno 644",
+    "displayInches": 6.7,
+    "resolution": "2664x1200",
+    "refreshHz": null,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": null,
+    "osAtLaunch": "Android 13, MagicOS 7.1",
+    "sources": [
+      {
+        "url": "https://www.honor.com/global/phones/honor-90/spec/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; refresh rate and battery capacity left unknown in this record.",
+    "variant": null,
+    "conflicts": []
+  }
 
 ];
