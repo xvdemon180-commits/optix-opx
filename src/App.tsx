@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { ArrowUpLeft, ArrowRight, ChevronDown, Crosshair, Gamepad2, Gauge, Menu, Moon, Search, ShieldCheck, Smartphone, Sparkles, Target, X, Zap } from "lucide-react";
+import { ArrowUpLeft, ArrowRight, ChevronDown, Crosshair, Gamepad2, Gauge, Menu, Moon, Search, ShieldCheck, Smartphone, Target, X, Zap } from "lucide-react";
 
 type Lang = "ar" | "en";
 type Game = "ff" | "ffmax";
