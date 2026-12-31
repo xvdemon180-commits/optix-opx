@@ -9038,5 +9038,221 @@ export const devices: DeviceRecord[] = [
     "variant": "Oman",
     "conflicts": []
   }
+,
+
+  {
+    "id": "redmi-note-10s",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 10S",
+    "releaseYear": 2021,
+    "category": "midrange",
+    "processor": "MediaTek Helio G95",
+    "gpu": "ARM Mali-G76 MC4",
+    "displayInches": 6.43,
+    "resolution": "2400x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11, MIUI 12.5",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/redmi-note-10s/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; RAM options vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "poco-x3-nfc",
+    "manufacturer": "poco",
+    "name": "POCO X3 NFC",
+    "releaseYear": 2020,
+    "category": "performance",
+    "processor": "Qualcomm Snapdragon 732G",
+    "gpu": "Adreno 618",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6
+    ],
+    "batteryMah": 5160,
+    "osAtLaunch": "Android 10, MIUI 12 for POCO",
+    "sources": [
+      {
+        "url": "https://www.mi.com/pk/poco-x3-nfc/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global POCO X3 NFC model.",
+    "variant": "NFC",
+    "conflicts": []
+  },
+  {
+    "id": "oppo-a96",
+    "manufacturer": "oppo",
+    "name": "OPPO A96",
+    "releaseYear": 2022,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 680",
+    "gpu": "Adreno 610",
+    "displayInches": 6.59,
+    "resolution": "2412x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11, ColorOS 11.1",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-a/a96/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global CPH2333 model.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "honor-magic5-pro",
+    "manufacturer": "honor",
+    "name": "HONOR Magic5 Pro",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 2",
+    "gpu": "Adreno 740",
+    "displayInches": 6.81,
+    "resolution": "2848x1312",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5100,
+    "osAtLaunch": "Android 13, MagicOS 7.1",
+    "sources": [
+      {
+        "url": "https://www.honor.com/ae-en/phones/honor-magic5-pro/spec/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "MEA model; verify memory and battery capacity for exact country SKU.",
+    "variant": "Pro",
+    "conflicts": []
+  },
+  {
+    "id": "honor-magic5-lite",
+    "manufacturer": "honor",
+    "name": "HONOR Magic5 Lite",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 695",
+    "gpu": "Adreno 619",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6
+    ],
+    "batteryMah": 5100,
+    "osAtLaunch": "Android 12, MagicUI 6.1",
+    "sources": [
+      {
+        "url": "https://www.honor.com/uk/phones/honor-magic5-lite/spec/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "UK/global Magic5 Lite specification.",
+    "variant": "Lite",
+    "conflicts": []
+  },
+  {
+    "id": "huawei-p40-pro",
+    "manufacturer": "huawei",
+    "name": "HUAWEI P40 Pro",
+    "releaseYear": 2020,
+    "category": "flagship",
+    "processor": "Huawei Kirin 990 5G",
+    "gpu": "ARM Mali-G76 MP16",
+    "displayInches": 6.58,
+    "resolution": "2640x1200",
+    "refreshHz": 90,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4200,
+    "osAtLaunch": "Android 10, EMUI 10.1",
+    "sources": [
+      {
+        "url": "https://consumer.huawei.com/ae-en/community/details/topicId-101005/",
+        "type": "secondary",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Specs transcribed from a Huawei Community post; awaiting confirmation against an official product specification page. Google Mobile Services are not included in the standard regional software package.",
+    "variant": "Pro",
+    "conflicts": []
+  }
 
 ];
