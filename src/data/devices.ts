@@ -4630,5 +4630,154 @@ export const devices: DeviceRecord[] = [
     "variant": "Oman 4G",
     "conflicts": []
   }
+,
+
+  {
+    "id": "nokia-g42-5g",
+    "manufacturer": "nokia",
+    "name": "Nokia G42 5G",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 480+ 5G",
+    "gpu": "Adreno 619",
+    "displayInches": 6.56,
+    "resolution": "1612x720",
+    "refreshHz": 90,
+    "ramGb": [
+      4,
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13",
+    "sources": [
+      {
+        "url": "https://www.hmd.com/en_int/nokia-g-42/specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "processor",
+          "gpu",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://www.hmd.com/en_sa/nokia-g-42/specs",
+        "type": "official",
+        "fields": [
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "RAM and storage combinations vary by region; HMD lists several configurations.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "nokia-x30-5g",
+    "manufacturer": "nokia",
+    "name": "Nokia X30 5G",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 695 5G",
+    "gpu": "Adreno 619",
+    "displayInches": 6.43,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4200,
+    "osAtLaunch": "Android 12",
+    "sources": [
+      {
+        "url": "https://www.hmd.com/en_int/nokia-x-30/specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "processor",
+          "gpu",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "HMD official specification page. RAM is the listed 8GB configuration.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a16-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A16 5G",
+    "releaseYear": 2024,
+    "category": "budget",
+    "processor": null,
+    "gpu": null,
+    "displayInches": 6.7,
+    "resolution": "2340x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      4,
+      8
+    ],
+    "batteryMah": null,
+    "osAtLaunch": "Android 14, One UI 6.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a16-5g-blue-black-128gb-sm-a166ezkdmea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Processor left unknown because chipset differs by regional version; this Gulf listing confirms a 4GB configuration.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "sony-xperia-5-v",
+    "manufacturer": "sony",
+    "name": "Sony Xperia 5 V",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 2",
+    "gpu": "Adreno 740",
+    "displayInches": 6.1,
+    "resolution": "2520x1080",
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "Android 13",
+    "sources": [
+      {
+        "url": "https://www.sony.co.uk/electronics/support/mobile-phones-tablets-mobile-phones/xperia-5-v-128gb/specifications",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Sony official support page confirms display specifications; RAM and battery left unknown.",
+    "variant": "128GB",
+    "conflicts": []
+  }
 
 ];
