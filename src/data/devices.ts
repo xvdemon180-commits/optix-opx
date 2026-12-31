@@ -9719,5 +9719,291 @@ export const devices: DeviceRecord[] = [
     "variant": "5G",
     "conflicts": []
   }
+,
+
+  {
+    "id": "poco-m3",
+    "manufacturer": "poco",
+    "name": "POCO M3",
+    "releaseYear": 2020,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 662",
+    "gpu": "Adreno 610",
+    "displayInches": 6.53,
+    "resolution": "2340x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 6000,
+    "osAtLaunch": "Android 10, MIUI 12 for POCO",
+    "sources": [
+      {
+        "url": "https://www.po.co/global/poco-m3/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; listed 4GB RAM configurations.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "oppo-a15",
+    "manufacturer": "oppo",
+    "name": "OPPO A15",
+    "releaseYear": 2020,
+    "category": "budget",
+    "processor": "MediaTek Helio P35",
+    "gpu": "IMG PowerVR GE8320",
+    "displayInches": 6.52,
+    "resolution": "1600x720",
+    "refreshHz": 60,
+    "ramGb": [
+      2,
+      3
+    ],
+    "batteryMah": 4230,
+    "osAtLaunch": "Android 10, ColorOS 7.2",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-a/a15/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global CPH2185 model.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "redmi-8",
+    "manufacturer": "redmi",
+    "name": "Redmi 8",
+    "releaseYear": 2019,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 439",
+    "gpu": "Adreno 505",
+    "displayInches": 6.22,
+    "resolution": "1520x720",
+    "refreshHz": 60,
+    "ramGb": [
+      3,
+      4
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 9, MIUI 10",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/redmi-8/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; RAM/storage configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "redmi-9a",
+    "manufacturer": "redmi",
+    "name": "Redmi 9A",
+    "releaseYear": 2020,
+    "category": "budget",
+    "processor": "MediaTek Helio G25",
+    "gpu": "PowerVR GE8320",
+    "displayInches": 6.53,
+    "resolution": "1600x720",
+    "refreshHz": 60,
+    "ramGb": [
+      2,
+      3
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 10, MIUI 12",
+    "sources": [
+      {
+        "url": "https://www.mi.com/in/redmi-9a/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "India/global model; configurations vary by region.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a10s",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A10s",
+    "releaseYear": 2019,
+    "category": "budget",
+    "processor": null,
+    "gpu": null,
+    "displayInches": 6.2,
+    "resolution": "1520x720",
+    "refreshHz": 60,
+    "ramGb": [
+      2
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 9",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a10s?tab=specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Samsung official specification page; processor and GPU are left unknown in this entry.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "realme-c11",
+    "manufacturer": "realme",
+    "name": "realme C11",
+    "releaseYear": 2020,
+    "category": "budget",
+    "processor": "MediaTek Helio G35",
+    "gpu": "IMG PowerVR GE8320",
+    "displayInches": 6.5,
+    "resolution": "1600x720",
+    "refreshHz": 60,
+    "ramGb": [
+      2
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 10, realme UI",
+    "sources": [
+      {
+        "url": "https://www.realme.com/mea-en/realme-c11/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "MEA model; physical RAM is 2GB.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "realme-c11-2021",
+    "manufacturer": "realme",
+    "name": "realme C11 (2021)",
+    "releaseYear": 2021,
+    "category": "budget",
+    "processor": "Unisoc SC9863A",
+    "gpu": "IMG 8322",
+    "displayInches": 6.5,
+    "resolution": "1600x720",
+    "refreshHz": 60,
+    "ramGb": [
+      2
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11, realme UI Go Edition",
+    "sources": [
+      {
+        "url": "https://www.realme.com/eu/realme-c11-2021/specs",
+        "type": "official",
+        "fields": [
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "2021 refresh is a separate model from the 2020 realme C11.",
+    "variant": "2021",
+    "conflicts": []
+  },
+  {
+    "id": "realme-c21",
+    "manufacturer": "realme",
+    "name": "realme C21",
+    "releaseYear": 2021,
+    "category": "budget",
+    "processor": "MediaTek Helio G35",
+    "gpu": "IMG PowerVR GE8320",
+    "displayInches": 6.5,
+    "resolution": "1600x720",
+    "refreshHz": 60,
+    "ramGb": [
+      3,
+      4
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 10, realme UI",
+    "sources": [
+      {
+        "url": "https://www.realme.com/sg/realme-c21/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "ramGb",
+          "batteryMah",
+          "displayInches",
+          "resolution",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Singapore/global model; RAM configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  }
 
 ];
