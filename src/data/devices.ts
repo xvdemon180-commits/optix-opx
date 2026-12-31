@@ -7245,5 +7245,194 @@ export const devices: DeviceRecord[] = [
     "variant": "Oman",
     "conflicts": []
   }
+,
+
+  {
+    "id": "honor-x9a",
+    "manufacturer": "honor",
+    "name": "HONOR X9a",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 695",
+    "gpu": "Adreno 619",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5100,
+    "osAtLaunch": "Android 12, MagicUI 6.1",
+    "sources": [
+      {
+        "url": "https://www.honor.com/global/phones/honor-x9a/spec/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://www.honor.com/global/phones/honor-x9a/",
+        "type": "official",
+        "fields": [
+          "refreshHz"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Typical battery capacity. RAM options vary by region.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "honor-70",
+    "manufacturer": "honor",
+    "name": "HONOR 70",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 778G Plus",
+    "gpu": "Adreno 642L",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4800,
+    "osAtLaunch": "Android 12, Magic UI 6.1",
+    "sources": [
+      {
+        "url": "https://www.honor.com/global/phones/honor-70/spec/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global HONOR 70 specification.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "huawei-nova-11i",
+    "manufacturer": "huawei",
+    "name": "HUAWEI nova 11i",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 680",
+    "gpu": "Adreno 610",
+    "displayInches": 6.8,
+    "resolution": "2388x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": null,
+    "osAtLaunch": "EMUI 13",
+    "sources": [
+      {
+        "url": "https://consumer.huawei.com/om/phones/nova-11i/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Oman official specifications; battery capacity left unknown in this record.",
+    "variant": "Oman",
+    "conflicts": []
+  },
+  {
+    "id": "redmagic-9-pro",
+    "manufacturer": "redmagic",
+    "name": "REDMAGIC 9 Pro",
+    "releaseYear": 2023,
+    "category": "gaming",
+    "processor": "Qualcomm Snapdragon 8 Gen 3",
+    "gpu": "Adreno GPU",
+    "displayInches": 6.8,
+    "resolution": "2480x1116",
+    "refreshHz": 120,
+    "ramGb": [
+      12,
+      16
+    ],
+    "batteryMah": 6500,
+    "osAtLaunch": "Android 14, REDMAGIC OS 9",
+    "sources": [
+      {
+        "url": "https://global.redmagic.gg/pages/redmagic-9-pro-specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; battery and software version should be checked against the regional SKU before final compatibility claims.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "asus-rog-phone-7",
+    "manufacturer": "asus",
+    "name": "ASUS ROG Phone 7",
+    "releaseYear": 2023,
+    "category": "gaming",
+    "processor": "Qualcomm Snapdragon 8 Gen 2",
+    "gpu": "Adreno 740",
+    "displayInches": 6.78,
+    "resolution": "2448x1080",
+    "refreshHz": 165,
+    "ramGb": [
+      16
+    ],
+    "batteryMah": 6000,
+    "osAtLaunch": "Android 13, ROG UI",
+    "sources": [
+      {
+        "url": "https://rog.asus.com/phones/rog-phone-7/spec/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "ROG global listing, 16GB LPDDR5X model. Confirm battery and refresh rate on the exact regional SKU before treating as universal.",
+    "variant": "16GB configuration",
+    "conflicts": []
+  }
 
 ];
