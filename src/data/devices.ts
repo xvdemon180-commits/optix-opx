@@ -10461,5 +10461,222 @@ export const devices: DeviceRecord[] = [
     "variant": "2020",
     "conflicts": []
   }
+,
+
+  {
+    "id": "samsung-galaxy-m30",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy M30",
+    "releaseYear": 2019,
+    "category": "midrange",
+    "processor": "Samsung Exynos 7904",
+    "gpu": "Mali-G71 MP2",
+    "displayInches": 6.4,
+    "resolution": "2340x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      4,
+      6
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 9, One UI",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/in/samsung-india-launches-galaxy-m30-to-give-more-power-to-millennials",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "processor",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "India launch model; RAM options vary by region.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-m30s",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy M30s",
+    "releaseYear": 2019,
+    "category": "midrange",
+    "processor": "Samsung Exynos 9611",
+    "gpu": "Mali-G72 MP3",
+    "displayInches": 6.4,
+    "resolution": "2340x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      4,
+      6
+    ],
+    "batteryMah": 6000,
+    "osAtLaunch": "Android 9, One UI",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/in/samsung-launches-galaxy-m30s-m10s-in-india-time-to-gomonster-with-6000-mah-battery",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "processor",
+          "gpu",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "India launch model; RAM options vary by region.",
+    "variant": "s",
+    "conflicts": []
+  },
+  {
+    "id": "vivo-y20",
+    "manufacturer": "vivo",
+    "name": "vivo Y20",
+    "releaseYear": 2020,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 460",
+    "gpu": "Adreno 610",
+    "displayInches": 6.51,
+    "resolution": "1600x720",
+    "refreshHz": 60,
+    "ramGb": [
+      3,
+      4,
+      6
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 10, Funtouch OS 10.5",
+    "sources": [
+      {
+        "url": "https://www.vivo.com/en/products/param/y20",
+        "type": "official",
+        "fields": [
+          "processor",
+          "ramGb",
+          "batteryMah",
+          "displayInches",
+          "resolution",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global Y20 family; RAM options vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "vivo-y15",
+    "manufacturer": "vivo",
+    "name": "vivo Y15",
+    "releaseYear": 2019,
+    "category": "budget",
+    "processor": "MediaTek Helio P22",
+    "gpu": "PowerVR GE8320",
+    "displayInches": 6.35,
+    "resolution": "1544x720",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 9, Funtouch OS 9",
+    "sources": [
+      {
+        "url": "https://www.vivo.com/sa/en/products/param/y15",
+        "type": "official",
+        "fields": [
+          "processor",
+          "ramGb",
+          "batteryMah",
+          "displayInches",
+          "resolution",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Saudi/global 4GB+64GB model.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "redmi-8a",
+    "manufacturer": "redmi",
+    "name": "Redmi 8A",
+    "releaseYear": 2019,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 439",
+    "gpu": "Adreno 505",
+    "displayInches": 6.22,
+    "resolution": "1520x720",
+    "refreshHz": 60,
+    "ramGb": [
+      2,
+      3,
+      4
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 9, MIUI 10",
+    "sources": [
+      {
+        "url": "https://www.mi.com/uk/redmi-8a/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; RAM configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "realme-c2",
+    "manufacturer": "realme",
+    "name": "realme C2",
+    "releaseYear": 2019,
+    "category": "budget",
+    "processor": "MediaTek Helio P22",
+    "gpu": "PowerVR GE8320",
+    "displayInches": 6.1,
+    "resolution": "1560x720",
+    "refreshHz": 60,
+    "ramGb": [
+      2,
+      3
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 9, ColorOS 6.0",
+    "sources": [
+      {
+        "url": "https://www.realme.com/mea-en/realme-c2/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "MEA model; memory variants vary by market.",
+    "variant": null,
+    "conflicts": []
+  }
 
 ];
