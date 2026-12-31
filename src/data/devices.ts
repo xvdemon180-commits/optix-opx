@@ -7661,5 +7661,222 @@ export const devices: DeviceRecord[] = [
     "variant": "Plus Exynos variant",
     "conflicts": []
   }
+,
+
+  {
+    "id": "redmi-note-10-5g",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 10 5G",
+    "releaseYear": 2021,
+    "category": "budget",
+    "processor": "MediaTek Dimensity 700",
+    "gpu": "Arm Mali-G57 MC2",
+    "displayInches": 6.5,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      4,
+      6
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11, MIUI 12",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/redmi-note-10-5g/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global 5G model; RAM configurations vary by region.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "redmi-note-9-pro",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 9 Pro",
+    "releaseYear": 2020,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 720G",
+    "gpu": "Adreno 618",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5020,
+    "osAtLaunch": "Android 10, MIUI 11",
+    "sources": [
+      {
+        "url": "https://www.mi.com/uk/redmi-note-9-pro/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global/UK model; memory options vary by region.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "poco-x3-pro",
+    "manufacturer": "poco",
+    "name": "POCO X3 Pro",
+    "releaseYear": 2021,
+    "category": "performance",
+    "processor": "Qualcomm Snapdragon 860",
+    "gpu": "Adreno 640",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5160,
+    "osAtLaunch": "Android 11, MIUI 12.5 for POCO",
+    "sources": [
+      {
+        "url": "https://www.mi.com/uk/product/poco-x3-pro/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; memory configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-8-pro",
+    "manufacturer": "oneplus",
+    "name": "OnePlus 8 Pro",
+    "releaseYear": 2020,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 865",
+    "gpu": "Adreno 650",
+    "displayInches": 6.78,
+    "resolution": "3168x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 4510,
+    "osAtLaunch": "Android 10, OxygenOS",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/global/8-pro/specs?from=8pro",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; memory configurations vary by market.",
+    "variant": "Pro",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-note20",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy Note20",
+    "releaseYear": 2020,
+    "category": "flagship",
+    "processor": "Samsung Exynos 990",
+    "gpu": "Mali-G77 MP11",
+    "displayInches": 6.7,
+    "resolution": "2400x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4300,
+    "osAtLaunch": "Android 10, One UI 2.5",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/business/smartphones/galaxy-note/galaxy-note20-n980-sm-n980fzggxsg/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf Exynos regional model.",
+    "variant": "Exynos",
+    "conflicts": []
+  },
+  {
+    "id": "huawei-nova-10",
+    "manufacturer": "huawei",
+    "name": "HUAWEI nova 10",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 778G 4G",
+    "gpu": "Adreno 642L",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": null,
+    "osAtLaunch": "EMUI 12",
+    "sources": [
+      {
+        "url": "https://consumer.huawei.com/jo-ar/phones/nova10/specs//",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "resolution",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Regional variant; battery capacity and screen refresh not populated in this record.",
+    "variant": "4G",
+    "conflicts": []
+  }
 
 ];
