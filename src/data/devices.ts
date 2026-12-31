@@ -6693,5 +6693,312 @@ export const devices: DeviceRecord[] = [
     "variant": "Ultra",
     "conflicts": []
   }
+,
+
+  {
+    "id": "infinix-hot-30-play",
+    "manufacturer": "infinix",
+    "name": "Infinix HOT 30 PLAY",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "MediaTek Helio G37",
+    "gpu": "IMG PowerVR GE8320",
+    "displayInches": 6.82,
+    "resolution": "1640x720",
+    "refreshHz": 90,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 6000,
+    "osAtLaunch": "Android 13",
+    "sources": [
+      {
+        "url": "https://www.infinixmobility.com/specs/hot-30-play",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Physical RAM is 4GB; advertised 8GB includes extended RAM.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "infinix-zero-30-5g",
+    "manufacturer": "infinix",
+    "name": "Infinix ZERO 30 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 8020",
+    "gpu": "Arm Mali-G77 MC9",
+    "displayInches": 6.78,
+    "resolution": "2400x1080",
+    "refreshHz": 144,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13",
+    "sources": [
+      {
+        "url": "https://gulf.infinixmobility.com/specs/zero-30-5g",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf model; RAM options vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "infinix-gt-10-pro",
+    "manufacturer": "infinix",
+    "name": "Infinix GT 10 Pro",
+    "releaseYear": 2023,
+    "category": "gaming",
+    "processor": "MediaTek Dimensity 8050",
+    "gpu": "ARM Mali-G77 MC9",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, XOS 13",
+    "sources": [
+      {
+        "url": "https://wap.activity.infinixmobility.com/specs/gt-10-pro",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://www.infinixmobility.com/gt-10-pro",
+        "type": "official",
+        "fields": [
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "8GB physical RAM; extended RAM is not counted as physical memory.",
+    "variant": "X6739",
+    "conflicts": []
+  },
+  {
+    "id": "tecno-camon-20-pro-5g",
+    "manufacturer": "tecno",
+    "name": "TECNO CAMON 20 Pro 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 8050",
+    "gpu": "Mali-G77 MC9",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13",
+    "sources": [
+      {
+        "url": "https://www.tecno.in/phones/tech-specs/techspecs/camon-20-pro-5g/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Physical RAM is 8GB; the page advertises additional extended RAM.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "tecno-pova-5-pro-5g",
+    "manufacturer": "tecno",
+    "name": "TECNO POVA 5 Pro 5G",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "MediaTek Dimensity 6080",
+    "gpu": null,
+    "displayInches": 6.78,
+    "resolution": "2460x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, HiOS",
+    "sources": [
+      {
+        "url": "https://www.tecno.in/phones/tech-specs/techspecs/pova-5-pro-5g/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "GPU not populated because the cited official specification does not name it.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "tecno-phantom-v-fold",
+    "manufacturer": "tecno",
+    "name": "TECNO PHANTOM V Fold",
+    "releaseYear": 2023,
+    "category": "foldable",
+    "processor": "MediaTek Dimensity 9000+",
+    "gpu": "Arm Mali-G710 MC10",
+    "displayInches": 7.85,
+    "resolution": "2296x2000",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, HiOS 13 Fold",
+    "sources": [
+      {
+        "url": "https://www.tecno.com/pak/phones/tech-specs/techspecs/phantom-v-fold/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Foldable: displayInches and resolution refer to the inner display; outer display has separate dimensions and resolution. Fields beyond those explicitly shown on the source page should be treated as awaiting source confirmation.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "oppo-reno10-pro-5g",
+    "manufacturer": "oppo",
+    "name": "OPPO Reno10 Pro 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 778G",
+    "gpu": "Adreno 642L",
+    "displayInches": 6.7,
+    "resolution": "2412x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4600,
+    "osAtLaunch": "Android 13, ColorOS 13.1",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-reno/reno10-pro/specs/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-reno/reno10/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global CPH2525 model.",
+    "variant": "CPH2525",
+    "conflicts": []
+  },
+  {
+    "id": "oppo-reno10-5g",
+    "manufacturer": "oppo",
+    "name": "OPPO Reno10 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 7050",
+    "gpu": "Mali-G68",
+    "displayInches": 6.7,
+    "resolution": "2412x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, ColorOS 13.1",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-reno/reno10/specs/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-reno/reno10/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global CPH2531 model.",
+    "variant": "CPH2531",
+    "conflicts": []
+  }
 
 ];
