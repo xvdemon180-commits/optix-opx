@@ -5676,5 +5676,148 @@ export const devices: DeviceRecord[] = [
     "variant": "Exynos regional variant",
     "conflicts": []
   }
+,
+
+  {
+    "id": "apple-iphone-xs-max",
+    "manufacturer": "apple",
+    "name": "Apple iPhone XS Max",
+    "releaseYear": 2018,
+    "category": "legacy",
+    "processor": "Apple A12 Bionic",
+    "gpu": null,
+    "displayInches": 6.5,
+    "resolution": "2688x1242",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 12",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-gb/111880",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM or battery capacity in this technical specification page.",
+    "variant": "XS Max",
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-5",
+    "manufacturer": "google",
+    "name": "Google Pixel 5",
+    "releaseYear": 2020,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 765G",
+    "gpu": "Adreno 620",
+    "displayInches": 6,
+    "resolution": "2340x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4080,
+    "osAtLaunch": "Android 11",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/16043605?hl=en-AS",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "processor",
+          "gpu",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google typical battery capacity.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-6a",
+    "manufacturer": "google",
+    "name": "Google Pixel 6a",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "Google Tensor",
+    "gpu": null,
+    "displayInches": 6.134,
+    "resolution": "2400x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      6
+    ],
+    "batteryMah": 4410,
+    "osAtLaunch": "Android 12",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/7158570?hl=en-GB",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "processor",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google typical battery capacity; GPU model not stated in cited official specs.",
+    "variant": "a-series",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s21-ultra-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S21 Ultra 5G",
+    "releaseYear": 2021,
+    "category": "flagship",
+    "processor": "Samsung Exynos 2100",
+    "gpu": "Mali-G78 MP14",
+    "displayInches": 6.8,
+    "resolution": "3200x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      12,
+      16
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11, One UI 3.1",
+    "sources": [
+      {
+        "url": "https://api.samsungmobilepress.com/media-assets/galaxy-s21-ultra?tab=specs",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Chipset varies by market; this entry represents the Exynos 2100 variant.",
+    "variant": "5G Exynos variant",
+    "conflicts": []
+  }
 
 ];
