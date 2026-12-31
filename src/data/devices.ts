@@ -10005,5 +10005,181 @@ export const devices: DeviceRecord[] = [
     "variant": null,
     "conflicts": []
   }
+,
+
+  {
+    "id": "redmi-7",
+    "manufacturer": "redmi",
+    "name": "Redmi 7",
+    "releaseYear": 2019,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 632",
+    "gpu": "Adreno 506",
+    "displayInches": 6.26,
+    "resolution": "1520x720",
+    "refreshHz": 60,
+    "ramGb": [
+      2,
+      3
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 9, MIUI 10",
+    "sources": [
+      {
+        "url": "https://www.mi.com/uk/redmi-7/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global/UK model; memory options vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "redmi-7a",
+    "manufacturer": "redmi",
+    "name": "Redmi 7A",
+    "releaseYear": 2019,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 439",
+    "gpu": "Adreno 505",
+    "displayInches": 5.45,
+    "resolution": "1440x720",
+    "refreshHz": 60,
+    "ramGb": [
+      2
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 9, MIUI 10",
+    "sources": [
+      {
+        "url": "https://www.mi.in/redmi-7a/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "India/global model; 2GB physical RAM.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a10",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A10",
+    "releaseYear": 2019,
+    "category": "budget",
+    "processor": "Samsung Exynos 7884",
+    "gpu": "Mali-G71 MP2",
+    "displayInches": 6.2,
+    "resolution": "1520x720",
+    "refreshHz": 60,
+    "ramGb": [
+      2
+    ],
+    "batteryMah": 3400,
+    "osAtLaunch": "Android 9, Samsung Experience",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ie/business/smartphones/galaxy-a/galaxy-a10-sm-a105fzbubtu/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "European SM-A105F configuration.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a20s",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A20s",
+    "releaseYear": 2019,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 450",
+    "gpu": "Adreno 506",
+    "displayInches": 6.5,
+    "resolution": "1560x720",
+    "refreshHz": 60,
+    "ramGb": [
+      3,
+      4
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 9, One UI",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/in/samsung-india-launches-the-stylish-galaxy-a20s-with-triple-rear-camera-sleek-design",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "processor",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "India/global hardware family; RAM configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "realme-c3",
+    "manufacturer": "realme",
+    "name": "realme C3",
+    "releaseYear": 2020,
+    "category": "budget",
+    "processor": "MediaTek Helio G70",
+    "gpu": "Mali-G52 MC2",
+    "displayInches": 6.5,
+    "resolution": "1600x720",
+    "refreshHz": 60,
+    "ramGb": [
+      2,
+      3,
+      4
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 10, realme UI 1.0",
+    "sources": [
+      {
+        "url": "https://www.realme.com/mea-en/realme-c3/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "MEA model; RAM variants differ by market.",
+    "variant": null,
+    "conflicts": []
+  }
 
 ];
