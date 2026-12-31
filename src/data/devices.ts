@@ -3149,5 +3149,350 @@ export const devices: DeviceRecord[] = [
     "variant": "China government / enterprise edition",
     "conflicts": []
   }
+,
+
+  {
+    "id": "samsung-galaxy-s25",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S25",
+    "releaseYear": 2025,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Elite for Galaxy",
+    "gpu": "Adreno 830",
+    "displayInches": 6.2,
+    "resolution": "2340x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 15, One UI 7",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/global/samsung-galaxy-s25-series-sets-the-standard-of-ai-phone-as-a-true-ai-companion",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://www.samsung.com/ae/business/smartphones/galaxy-s/galaxy-s25-pinkgold-256gb-sm-s931bzdomea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global Galaxy S25 series specification; battery is typical capacity.",
+    "variant": "Base model",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s25-plus",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S25+",
+    "releaseYear": 2025,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Elite for Galaxy",
+    "gpu": "Adreno 830",
+    "displayInches": 6.7,
+    "resolution": "3120x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4900,
+    "osAtLaunch": "Android 15, One UI 7",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/global/samsung-galaxy-s25-series-sets-the-standard-of-ai-phone-as-a-true-ai-companion",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global Galaxy S25+ series specification; battery is typical capacity.",
+    "variant": "Plus model",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s25-ultra",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S25 Ultra",
+    "releaseYear": 2025,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Elite for Galaxy",
+    "gpu": "Adreno 830",
+    "displayInches": 6.9,
+    "resolution": "3120x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 15, One UI 7",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/global/samsung-galaxy-s25-series-sets-the-standard-of-ai-phone-as-a-true-ai-companion",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global Galaxy S25 Ultra specification; battery is typical capacity.",
+    "variant": "Ultra model",
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-9-pro",
+    "manufacturer": "google",
+    "name": "Google Pixel 9 Pro",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Google Tensor G4",
+    "gpu": null,
+    "displayInches": 6.3,
+    "resolution": "2856x1280",
+    "refreshHz": 120,
+    "ramGb": [
+      16
+    ],
+    "batteryMah": 4700,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/7158570?hl=en-GB",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google lists typical battery capacity; GPU not populated because the cited official specifications do not name it.",
+    "variant": "Pro",
+    "conflicts": []
+  },
+  {
+    "id": "xiaomi-15-ultra",
+    "manufacturer": "xiaomi",
+    "name": "Xiaomi 15 Ultra",
+    "releaseYear": 2025,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Elite",
+    "gpu": "Adreno GPU",
+    "displayInches": 6.73,
+    "resolution": "3200x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      16
+    ],
+    "batteryMah": null,
+    "osAtLaunch": "Android 15, HyperOS 2",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/xiaomi-15-ultra/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global specifications. Battery omitted here because regional capacity differs; RAM shown for listed global configurations.",
+    "variant": "Global",
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-13r",
+    "manufacturer": "oneplus",
+    "name": "OnePlus 13R",
+    "releaseYear": 2025,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 3",
+    "gpu": "Adreno 750",
+    "displayInches": 6.78,
+    "resolution": "2780x1264",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 6000,
+    "osAtLaunch": "Android 15, OxygenOS 15",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/global/13r/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global 12GB+256GB configuration.",
+    "variant": "Global",
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-12r",
+    "manufacturer": "oneplus",
+    "name": "OnePlus 12R",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 2",
+    "gpu": "Adreno 740",
+    "displayInches": 6.78,
+    "resolution": "2780x1264",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      16
+    ],
+    "batteryMah": 5500,
+    "osAtLaunch": "Android 14, OxygenOS 14",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/global/12r/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "RAM configurations vary by regional SKU.",
+    "variant": "Global",
+    "conflicts": []
+  },
+  {
+    "id": "realme-gt-7-pro",
+    "manufacturer": "realme",
+    "name": "realme GT 7 Pro",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Elite",
+    "gpu": "Adreno 830",
+    "displayInches": 6.78,
+    "resolution": "2780x1264",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 6500,
+    "osAtLaunch": "Android 15, realme UI 6.0",
+    "sources": [
+      {
+        "url": "https://www.realme.com/mea-en/realme-gt-7-pro/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Middle East and Africa specification page; regional battery capacity may vary.",
+    "variant": "MEA",
+    "conflicts": []
+  },
+  {
+    "id": "honor-magic7-pro",
+    "manufacturer": "honor",
+    "name": "HONOR Magic7 Pro",
+    "releaseYear": 2025,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Elite",
+    "gpu": "Adreno 830",
+    "displayInches": 6.8,
+    "resolution": "2800x1280",
+    "refreshHz": null,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5270,
+    "osAtLaunch": "Android 15, MagicOS 9.0",
+    "sources": [
+      {
+        "url": "https://www.honor.com/mea/phones/honor-magic7-pro/spec/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://www.honor.com/ae-en/shop/buying-guide/introducing-honor-magic7-pro/",
+        "type": "official",
+        "fields": [
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "MEA/global battery capacity and 12GB configuration. Refresh rate left unknown in this record because the cited official spec page excerpt does not confirm it.",
+    "variant": "MEA",
+    "conflicts": []
+  }
 
 ];
