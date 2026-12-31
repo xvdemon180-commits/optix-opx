@@ -3766,5 +3766,330 @@ export const devices: DeviceRecord[] = [
     "variant": "Global / MEA",
     "conflicts": []
   }
+,
+
+  {
+    "id": "apple-iphone-12-pro",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 12 Pro",
+    "releaseYear": 2020,
+    "category": "flagship",
+    "processor": "Apple A14 Bionic",
+    "gpu": "Apple 4-core GPU",
+    "displayInches": 6.1,
+    "resolution": "2532x1170",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 14",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-gb/111875",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "displayInches",
+          "resolution"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM or battery capacity in its technical specification page; left unknown.",
+    "variant": "Pro",
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-12-pro-max",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 12 Pro Max",
+    "releaseYear": 2020,
+    "category": "flagship",
+    "processor": "Apple A14 Bionic",
+    "gpu": null,
+    "displayInches": 6.7,
+    "resolution": "2778x1284",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 14",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-us/111874",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM, GPU core count or battery capacity on this page.",
+    "variant": "Pro Max",
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-13-pro",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 13 Pro",
+    "releaseYear": 2021,
+    "category": "flagship",
+    "processor": "Apple A15 Bionic",
+    "gpu": "Apple 5-core GPU",
+    "displayInches": 6.1,
+    "resolution": "2532x1170",
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 15",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-us/111871",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "processor",
+          "gpu"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "ProMotion supports adaptive refresh rates up to 120Hz. RAM and battery are not published by Apple.",
+    "variant": "Pro",
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-13-pro-max",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 13 Pro Max",
+    "releaseYear": 2021,
+    "category": "flagship",
+    "processor": "Apple A15 Bionic",
+    "gpu": "Apple 5-core GPU",
+    "displayInches": 6.7,
+    "resolution": "2778x1284",
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 15",
+    "sources": [
+      {
+        "url": "https://support.apple.com/ar-om/111870",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "processor",
+          "gpu"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "ProMotion supports adaptive refresh rates up to 120Hz. RAM and battery are not published by Apple.",
+    "variant": "Pro Max",
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-14-plus",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 14 Plus",
+    "releaseYear": 2022,
+    "category": "flagship",
+    "processor": "Apple A15 Bionic",
+    "gpu": "Apple 5-core GPU",
+    "displayInches": 6.7,
+    "resolution": "2778x1284",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 16",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-us/111854",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "processor",
+          "gpu"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not list RAM or battery capacity in this specification page.",
+    "variant": "Plus",
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-14-pro",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 14 Pro",
+    "releaseYear": 2022,
+    "category": "flagship",
+    "processor": "Apple A16 Bionic",
+    "gpu": "Apple 5-core GPU",
+    "displayInches": 6.1,
+    "resolution": "2556x1179",
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 16",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-us/111849",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "processor",
+          "gpu"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "ProMotion supports adaptive refresh rates up to 120Hz. RAM and battery capacity are not published by Apple.",
+    "variant": "Pro",
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-14-pro-max",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 14 Pro Max",
+    "releaseYear": 2022,
+    "category": "flagship",
+    "processor": "Apple A16 Bionic",
+    "gpu": "Apple 5-core GPU",
+    "displayInches": 6.7,
+    "resolution": "2796x1290",
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 16",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-us/111846",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "processor",
+          "gpu"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "ProMotion supports adaptive refresh rates up to 120Hz. RAM and battery capacity are not published by Apple.",
+    "variant": "Pro Max",
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-15-plus",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 15 Plus",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Apple A16 Bionic",
+    "gpu": "Apple 5-core GPU",
+    "displayInches": 6.7,
+    "resolution": "2796x1290",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 17",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-us/111830",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "processor",
+          "gpu"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not list RAM or battery capacity in its technical specification page.",
+    "variant": "Plus",
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-15-pro",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 15 Pro",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Apple A17 Pro",
+    "gpu": "Apple 6-core GPU",
+    "displayInches": 6.1,
+    "resolution": "2556x1179",
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 17",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-us/111829",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "processor",
+          "gpu"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "ProMotion supports adaptive refresh rates up to 120Hz. RAM and battery capacity are not published by Apple.",
+    "variant": "Pro",
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-15-pro-max",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 15 Pro Max",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Apple A17 Pro",
+    "gpu": "Apple 6-core GPU",
+    "displayInches": 6.7,
+    "resolution": "2796x1290",
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 17",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-us/111828",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "processor",
+          "gpu"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "ProMotion supports adaptive refresh rates up to 120Hz. RAM and battery capacity are not published by Apple.",
+    "variant": "Pro Max",
+    "conflicts": []
+  }
 
 ];
