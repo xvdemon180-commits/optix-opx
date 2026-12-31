@@ -8366,5 +8366,280 @@ export const devices: DeviceRecord[] = [
     "variant": "5G",
     "conflicts": []
   }
+,
+
+  {
+    "id": "samsung-galaxy-a71",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A71",
+    "releaseYear": 2019,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 730",
+    "gpu": "Adreno 618",
+    "displayInches": 6.7,
+    "resolution": "2400x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 10, One UI 2",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/global/samsung-announces-new-galaxy-a71-and-galaxy-a51",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global Galaxy A71 model; memory options vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a51",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A51",
+    "releaseYear": 2019,
+    "category": "midrange",
+    "processor": "Samsung Exynos 9611",
+    "gpu": "Mali-G72 MP3",
+    "displayInches": 6.5,
+    "resolution": "2400x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      4,
+      6,
+      8
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 10, One UI 2",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/global/samsung-announces-new-galaxy-a71-and-galaxy-a51",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global Galaxy A51 model; memory options vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a51-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A51 5G",
+    "releaseYear": 2020,
+    "category": "midrange",
+    "processor": "Samsung Exynos 980",
+    "gpu": "Mali-G76 MP5",
+    "displayInches": 6.5,
+    "resolution": "2400x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 10, One UI 2.1",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/global/samsung-announces-the-new-addition-to-5g-smartphone-lineup-galaxy-a71-5g-and-galaxy-a51-5g",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "5G variant; regional RAM availability may vary.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a32-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A32 5G",
+    "releaseYear": 2021,
+    "category": "budget",
+    "processor": "MediaTek Dimensity 720",
+    "gpu": "Mali-G57 MC3",
+    "displayInches": 6.5,
+    "resolution": "1600x720",
+    "refreshHz": 60,
+    "ramGb": [
+      4,
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11, One UI 3.1",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a32_5g?tab=specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "5G model; RAM availability varies by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-7t",
+    "manufacturer": "oneplus",
+    "name": "OnePlus 7T",
+    "releaseYear": 2019,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 855 Plus",
+    "gpu": "Adreno 640",
+    "displayInches": 6.55,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 3800,
+    "osAtLaunch": "Android 10, OxygenOS",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/global/7t/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global 8GB+128GB model.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "oppo-reno6-pro-5g",
+    "manufacturer": "oppo",
+    "name": "OPPO Reno6 Pro 5G",
+    "releaseYear": 2021,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 1200",
+    "gpu": "ARM Mali-G77 MC9",
+    "displayInches": 6.5,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 11, ColorOS 11.3",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-reno/reno6-pro-5g/specs/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global CPH2247 model; regional variants may differ.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "oppo-reno5-pro-5g",
+    "manufacturer": "oppo",
+    "name": "OPPO Reno5 Pro 5G",
+    "releaseYear": 2020,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 1000+",
+    "gpu": "ARM Mali-G77 MC9",
+    "displayInches": 6.5,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4350,
+    "osAtLaunch": "Android 11, ColorOS 11.1",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-reno/reno5-pro-5g/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global CPH2201 model; typical battery and software version should be checked against regional SKU.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "vivo-y33s",
+    "manufacturer": "vivo",
+    "name": "vivo Y33s",
+    "releaseYear": 2021,
+    "category": "budget",
+    "processor": "MediaTek Helio G80",
+    "gpu": "Mali-G52 MC2",
+    "displayInches": 6.58,
+    "resolution": "2408x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11, Funtouch OS 11.1",
+    "sources": [
+      {
+        "url": "https://www.vivo.com/en/products/param/y33s",
+        "type": "official",
+        "fields": [
+          "processor",
+          "ramGb",
+          "batteryMah",
+          "displayInches",
+          "resolution",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model.",
+    "variant": null,
+    "conflicts": []
+  }
 
 ];
