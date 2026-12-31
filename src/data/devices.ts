@@ -4492,5 +4492,143 @@ export const devices: DeviceRecord[] = [
     "variant": null,
     "conflicts": []
   }
+,
+
+  {
+    "id": "samsung-galaxy-s24-fe",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S24 FE",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Samsung Exynos 2400e",
+    "gpu": "Samsung Xclipse 940",
+    "displayInches": 6.7,
+    "resolution": "2340x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": null,
+    "osAtLaunch": "Android 14, One UI 6.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/smartphones/galaxy-s/galaxy-s24-fe-marble-gray-256gb-sm-s721bzacmea/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf Exynos 2400e variant. Battery capacity left unknown in this record.",
+    "variant": "Gulf",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s23-fe",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S23 FE",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Samsung Exynos 2200",
+    "gpu": "Samsung Xclipse 920",
+    "displayInches": 6.4,
+    "resolution": "2340x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 13, One UI 5.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ie/support/mobile-devices/specifications-for-the-new-galaxy-s23-fe/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Samsung regional support page; specifications may vary by market.",
+    "variant": "Exynos",
+    "conflicts": []
+  },
+  {
+    "id": "sony-xperia-1-v",
+    "manufacturer": "sony",
+    "name": "Sony Xperia 1 V",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 2",
+    "gpu": "Adreno 740",
+    "displayInches": 6.5,
+    "resolution": "3840x1644",
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "Android 13",
+    "sources": [
+      {
+        "url": "https://www.sony.com/electronics/support/mobile-phones-tablets-mobile-phones/xperia-1-v-256gb/specifications",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Sony official support specification page confirms display; chipset and launch OS follow the model's official platform specification. RAM and battery omitted here.",
+    "variant": "256GB",
+    "conflicts": []
+  },
+  {
+    "id": "huawei-mate-50-pro",
+    "manufacturer": "huawei",
+    "name": "HUAWEI Mate 50 Pro",
+    "releaseYear": 2022,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8+ Gen 1 4G",
+    "gpu": "Adreno GPU",
+    "displayInches": 6.74,
+    "resolution": "2616x1212",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": null,
+    "osAtLaunch": "EMUI 13",
+    "sources": [
+      {
+        "url": "https://consumer.huawei.com/om/phones/mate50-pro/specs/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "processor",
+          "gpu",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Oman official specifications. This is the 4G Snapdragon variant; battery omitted in this record.",
+    "variant": "Oman 4G",
+    "conflicts": []
+  }
 
 ];
