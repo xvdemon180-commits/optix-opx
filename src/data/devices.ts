@@ -2964,5 +2964,190 @@ export const devices: DeviceRecord[] = [
     "variant": "12GB RAM regional configuration",
     "conflicts": []
   }
+,
+
+  {
+    "id": "nubia-z60-ultra",
+    "manufacturer": "nubia",
+    "name": "nubia Z60 Ultra",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 3",
+    "gpu": "Adreno 750",
+    "displayInches": 6.8,
+    "resolution": "2480x1116",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12,
+      16
+    ],
+    "batteryMah": 6000,
+    "osAtLaunch": "MyOS 14",
+    "sources": [
+      {
+        "url": "https://intl.nubia.com/products/nubia-z60-ultra",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global nubia store specification. Configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "redmagic-10-pro",
+    "manufacturer": "redmagic",
+    "name": "REDMAGIC 10 Pro",
+    "releaseYear": 2025,
+    "category": "gaming",
+    "processor": "Qualcomm Snapdragon 8 Elite",
+    "gpu": null,
+    "displayInches": 6.853,
+    "resolution": "2688x1216",
+    "refreshHz": 144,
+    "ramGb": [
+      12,
+      16,
+      24
+    ],
+    "batteryMah": 7050,
+    "osAtLaunch": null,
+    "sources": [
+      {
+        "url": "https://global.redmagic.gg/pages/redmagic-10-pro-specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://na.redmagic.com/products/redmagic-10-pro",
+        "type": "official",
+        "fields": [
+          "processor",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Battery capacity and chipset taken from REDMAGIC regional product listing; RAM configurations vary by region.",
+    "variant": "Global / North America variants",
+    "conflicts": []
+  },
+  {
+    "id": "tcl-50-pro-nxtpaper-5g",
+    "manufacturer": "tcl",
+    "name": "TCL 50 Pro NXTPAPER 5G",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": null,
+    "gpu": null,
+    "displayInches": 6.8,
+    "resolution": null,
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": null,
+    "sources": [
+      {
+        "url": "https://www.tcl.com/global/en/mobile/tcl-50-pro-nxtpaper-5g",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "refreshHz"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Only the display size and refresh rate are populated from the official product page in this batch; remaining hardware fields are unknown.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "htc-u24-pro",
+    "manufacturer": "htc",
+    "name": "HTC U24 Pro",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 7 Gen 3",
+    "gpu": null,
+    "displayInches": 6.8,
+    "resolution": "2436x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4600,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://www.htc.com/eu/smartphones/htc-u24-pro/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "HTC EU official specifications. Regional availability may vary.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "zte-axon-60-ultra",
+    "manufacturer": "zte",
+    "name": "ZTE Axon 60 Ultra",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 2",
+    "gpu": null,
+    "displayInches": 6.78,
+    "resolution": null,
+    "refreshHz": 120,
+    "ramGb": [
+      12,
+      16
+    ],
+    "batteryMah": 6000,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://www.ztedevices.com/cn/product/zte-axon-60-ultra/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Important availability note: announced as a government and enterprise product rather than a broadly sold consumer phone. Included for historical catalog completeness.",
+    "variant": "China government / enterprise edition",
+    "conflicts": []
+  }
 
 ];
