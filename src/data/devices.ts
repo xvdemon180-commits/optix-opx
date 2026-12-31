@@ -6054,5 +6054,235 @@ export const devices: DeviceRecord[] = [
     "variant": "Exynos 4G/5G regional variant",
     "conflicts": []
   }
+,
+
+  {
+    "id": "samsung-galaxy-s20-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S20 5G",
+    "releaseYear": 2020,
+    "category": "flagship",
+    "processor": "Samsung Exynos 990",
+    "gpu": "Mali-G77 MP11",
+    "displayInches": 6.2,
+    "resolution": "3200x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 10, One UI 2",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/media-assets/galaxy_s20?tab=specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "120Hz requires enabling the high refresh-rate screen mode. Exynos regional configuration; chipset varies by market.",
+    "variant": "5G Exynos variant",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s20-plus-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S20+ 5G",
+    "releaseYear": 2020,
+    "category": "flagship",
+    "processor": "Samsung Exynos 990",
+    "gpu": "Mali-G77 MP11",
+    "displayInches": 6.7,
+    "resolution": "3200x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 10, One UI 2",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/lb/business/smartphones/galaxy-s/galaxy-s20-plus-sm-g985-sm-g985flbdmid/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://news.samsung.com/global/introducing-the-samsung-galaxy-s20-change-the-way-you-experience-the-world",
+        "type": "official",
+        "fields": [
+          "refreshHz"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "120Hz requires enabling the high refresh-rate screen mode. Exynos regional configuration.",
+    "variant": "5G Exynos variant",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s21-plus-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S21+ 5G",
+    "releaseYear": 2021,
+    "category": "flagship",
+    "processor": "Samsung Exynos 2100",
+    "gpu": "Mali-G78 MP14",
+    "displayInches": 6.7,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4800,
+    "osAtLaunch": "Android 11, One UI 3.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/business/smartphones/galaxy-s/galaxy-s21-5g-g996-sm-g996bzkdmea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://news.samsung.com/global/make-every-day-epic-with-samsung-galaxy-s21-and-galaxy-s21plus",
+        "type": "official",
+        "fields": [
+          "refreshHz"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf Exynos 2100 configuration; chipset varies by market.",
+    "variant": "5G Exynos variant",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s22-plus",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S22+",
+    "releaseYear": 2022,
+    "category": "flagship",
+    "processor": null,
+    "gpu": null,
+    "displayInches": 6.6,
+    "resolution": "2340x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 12, One UI 4.1",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s22-plus?tab=specs",
+        "type": "official",
+        "fields": [
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://www.samsung.com/ae/support/mobile-devices/enjoy-the-epic-standard-of-smartphone-experiences-with-the-galaxy-s22-series/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Processor and GPU left unknown because chipset varies by market and the cited source set does not establish the exact regional unit.",
+    "variant": "Plus",
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-4-xl",
+    "manufacturer": "google",
+    "name": "Google Pixel 4 XL",
+    "releaseYear": 2019,
+    "category": "legacy",
+    "processor": "Qualcomm Snapdragon 855",
+    "gpu": "Adreno 640",
+    "displayInches": 6.3,
+    "resolution": "3040x1440",
+    "refreshHz": 90,
+    "ramGb": [
+      6
+    ],
+    "batteryMah": 3700,
+    "osAtLaunch": "Android 10",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/16043605?hl=en-AS",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "processor",
+          "gpu",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google typical battery capacity.",
+    "variant": "XL",
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-4a",
+    "manufacturer": "google",
+    "name": "Google Pixel 4a",
+    "releaseYear": 2020,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 730G",
+    "gpu": "Adreno 618",
+    "displayInches": 5.81,
+    "resolution": "2340x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      6
+    ],
+    "batteryMah": 3140,
+    "osAtLaunch": "Android 10",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/16043605?hl=en-YT",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "processor",
+          "gpu",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google typical battery capacity.",
+    "variant": "4G",
+    "conflicts": []
+  }
 
 ];
