@@ -7000,5 +7000,250 @@ export const devices: DeviceRecord[] = [
     "variant": "CPH2531",
     "conflicts": []
   }
+,
+
+  {
+    "id": "oppo-a98-5g",
+    "manufacturer": "oppo",
+    "name": "OPPO A98 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 695",
+    "gpu": "Adreno 619",
+    "displayInches": 6.72,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, ColorOS 13.1",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-a/a98-5g/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global CPH2529 model; typical battery capacity.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "oppo-a78-5g",
+    "manufacturer": "oppo",
+    "name": "OPPO A78 5G",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "MediaTek Dimensity 700",
+    "gpu": "Mali-G57 MC2",
+    "displayInches": 6.56,
+    "resolution": "1612x720",
+    "refreshHz": 90,
+    "ramGb": [
+      4,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, ColorOS 13",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-a/a78-5g/specs/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global CPH2483 model; processor, GPU, battery and launch software refer to the global model family.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a24",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A24",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "MediaTek Helio G99",
+    "gpu": "Mali-G57 MC2",
+    "displayInches": 6.5,
+    "resolution": "2340x1080",
+    "refreshHz": null,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, One UI 5.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a24-silver-128gb-sm-a245fzswmea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf variant; refresh rate not stated in cited official page.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a34-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A34 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 1080",
+    "gpu": "Mali-G68 MC4",
+    "displayInches": 6.6,
+    "resolution": "2340x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, One UI 5.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a34-5g-graphite-128gb-sm-a346ezkcmea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf variant; processor family is Dimensity 1080.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "vivo-y36",
+    "manufacturer": "vivo",
+    "name": "vivo Y36",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 680",
+    "gpu": "Adreno 610",
+    "displayInches": 6.64,
+    "resolution": "2388x1080",
+    "refreshHz": null,
+    "ramGb": [
+      4,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, Funtouch OS 13",
+    "sources": [
+      {
+        "url": "https://www.vivo.com/om/en/products/param/y36",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Oman official specification; refresh rate left unknown.",
+    "variant": "Oman",
+    "conflicts": []
+  },
+  {
+    "id": "vivo-y27",
+    "manufacturer": "vivo",
+    "name": "vivo Y27",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "MediaTek Helio G85",
+    "gpu": "Mali-G52 MC2",
+    "displayInches": 6.64,
+    "resolution": "2388x1080",
+    "refreshHz": null,
+    "ramGb": [
+      6
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, Funtouch OS 13",
+    "sources": [
+      {
+        "url": "https://www.vivo.com/om/en/products/param/y27",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Oman official specification; refresh rate left unknown.",
+    "variant": "Oman",
+    "conflicts": []
+  },
+  {
+    "id": "vivo-v30",
+    "manufacturer": "vivo",
+    "name": "vivo V30",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 7 Gen 3",
+    "gpu": "Adreno 720",
+    "displayInches": 6.78,
+    "resolution": "2800x1260",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14, Funtouch OS 14",
+    "sources": [
+      {
+        "url": "https://www.vivo.com/om/en/products/param/v30",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Oman model; 12GB RAM configuration. Display supports up to 120Hz.",
+    "variant": "Oman",
+    "conflicts": []
+  }
 
 ];
