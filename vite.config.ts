@@ -4,7 +4,8 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/optix-opx/",
+  // Relative asset URLs keep the app working from GitHub Pages project paths.
+  base: "./",
   build: {
     rollupOptions: {
       input: {
