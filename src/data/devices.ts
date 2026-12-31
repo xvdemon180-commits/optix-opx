@@ -5004,5 +5004,224 @@ export const devices: DeviceRecord[] = [
     "variant": null,
     "conflicts": []
   }
+,
+
+  {
+    "id": "realme-11-pro-plus-5g",
+    "manufacturer": "realme",
+    "name": "realme 11 Pro+ 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 7050",
+    "gpu": "Mali-G68",
+    "displayInches": 6.7,
+    "resolution": "2412x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, realme UI 4.0",
+    "sources": [
+      {
+        "url": "https://www.realme.com/global/realme-11-pro-plus/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global configuration; memory/storage combinations vary by region.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "realme-11-pro-5g",
+    "manufacturer": "realme",
+    "name": "realme 11 Pro 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 7050",
+    "gpu": "Mali-G68",
+    "displayInches": 6.7,
+    "resolution": "2412x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, realme UI 4.0",
+    "sources": [
+      {
+        "url": "https://www.realme.com/mea-en/realme-11-pro/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "MEA specification; RAM and storage configuration varies by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "realme-c55",
+    "manufacturer": "realme",
+    "name": "realme C55",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "MediaTek Helio G88",
+    "gpu": "ARM Mali-G52",
+    "displayInches": 6.72,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, realme UI 4.0",
+    "sources": [
+      {
+        "url": "https://www.realme.com/mea-en/realme-c55/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "MEA version; memory options vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a05s",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A05s",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 680",
+    "gpu": "Adreno 610",
+    "displayInches": 6.7,
+    "resolution": "2400x1080",
+    "refreshHz": null,
+    "ramGb": [
+      4,
+      6
+    ],
+    "batteryMah": null,
+    "osAtLaunch": "Android 13, One UI Core 5.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a05s-silver-128gb-sm-a057fzshmea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Samsung Gulf SKU. Refresh rate and battery capacity left unknown in this record.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "oppo-reno11-5g",
+    "manufacturer": "oppo",
+    "name": "OPPO Reno11 5G",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 7050",
+    "gpu": "ARM Mali-G68 MC4",
+    "displayInches": 6.7,
+    "resolution": "2412x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14, ColorOS 14",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-reno/reno11/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global CPH2599 model; 5000mAh typical capacity.",
+    "variant": "CPH2599",
+    "conflicts": []
+  },
+  {
+    "id": "vivo-y100-4g",
+    "manufacturer": "vivo",
+    "name": "vivo Y100 4G",
+    "releaseYear": 2024,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 685",
+    "gpu": "Adreno 610",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14, Funtouch OS 14",
+    "sources": [
+      {
+        "url": "https://www.vivo.com/en/products/param/y100-4g",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global Y100 4G model; RAM configuration listed as 8GB+128GB.",
+    "variant": "4G",
+    "conflicts": []
+  }
 
 ];
