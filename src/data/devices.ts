@@ -1,0 +1,2541 @@
+export type DeviceRecord = {
+  id: string; manufacturer: string; name: string; releaseYear: number | null;
+  category: string; processor: string | null; gpu: string | null;
+  displayInches: number | null; resolution: string | null; refreshHz: number | null;
+  ramGb: number | number[] | null; batteryMah: number | null; osAtLaunch: string | null;
+  sources: { url: string; type: string; fields: string[]; accessed?: string; variant?: string }[];
+  notes: string; variant: string | null; conflicts: { field: string; values: string[]; resolution: string }[];
+};
+
+export const devices: DeviceRecord[] = [
+  {
+    "id": "apple-iphone-se-3",
+    "manufacturer": "apple",
+    "name": "iPhone SE (3rd generation)",
+    "releaseYear": 2022,
+    "category": "budget",
+    "processor": "Apple A15 Bionic",
+    "gpu": "4-core GPU",
+    "displayInches": 4.7,
+    "resolution": "1334x750",
+    "refreshHz": null,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 2018,
+    "osAtLaunch": "iOS 15.4",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-ie/111866",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/IPhone_SE_(3rd_generation)",
+        "type": "secondary",
+        "fields": [
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Refresh rate not listed on the fetched pages.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-11",
+    "manufacturer": "apple",
+    "name": "iPhone 11",
+    "releaseYear": 2019,
+    "category": "flagship",
+    "processor": "Apple A13 Bionic",
+    "gpu": "4-core GPU",
+    "displayInches": 6.1,
+    "resolution": "1792x828",
+    "refreshHz": null,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 3110,
+    "osAtLaunch": "iOS 13",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-am/111865",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "gpu"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/IPhone_11",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Refresh rate not listed on the fetched pages.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-12",
+    "manufacturer": "apple",
+    "name": "iPhone 12",
+    "releaseYear": 2020,
+    "category": "flagship",
+    "processor": "Apple A14 Bionic",
+    "gpu": "4-core GPU",
+    "displayInches": 6.1,
+    "resolution": "2532x1170",
+    "refreshHz": null,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 2815,
+    "osAtLaunch": "iOS 14.1",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-gb/111876",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "gpu"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/IPhone_12",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Refresh rate not listed on the fetched pages.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-13",
+    "manufacturer": "apple",
+    "name": "iPhone 13",
+    "releaseYear": 2021,
+    "category": "flagship",
+    "processor": "Apple A15 Bionic",
+    "gpu": "4-core GPU",
+    "displayInches": 6.1,
+    "resolution": "2532x1170",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 3227,
+    "osAtLaunch": "iOS 15",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-my/111872",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/IPhone_13",
+        "type": "secondary",
+        "fields": [
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Refresh rate not listed on the fetched pages.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-14",
+    "manufacturer": "apple",
+    "name": "iPhone 14",
+    "releaseYear": 2022,
+    "category": "flagship",
+    "processor": "Apple A15 Bionic",
+    "gpu": "5-core GPU",
+    "displayInches": 6.1,
+    "resolution": "2532x1170",
+    "refreshHz": 60,
+    "ramGb": [
+      6
+    ],
+    "batteryMah": 3279,
+    "osAtLaunch": "iOS 16",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-bh/111850",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/IPhone_14",
+        "type": "secondary",
+        "fields": [
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Refresh rate not listed on the fetched pages.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-15",
+    "manufacturer": "apple",
+    "name": "iPhone 15",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Apple A16 Bionic",
+    "gpu": "5-core GPU",
+    "displayInches": 6.1,
+    "resolution": "2556x1179",
+    "refreshHz": 60,
+    "ramGb": [
+      6
+    ],
+    "batteryMah": 3349,
+    "osAtLaunch": "iOS 17",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-ng/111831",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/IPhone_15",
+        "type": "secondary",
+        "fields": [
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Refresh rate not listed on the fetched pages.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-16",
+    "manufacturer": "apple",
+    "name": "iPhone 16",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Apple A18",
+    "gpu": "5-core GPU",
+    "displayInches": 6.1,
+    "resolution": "2556x1179",
+    "refreshHz": 60,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 3561,
+    "osAtLaunch": "iOS 18",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-bh/121029",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/IPhone_16",
+        "type": "secondary",
+        "fields": [
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Refresh rate not listed on the fetched pages.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-7a",
+    "manufacturer": "google",
+    "name": "Pixel 7a",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "Google Tensor G2",
+    "gpu": "Mali-G710 MP7",
+    "displayInches": 6.1,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4385,
+    "osAtLaunch": "Android 13",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/7158570?hl=en",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pixel_7a",
+        "type": "secondary",
+        "fields": [
+          "gpu"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. batteryMah is the typical value.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-8a",
+    "manufacturer": "google",
+    "name": "Pixel 8a",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "Google Tensor G3",
+    "gpu": "Mali-G715 MP7",
+    "displayInches": 6.1,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4492,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/7158570?hl=en",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Google_Tensor",
+        "type": "secondary",
+        "fields": [
+          "gpu"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. batteryMah is the typical value. GPU is taken from the Tensor G3 chip listing, not a Pixel 8a page.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-9",
+    "manufacturer": "google",
+    "name": "Pixel 9",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Google Tensor G4",
+    "gpu": "Mali-G715 MP7",
+    "displayInches": 6.3,
+    "resolution": "2424x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4700,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/7158570?hl=en",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Google_Pixel_9",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "gpu"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. batteryMah is the typical value.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "asus-rog-phone-8",
+    "manufacturer": "asus",
+    "name": "ROG Phone 8",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 3",
+    "gpu": "Qualcomm Adreno 750",
+    "displayInches": 6.78,
+    "resolution": "2400x1080",
+    "refreshHz": 165,
+    "ramGb": [
+      12,
+      16
+    ],
+    "batteryMah": 5500,
+    "osAtLaunch": "Android 14 with ROG UI",
+    "sources": [
+      {
+        "url": "https://rog.asus.com/phones/rog-phone-8/spec/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://www.asus.com/us/news/u7umgllofhc4btsc/",
+        "type": "official",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "US"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. 165 Hz is a special-mode maximum.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "asus-rog-phone-9",
+    "manufacturer": "asus",
+    "name": "ROG Phone 9",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Elite",
+    "gpu": "Qualcomm Adreno 830",
+    "displayInches": 6.78,
+    "resolution": "2400x1080",
+    "refreshHz": 185,
+    "ramGb": [
+      12,
+      16
+    ],
+    "batteryMah": 5800,
+    "osAtLaunch": "Android 15",
+    "sources": [
+      {
+        "url": "https://rog.asus.com/phones/rog-phone-9/spec/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://press.asus.com/news/press-releases/asus-rog-phone-9-series-features-anime-vision-display-and-ai-gaming/",
+        "type": "official",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. 185 Hz is a special-mode maximum.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a15-5g",
+    "manufacturer": "samsung",
+    "name": "Galaxy A15 5G",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "MediaTek Dimensity 6100+",
+    "gpu": "Mali-G57 MC2",
+    "displayInches": 6.5,
+    "resolution": "2340x1080",
+    "refreshHz": 90,
+    "ramGb": null,
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://image-us.samsung.com/SamsungUS/samsungbusiness/mobile/phones/galaxy-a/HHP449741_A15_5G_Spec_Sheet.pdf",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A15",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "resolution",
+          "refreshHz"
+        ],
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a15-5g-blue-black-128gb-sm-a156ezknins/",
+        "type": "official",
+        "fields": [
+          "resolution",
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "India, SM-A156E"
+      },
+      {
+        "url": "https://news.samsung.com/in/samsung-galaxy-a25-5g-galaxy-a15-5g-with-awesome-camera-and-new-editing-features-launched-in-india",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "refreshHz"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "India"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. releaseYear is the announcement year (11 Dec 2023). US official sheet lists 4GB only and does not name the chipset. RAM options may mix regional variants.",
+    "variant": null,
+    "conflicts": [
+      {
+        "field": "ramGb",
+        "values": [
+          "4 (US official sheet)",
+          "4/6/8 (secondary)"
+        ],
+        "resolution": "Unknown: list mixes markets."
+      }
+    ]
+  },
+  {
+    "id": "samsung-galaxy-a25-5g",
+    "manufacturer": "samsung",
+    "name": "Galaxy A25 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "Exynos 1280",
+    "gpu": "Mali-G68",
+    "displayInches": 6.5,
+    "resolution": "2340x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://image-us.samsung.com/SamsungUS/samsungbusiness/mobile/phones/galaxy-a/HHP449741_A25_5G_SpecSheet.pdf",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.phonearena.com/phones/Samsung-Galaxy-A25-5G_id12266",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "releaseYear is the announcement year (11 Dec 2023). ramGb may be incomplete: the two fetched pages show only the 6GB configuration.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a35-5g",
+    "manufacturer": "samsung",
+    "name": "Galaxy A35 5G",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "Exynos 1380",
+    "gpu": "Mali-G68 MP5",
+    "displayInches": 6.6,
+    "resolution": "2340x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14, One UI 6.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a35-5g-awesome-navy-128gb-sm-a356ezkjins/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A35_5G",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "gpu",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Official India page is for one 8GB variant.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a55-5g",
+    "manufacturer": "samsung",
+    "name": "Galaxy A55 5G",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "Exynos 1480",
+    "gpu": "Xclipse 530",
+    "displayInches": 6.6,
+    "resolution": "2340x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/nz/smartphones/galaxy-a/galaxy-a55-5g-awesome-navy-256gb-sm-a556ezkcxnz/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.phonearena.com/phones/Samsung-Galaxy-A55-5G_id12259",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "displayInches",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://phonearena.com/news/samsung-exynos-1480-finally-detailed-what-is-under-the-hood-of-the-galaxy-a55_id156762",
+        "type": "secondary",
+        "fields": [
+          "processor",
+          "gpu"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "Resolution follows the official page (2340x1080); PhoneArena lists 2400x1080. GPU comes from an article saying the Exynos 1480 has Xclipse 530 and is used in the A55. Official page shows one 8GB variant.",
+    "variant": null,
+    "conflicts": [
+      {
+        "field": "resolution",
+        "values": [
+          "2340x1080 (Samsung)",
+          "2400x1080 (PhoneArena)"
+        ],
+        "resolution": "Manufacturer figure used."
+      }
+    ]
+  },
+  {
+    "id": "samsung-galaxy-m34-5g",
+    "manufacturer": "samsung",
+    "name": "Galaxy M34 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "Samsung Exynos 1280",
+    "gpu": "Mali-G68 MP4",
+    "displayInches": 6.5,
+    "resolution": "2340x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 6000,
+    "osAtLaunch": "Android 13, One UI 5.1",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_M34_5G",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://www.samsung.com/hk_en/smartphones/galaxy-m/galaxy-m34-5g-blue-128gb-sm-m346bzbptgy/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution"
+        ],
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://news.samsung.com/in/samsung-launches-galaxy-m34-5g-in-india-with-monster-display-camera-and-battery-at-just-inr-16999",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "displayInches",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "India"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Secondary source only.",
+    "variant": null,
+    "conflicts": [
+      {
+        "field": "displayInches",
+        "values": [
+          "Wikipedia contradicts itself",
+          "6.5 (Samsung)"
+        ],
+        "resolution": "Manufacturer figure used."
+      }
+    ]
+  },
+  {
+    "id": "samsung-galaxy-s23",
+    "manufacturer": "samsung",
+    "name": "Galaxy S23",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 2 for Galaxy",
+    "gpu": "Adreno 740",
+    "displayInches": 6.1,
+    "resolution": "2340x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 3900,
+    "osAtLaunch": "Android 13",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Galaxy_S23",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S23",
+        "type": "secondary",
+        "fields": [
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://news.samsung.com/global/take-your-passions-further-with-the-new-samsung-galaxy-s23-series-designed-for-a-premium-experience-today-and-beyond",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://image-us.samsung.com/SamsungUS/samsungbusiness/pdf/spec-sheets/s23/uscellular/hhp-s23-spec-uscc.pdf",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "US (UScellular)"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Secondary sources only.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s24-ultra",
+    "manufacturer": "samsung",
+    "name": "Galaxy S24 Ultra",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 3 for Galaxy",
+    "gpu": "Adreno 750",
+    "displayInches": 6.8,
+    "resolution": "3120x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14, One UI 6.1",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S24_Ultra",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://news.samsung.com/au/enter-the-new-era-of-mobile-ai-with-samsung-galaxy-s24-series",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "Australia"
+      },
+      {
+        "url": "https://www.samsung.com/ae/support/mobile-devices/what-are-the-sizes-and-the-resolution-of-the-new-s24-series/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "UAE"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Secondary source only.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-z-flip6",
+    "manufacturer": "samsung",
+    "name": "Galaxy Z Flip6",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 3 for Galaxy",
+    "gpu": "Adreno 750",
+    "displayInches": 6.7,
+    "resolution": "2640x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 14, One UI 6.1.1",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Flip_6",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://news.samsung.com/au/samsung-galaxy-z-fold6-and-z-flip6-elevate-galaxy-ai-to-new-heights",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "Australia"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Main inner screen. Cover screen: 3.4 in, 748x720, 60Hz. Secondary source only.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-z-fold6",
+    "manufacturer": "samsung",
+    "name": "Galaxy Z Fold6",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 3 for Galaxy",
+    "gpu": "Adreno 750",
+    "displayInches": 7.6,
+    "resolution": "2160x1856",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4400,
+    "osAtLaunch": "Android 14, One UI 6.1.1",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Fold_6",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://news.samsung.com/au/samsung-galaxy-z-fold6-and-z-flip6-elevate-galaxy-ai-to-new-heights",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "Australia"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Main inner screen. Cover screen: 6.3 in, 2376x968. Secondary source only.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "motorola-moto-g54-5g",
+    "manufacturer": "motorola",
+    "name": "Moto G54 5G",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "MediaTek Dimensity 7020",
+    "gpu": "IMG BXM-8-256",
+    "displayInches": 6.5,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      4,
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Moto_G54_5G",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://motorolanews.com/the-trend-of-pantone-colors-vegan-leather-finish-arrive-to-new-moto-g-generation/",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "displayInches",
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026 pending an appropriately reusable source.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "motorola-moto-g84-5g",
+    "manufacturer": "motorola",
+    "name": "Moto G84 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 695 5G",
+    "gpu": null,
+    "displayInches": 6.5,
+    "resolution": null,
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": 5000,
+    "osAtLaunch": null,
+    "sources": [
+      {
+        "url": "https://www.motorola.com/we/en/p/phones/moto-g/84-5g/pmipmgf35mx",
+        "type": "official",
+        "fields": [
+          "processor",
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://www.motorola.com/gb/en/p/phones/moto-g/84-5g/pmipmgf35mx",
+        "type": "official",
+        "fields": [
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "UK"
+      },
+      {
+        "url": "https://motorolanews.com/the-trend-of-pantone-colors-vegan-leather-finish-arrive-to-new-moto-g-generation/",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Secondary source only.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "motorola-edge-50-pro",
+    "manufacturer": "motorola",
+    "name": "Edge 50 Pro",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 7 Gen 3",
+    "gpu": null,
+    "displayInches": 6.7,
+    "resolution": "2712x1220",
+    "refreshHz": 144,
+    "ramGb": null,
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Motorola_Edge_50_series",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Motorola_Edge_50_series",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "GSMArena-derived values were removed on 30 December 2026; gaps were refilled from the sources listed where possible. Secondary source only; Motorola support page could not be fetched (robots disallowed). Category is a judgement call (upper midrange). RAM options are an interpretation of \"up to 12GB\" plus a regional 8 GB model.",
+    "variant": null,
+    "conflicts": [
+      {
+        "field": "ramGb",
+        "values": [
+          "up to 12",
+          "8 (India model)"
+        ],
+        "resolution": "Unknown: no single list is stated."
+      }
+    ]
+  },
+  {
+    "id": "xiaomi-13t",
+    "manufacturer": "xiaomi",
+    "name": "Xiaomi 13T",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "MediaTek Dimensity 8200-Ultra",
+    "gpu": "Mali-G610",
+    "displayInches": 6.67,
+    "resolution": "2712x1220",
+    "refreshHz": 144,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "MIUI 14 (Android 13)",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/xiaomi-13t-leica/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.notebookcheck.net/Xiaomi-13T-launches-with-competitive-pricing-and-four-years-of-Android-OS-updates.755641.0.html",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "RAM per global page.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "xiaomi-14t",
+    "manufacturer": "xiaomi",
+    "name": "Xiaomi 14T",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "MediaTek Dimensity 8300-Ultra",
+    "gpu": "Arm Mali-G615 MC6",
+    "displayInches": 6.67,
+    "resolution": "2712x1220",
+    "refreshHz": 144,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Xiaomi HyperOS",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/xiaomi-14t/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.notebookcheck.net/Xiaomi-14T-and-14T-Pro-debut-globally-with-4-000-nit-144-Hz-displays-powerhouse-chipsets-and-impressive-cameras.894211.0.html",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "displayInches"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "Global page lists 12GB only; other regions may differ.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "xiaomi-15",
+    "manufacturer": "xiaomi",
+    "name": "Xiaomi 15",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Snapdragon 8 Elite",
+    "gpu": "Adreno",
+    "displayInches": 6.36,
+    "resolution": "2670x1200",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5240,
+    "osAtLaunch": "Xiaomi HyperOS 2",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/xiaomi-15/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.wikiwand.com/en/articles/Xiaomi_15",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "Global variant; China variant may differ in battery and RAM. Announced Oct 2024; global launch March 2025.",
+    "variant": "Global",
+    "conflicts": []
+  },
+  {
+    "id": "redmi-13c",
+    "manufacturer": "redmi",
+    "name": "Redmi 13C",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "MediaTek Helio G85",
+    "gpu": "Arm Mali-G52 MC2",
+    "displayInches": 6.74,
+    "resolution": "1600x720",
+    "refreshHz": 90,
+    "ramGb": [
+      4,
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "MIUI 14 (Android 13)",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/redmi-13c/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Redmi_13C",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "4G model; the 13C 5G is a different device.",
+    "variant": "4G",
+    "conflicts": []
+  },
+  {
+    "id": "redmi-note-13-pro-5g",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 13 Pro 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "Snapdragon 7s Gen 2",
+    "gpu": "Adreno",
+    "displayInches": 6.67,
+    "resolution": "2712x1220",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5100,
+    "osAtLaunch": "MIUI 14",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/redmi-note-13-pro-5g/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Redmi_Note_13",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "Global variant; other regional variants may differ. releaseYear is the China launch (Sept 2023); global date not confirmed on fetched pages.",
+    "variant": "Global 5G",
+    "conflicts": []
+  },
+  {
+    "id": "redmi-note-14-5g",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 14 5G",
+    "releaseYear": 2025,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 7025-Ultra",
+    "gpu": "IMG BXM-8-256",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8,
+      12
+    ],
+    "batteryMah": 5110,
+    "osAtLaunch": "Xiaomi HyperOS",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/redmi-note-14-5g/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.notebookcheck.net/Xiaomi-releases-Redmi-Note-14-5G-globally-with-same-108-MP-camera-as-older-Redmi-Note-13-5G.945062.0.html",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "Global 5G variant; China/India variants may differ. releaseYear is the global launch (Jan 2025); the China model (2024) is a different variant, and the global design reached India in Dec 2024.",
+    "variant": "Global 5G",
+    "conflicts": []
+  },
+  {
+    "id": "poco-x6-pro",
+    "manufacturer": "poco",
+    "name": "POCO X6 Pro",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 8300-Ultra",
+    "gpu": "Mali-G615",
+    "displayInches": 6.67,
+    "resolution": "2712x1220",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Xiaomi HyperOS",
+    "sources": [
+      {
+        "url": "https://www.po.co/global/product/poco-x6-pro/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.androidauthority.com/p-3401284",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "poco-f6",
+    "manufacturer": "poco",
+    "name": "POCO F6",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "Snapdragon 8s Gen 3",
+    "gpu": "Adreno",
+    "displayInches": 6.67,
+    "resolution": "2712x1220",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Xiaomi HyperOS",
+    "sources": [
+      {
+        "url": "https://www.po.co/global/product/poco-f6/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://9to5google.com/2024/05/23/poco-f6-launch/",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "poco-m6-pro",
+    "manufacturer": "poco",
+    "name": "POCO M6 Pro",
+    "releaseYear": 2024,
+    "category": "budget",
+    "processor": "MediaTek Helio G99-Ultra",
+    "gpu": "Arm Mali-G57 MC2",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "MIUI 14 for POCO",
+    "sources": [
+      {
+        "url": "https://www.po.co/global/product/poco-m6-pro/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://handwiki.org/wiki/Engineering:Poco_M6_Pro",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "4G model; a different 5G phone shares the name in some markets.",
+    "variant": "4G",
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-12",
+    "manufacturer": "oneplus",
+    "name": "OnePlus 12",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Snapdragon 8 Gen 3",
+    "gpu": "Adreno 750",
+    "displayInches": 6.82,
+    "resolution": "3168x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      12,
+      16
+    ],
+    "batteryMah": 5400,
+    "osAtLaunch": "OxygenOS 14.0 (Android 14)",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/global/12/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.wikiwand.com/en/articles/OnePlus_12",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "Global page. Announced in China Dec 2023; global launch was later (not verified on a fetched page).",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-nord-4",
+    "manufacturer": "oneplus",
+    "name": "OnePlus Nord 4",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "Snapdragon 7+ Gen 3",
+    "gpu": "Adreno 732",
+    "displayInches": 6.74,
+    "resolution": "2772x1240",
+    "refreshHz": 120,
+    "ramGb": [
+      12,
+      16
+    ],
+    "batteryMah": 5500,
+    "osAtLaunch": "OxygenOS 14.1 (Android 14)",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/global/nord-4/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://9to5google.com/2024/07/16/oneplus-nord-4/",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "Global page lists 12/16GB; some markets may also sell other RAM options.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-13",
+    "manufacturer": "oneplus",
+    "name": "OnePlus 13",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Snapdragon 8 Elite",
+    "gpu": "Adreno 830",
+    "displayInches": 6.82,
+    "resolution": "3168x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      12,
+      16
+    ],
+    "batteryMah": 6000,
+    "osAtLaunch": "OxygenOS 15.0 (Android 15)",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/global/13/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.wikiwand.com/en/articles/OnePlus_13",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "Global version; China version ships ColorOS. Announced Oct 2024 in China; international launch Jan 2025.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "oppo-reno12-5g",
+    "manufacturer": "oppo",
+    "name": "OPPO Reno12 5G",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 7300-Energy",
+    "gpu": "Arm Mali-G615",
+    "displayInches": 6.7,
+    "resolution": "2412x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "ColorOS 14.1",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-reno/reno12/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.oppo.com/in/newsroom/press/oppo-india-launches-reno12-5g-series/",
+        "type": "official",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "RAM options are those on the global (en) page; other markets may differ. Battery is typical value.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "oppo-a60",
+    "manufacturer": "oppo",
+    "name": "OPPO A60",
+    "releaseYear": 2024,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 680",
+    "gpu": "Adreno 610",
+    "displayInches": 6.67,
+    "resolution": "1604x720",
+    "refreshHz": 90,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "ColorOS 14.0.1",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-a/a60/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://phonesdata.com/en/smartphones/oppo/a60-5464522/",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "RAM options are those on the global (en) page. Battery is typical value. Release year rests on a minor spec aggregator.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "realme-c67",
+    "manufacturer": "realme",
+    "name": "realme C67",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "Snapdragon 685",
+    "gpu": "Adreno 610",
+    "displayInches": 6.72,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14, realme UI",
+    "sources": [
+      {
+        "url": "https://www.realme.com/my/realme-c67/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.technobaboy.com/2023/12/19/realme-c67-4g-specs-price/",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "4G model (Malaysia page, LTE bands only). A separate C67 5G exists with different hardware and is not covered here. RAM options are Malaysia's. Year is from dated launch coverage (19 Dec 2023, Indonesia).",
+    "variant": "4G",
+    "conflicts": []
+  },
+  {
+    "id": "realme-12-pro-plus-5g",
+    "manufacturer": "realme",
+    "name": "realme 12 Pro+ 5G",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "Snapdragon 7s Gen 2",
+    "gpu": "Adreno 710",
+    "displayInches": 6.7,
+    "resolution": "2412x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14, realme UI 5.0",
+    "sources": [
+      {
+        "url": "https://www.realme.com/mea-ar/realme-12-pro-plus/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Realme_products",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "Middle East page; RAM options may differ by region.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "realme-gt-6",
+    "manufacturer": "realme",
+    "name": "realme GT 6",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Snapdragon 8s Gen 3",
+    "gpu": "Adreno 735",
+    "displayInches": 6.78,
+    "resolution": "2780x1264",
+    "refreshHz": 120,
+    "ramGb": [
+      12,
+      16
+    ],
+    "batteryMah": 5500,
+    "osAtLaunch": "Android 14, realme UI 5.0",
+    "sources": [
+      {
+        "url": "https://www.realme.com/my/realme-gt-6/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Realme_GT_Series",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "gpu"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "Malaysia page; other regions may offer an 8 GB variant (not verified from a usable source). GPU model not named on the page. Wikipedia lists 8/12/16 GB RAM across variants.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "vivo-v40",
+    "manufacturer": "vivo",
+    "name": "vivo V40",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 7 Gen 3",
+    "gpu": "Adreno 720",
+    "displayInches": 6.78,
+    "resolution": "2800x1260",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5500,
+    "osAtLaunch": "Android 14, Funtouch OS 14",
+    "sources": [
+      {
+        "url": "https://vivo.com/eu/products/param/v40-5g",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Vivo_V40",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "gpu"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "Official figures are from the EU V40 5G page; RAM options may differ by region.",
+    "variant": "EU 5G",
+    "conflicts": []
+  },
+  {
+    "id": "huawei-pura-70",
+    "manufacturer": "huawei",
+    "name": "HUAWEI Pura 70",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Kirin 9000S1",
+    "gpu": null,
+    "displayInches": 6.6,
+    "resolution": "2760x1256",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4900,
+    "osAtLaunch": "HarmonyOS 4.2 (China); EMUI 14.2 (global)",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Huawei_Pura_70",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://gizchina.com/2024/04/18/huawei-pura-70-pura-70-pro-pro-launched/amp",
+        "type": "secondary",
+        "fields": [
+          "processor",
+          "refreshHz"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.notebookcheck.net/Huawei-Pura-70.857728.0.html",
+        "type": "secondary",
+        "fields": [
+          "resolution",
+          "ramGb"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://consumer.huawei.com/sa-en/phones/pura70/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "Saudi Arabia"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Huawei_Pura_70",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "displayInches"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "Processor confirmed on Huawei's Saudi Arabia page. RAM is the configuration listed there.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "huawei-nova-12i",
+    "manufacturer": "huawei",
+    "name": "HUAWEI nova 12i",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "Snapdragon 680",
+    "gpu": "Adreno 610",
+    "displayInches": 6.7,
+    "resolution": "2388x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": null,
+    "sources": [
+      {
+        "url": "https://www.huaweicentral.com/huawei-nova-12i-12s-and-12-se-launched-check-price-and-availability/",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.huaweicentral.com/huawei-nova-12i-equips-emui-14-108mp-main-camera-5000mah-battery-and-more/",
+        "type": "secondary",
+        "fields": [],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "4G phone. Notebookcheck's spec table says HarmonyOS instead of EMUI.",
+    "variant": null,
+    "conflicts": [
+      {
+        "field": "osAtLaunch",
+        "values": [
+          "EMUI 14",
+          "HarmonyOS (Notebookcheck table)"
+        ],
+        "resolution": "Unknown: sources disagree."
+      }
+    ]
+  },
+  {
+    "id": "honor-x9b",
+    "manufacturer": "honor",
+    "name": "HONOR X9b",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "Snapdragon 6 Gen 1",
+    "gpu": "Adreno 710",
+    "displayInches": 6.78,
+    "resolution": "2652x1220",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5800,
+    "osAtLaunch": "Android 13, MagicOS 7.2",
+    "sources": [
+      {
+        "url": "https://www.honor.com/ph/phones/honor-x9b/spec/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Honor_X9b",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.honor.com/mea/phones/honor-x9b/spec/",
+        "type": "official",
+        "fields": [
+          "processor"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "Middle East and Africa"
+      },
+      {
+        "url": "https://www.honor.com/global/phones/honor-x9b/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "Global"
+      }
+    ],
+    "notes": "5G model. Wikipedia's infobox says 2652x1200 while its body says 1220x2652; 1220 recorded. Official values are from page metadata.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "honor-200",
+    "manufacturer": "honor",
+    "name": "HONOR 200",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "Snapdragon 7 Gen 3",
+    "gpu": "Adreno 720",
+    "displayInches": 6.7,
+    "resolution": "2664x1200",
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": 5200,
+    "osAtLaunch": "Android 14, MagicOS 8.0",
+    "sources": [
+      {
+        "url": "https://www.mobilkanal.com/en/reviews/honor-200-review-specs-display-camera-and-battery",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.honor.com/ph/phones/honor-200/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "Philippines"
+      },
+      {
+        "url": "https://www.o2.co.uk/help/phones-sims-and-devices/honor/200-5g-android-14/specifications",
+        "type": "secondary",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "UK (O2 carrier)"
+      }
+    ],
+    "notes": "HONOR Philippines page confirms processor, screen, refresh rate, battery and MagicOS. GPU and Android version rest on a UK carrier page; release year on a minor secondary site.",
+    "variant": null,
+    "conflicts": [
+      {
+        "field": "ramGb",
+        "values": [
+          "8/12/16 (mobilkanal)",
+          "8/12 (O2 UK)"
+        ],
+        "resolution": "Unknown: lists differ, probably by market."
+      }
+    ]
+  },
+  {
+    "id": "infinix-note-40-pro",
+    "manufacturer": "infinix",
+    "name": "Infinix Note 40 Pro 5G",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 7020",
+    "gpu": null,
+    "displayInches": 6.78,
+    "resolution": "2436x1080",
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": 5000,
+    "osAtLaunch": null,
+    "sources": [
+      {
+        "url": "https://www.infinixmobility.com/NOTE-40-Pro-5G",
+        "type": "official",
+        "fields": [
+          "processor",
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://nextrift.com/202433620/",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://wap.my.infinixmobility.com/NOTE-40-Pro-5G",
+        "type": "official",
+        "fields": [
+          "processor",
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "Malaysia"
+      }
+    ],
+    "notes": "5G variant. The 4G Note 40 Pro differs (Helio G99 Ultimate, 70W). Base RAM not stated on pages used.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "infinix-gt-20-pro",
+    "manufacturer": "infinix",
+    "name": "Infinix GT 20 Pro",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 8200 Ultimate",
+    "gpu": "Mali-G610 MC6",
+    "displayInches": 6.78,
+    "resolution": null,
+    "refreshHz": 144,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14, XOS 14",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Infinix_GT_20_Pro",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "gpu",
+          "displayInches",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.infinixmobility.com/GT-20-Pro",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31",
+        "variant": "Global"
+      }
+    ],
+    "notes": "A review (noypigeeks) gives 2400x1080.",
+    "variant": null,
+    "conflicts": [
+      {
+        "field": "resolution",
+        "values": [
+          "2436x1080",
+          "2400x1080 (one review)"
+        ],
+        "resolution": "Unknown: sources disagree; maker states only FHD+."
+      }
+    ]
+  },
+  {
+    "id": "tecno-spark-20-pro",
+    "manufacturer": "tecno",
+    "name": "TECNO Spark 20 Pro",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "MediaTek Helio G99",
+    "gpu": "Mali-G57 MP2",
+    "displayInches": 6.78,
+    "resolution": "2436x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, HiOS 13",
+    "sources": [
+      {
+        "url": "https://www.lowyat.net/2023/312945/tecno-annouces-the-spark-20-pro/",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "processor",
+          "displayInches",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://www.notebookcheck.net/Tecno-Spark-20-Pro-smartphone-review-Surprisingly-good-cameras-for-under-EUR200.805680.0.html",
+        "type": "secondary",
+        "fields": [
+          "resolution",
+          "gpu"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "4G model (a 5G version is separate). Launch OS uncertain: Notebookcheck's review unit is listed with Android 14.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "tecno-camon-30",
+    "manufacturer": "tecno",
+    "name": "TECNO Camon 30 4G",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "MediaTek Helio G99 Ultimate",
+    "gpu": "Mali-G57 MC2",
+    "displayInches": 6.78,
+    "resolution": "2436x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14, HiOS 14",
+    "sources": [
+      {
+        "url": "https://www.tecno.com/ke/phones/product-detail/product/camon-30/",
+        "type": "official",
+        "fields": [
+          "batteryMah"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://root-nation.com/en/gadgets-en/smartphones-en/en-tecno-camon-30-review/?amp=",
+        "type": "secondary",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-30"
+      },
+      {
+        "url": "https://themobileindian.com/news/tecno-camon-30-series-unveiled-at-mwc-2024-details-about-all-4-models",
+        "type": "secondary",
+        "fields": [
+          "releaseYear"
+        ],
+        "accessed": "2026-12-30"
+      }
+    ],
+    "notes": "4G variant; Camon 30 5G uses Dimensity 7020. RAM is the reviewed unit only; other options may exist.",
+    "variant": "4G",
+    "conflicts": []
+  }
+];
