@@ -2819,5 +2819,150 @@ export const devices: DeviceRecord[] = [
     "conflicts": []
   }
 
+,
+
+  {
+    "id": "motorola-edge-50-fusion",
+    "manufacturer": "motorola",
+    "name": "Motorola Edge 50 Fusion",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 7s Gen 2",
+    "gpu": "Adreno 710",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 144,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://motorola-mobility-en-xp--tst1.custhelp.com/app/answers/detail/a_id/187366",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Motorola support specification for the listed regional variant. RAM and refresh-rate availability can vary by market.",
+    "variant": "Regional variants may differ",
+    "conflicts": []
+  },
+  {
+    "id": "motorola-edge-50-neo",
+    "manufacturer": "motorola",
+    "name": "Motorola Edge 50 Neo",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": null,
+    "gpu": null,
+    "displayInches": 6.4,
+    "resolution": null,
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": 4310,
+    "osAtLaunch": null,
+    "sources": [
+      {
+        "url": "https://www.motorola.com/gb/en/p/phones/motorola-edge/50-neo/pmipmgz38mq?pn=PB310028GB",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Official Motorola product page confirms display size, refresh rate and battery capacity. Other hardware fields remain unknown in this source record.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "motorola-edge-60-fusion",
+    "manufacturer": "motorola",
+    "name": "Motorola Edge 60 Fusion",
+    "releaseYear": 2025,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 7400",
+    "gpu": "Arm Mali-G615 MC2",
+    "displayInches": 6.67,
+    "resolution": "2712x1220",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5500,
+    "osAtLaunch": "Android 15",
+    "sources": [
+      {
+        "url": "https://motorola-mobility-en-in--dev3.custhelp.com/app/answers/detail/a_id/187360/~/specifications---motorola-edge-60-fusion",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Motorola support specifications for India variant; battery and RAM configurations may vary by region.",
+    "variant": "India variant",
+    "conflicts": []
+  },
+  {
+    "id": "motorola-edge-60-pro",
+    "manufacturer": "motorola",
+    "name": "Motorola Edge 60 Pro",
+    "releaseYear": 2025,
+    "category": "flagship",
+    "processor": "MediaTek Dimensity 8350",
+    "gpu": "Arm Mali-G615 MC6",
+    "displayInches": 6.7,
+    "resolution": "2712x1220",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 6000,
+    "osAtLaunch": "Android 15",
+    "sources": [
+      {
+        "url": "https://motorola-mobility-en-in--tst3.custhelp.com/app/answers/detail/a_id/185971",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Motorola support page for a regional configuration. Other markets can have different RAM and storage variants.",
+    "variant": "12GB RAM regional configuration",
+    "conflicts": []
+  }
 
 ];
