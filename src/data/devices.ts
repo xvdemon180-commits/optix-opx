@@ -5819,5 +5819,240 @@ export const devices: DeviceRecord[] = [
     "variant": "5G Exynos variant",
     "conflicts": []
   }
+,
+
+  {
+    "id": "oneplus-10-pro",
+    "manufacturer": "oneplus",
+    "name": "OnePlus 10 Pro",
+    "releaseYear": 2022,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 1",
+    "gpu": "Adreno 730",
+    "displayInches": 6.7,
+    "resolution": "3216x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 12, OxygenOS",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/global/10-pro/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; memory configurations vary by region.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-11",
+    "manufacturer": "oneplus",
+    "name": "OnePlus 11 5G",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 2",
+    "gpu": "Adreno 740",
+    "displayInches": 6.7,
+    "resolution": "3216x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      16
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, OxygenOS 13",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/global/11/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; configurations vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-nord-3-5g",
+    "manufacturer": "oneplus",
+    "name": "OnePlus Nord 3 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 9000",
+    "gpu": "Arm Mali-G710 MC10",
+    "displayInches": 6.74,
+    "resolution": "2772x1240",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      16
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, OxygenOS 13.1",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/global/nord-3-5g/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; RAM and storage configurations vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "redmi-note-11-pro-5g",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 11 Pro 5G",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 695",
+    "gpu": "Adreno 619",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11, MIUI 13",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/redmi-note-11-pro-5g/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; memory configurations vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s21-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S21 5G",
+    "releaseYear": 2021,
+    "category": "flagship",
+    "processor": "Samsung Exynos 2100",
+    "gpu": "Mali-G78 MP14",
+    "displayInches": 6.2,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 11, One UI 3.1",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/media-assets/galaxy_s21?tab=specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://www.samsung.com/ae/business/smartphones/galaxy-s/galaxy-s21-5g-g991-sm-g991bzagmea/",
+        "type": "official",
+        "fields": [
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf Exynos 2100 configuration; chipset differs in some markets.",
+    "variant": "5G Exynos variant",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s20-ultra",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S20 Ultra",
+    "releaseYear": 2020,
+    "category": "flagship",
+    "processor": "Samsung Exynos 990",
+    "gpu": "Mali-G77 MP11",
+    "displayInches": 6.9,
+    "resolution": "3200x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 10, One UI 2.1",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/global/introducing-the-samsung-galaxy-s20-change-the-way-you-experience-the-world",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz"
+        ],
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://www.samsung.com/lb/business/smartphones/galaxy-s/galaxy-s20-ultra-sm-g988bzaumid/",
+        "type": "official",
+        "fields": [
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Regional chipset variants exist; this record represents Exynos 990 model.",
+    "variant": "Exynos 4G/5G regional variant",
+    "conflicts": []
+  }
 
 ];
