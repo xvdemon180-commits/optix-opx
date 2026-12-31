@@ -9427,5 +9427,297 @@ export const devices: DeviceRecord[] = [
     "variant": "4G",
     "conflicts": []
   }
+,
+
+  {
+    "id": "redmi-note-11s",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 11S",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "MediaTek Helio G96",
+    "gpu": "Mali-G57 MC2",
+    "displayInches": 6.43,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11, MIUI 13",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/redmi-note-11s/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; memory options vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "redmi-note-11-pro-4g",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 11 Pro 4G",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "MediaTek Helio G96",
+    "gpu": "Mali-G57 MC2",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11, MIUI 13",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/redmi-note-11-pro/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "4G model; do not merge with Redmi Note 11 Pro 5G, which uses different hardware.",
+    "variant": "4G",
+    "conflicts": []
+  },
+  {
+    "id": "redmi-10",
+    "manufacturer": "redmi",
+    "name": "Redmi 10",
+    "releaseYear": 2021,
+    "category": "budget",
+    "processor": "MediaTek Helio G88",
+    "gpu": "Mali-G52",
+    "displayInches": 6.5,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      4,
+      6
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11, MIUI 12.5",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/redmi-10/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; configurations vary by region.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "poco-m4-pro-4g",
+    "manufacturer": "poco",
+    "name": "POCO M4 Pro 4G",
+    "releaseYear": 2022,
+    "category": "budget",
+    "processor": "MediaTek Helio G96",
+    "gpu": "Mali-G57 MC2",
+    "displayInches": 6.43,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11, MIUI 13 for POCO",
+    "sources": [
+      {
+        "url": "https://www.po.co/global/poco-m4-pro/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "4G model; separate from POCO M4 Pro 5G.",
+    "variant": "4G",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a13",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A13",
+    "releaseYear": 2022,
+    "category": "budget",
+    "processor": "Samsung Exynos 850",
+    "gpu": "Mali-G52 MP1",
+    "displayInches": 6.6,
+    "resolution": "2408x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      4,
+      6
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 12, One UI 4.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a13-black-128gb-sm-a135fzkhmea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf 4G model; memory variants vary by market.",
+    "variant": "4G",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a04s",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A04s",
+    "releaseYear": 2022,
+    "category": "budget",
+    "processor": "Samsung Exynos 850",
+    "gpu": "Mali-G52 MP1",
+    "displayInches": 6.5,
+    "resolution": "1600x720",
+    "refreshHz": 90,
+    "ramGb": [
+      3,
+      4
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 12, One UI Core 4.1",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a04s?tab=specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "LTE model; memory options vary by market.",
+    "variant": "4G",
+    "conflicts": []
+  },
+  {
+    "id": "realme-10-pro-5g",
+    "manufacturer": "realme",
+    "name": "realme 10 Pro 5G",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 695",
+    "gpu": "Adreno 619",
+    "displayInches": 6.72,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, realme UI 4.0",
+    "sources": [
+      {
+        "url": "https://www.realme.com/global/realme-10-pro/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global 5G model; memory configurations vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "realme-10-pro-plus-5g",
+    "manufacturer": "realme",
+    "name": "realme 10 Pro+ 5G",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 920",
+    "gpu": "Mali-G68",
+    "displayInches": 6.7,
+    "resolution": "2412x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, realme UI 4.0",
+    "sources": [
+      {
+        "url": "https://www.realme.com/mea-en/realme-10-pro-plus/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "MEA model; RAM and storage combinations vary by region.",
+    "variant": "5G",
+    "conflicts": []
+  }
 
 ];
