@@ -7434,5 +7434,232 @@ export const devices: DeviceRecord[] = [
     "variant": "16GB configuration",
     "conflicts": []
   }
+,
+
+  {
+    "id": "apple-iphone-se-2",
+    "manufacturer": "apple",
+    "name": "Apple iPhone SE (2nd generation)",
+    "releaseYear": 2020,
+    "category": "legacy",
+    "processor": "Apple A13 Bionic",
+    "gpu": "Apple 4-core GPU",
+    "displayInches": 4.7,
+    "resolution": "1334x750",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 13.4",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-gb/111882",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "processor",
+          "gpu"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM or battery capacity in the technical specification page.",
+    "variant": "2nd generation",
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-8",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 8",
+    "releaseYear": 2017,
+    "category": "legacy",
+    "processor": "Apple A11 Bionic",
+    "gpu": null,
+    "displayInches": 4.7,
+    "resolution": "1334x750",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 11",
+    "sources": [
+      {
+        "url": "https://support.apple.com/ar-om/111976",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM or battery capacity in the technical specification page.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-8-plus",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 8 Plus",
+    "releaseYear": 2017,
+    "category": "legacy",
+    "processor": "Apple A11 Bionic",
+    "gpu": null,
+    "displayInches": 5.5,
+    "resolution": "1920x1080",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 11",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-us/111950",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM or battery capacity in the technical specification page.",
+    "variant": "Plus",
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-7",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 7",
+    "releaseYear": 2016,
+    "category": "legacy",
+    "processor": "Apple A10 Fusion",
+    "gpu": null,
+    "displayInches": 4.7,
+    "resolution": "1334x750",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 10",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-us/111943",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM or battery capacity in the technical specification page.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-3a",
+    "manufacturer": "google",
+    "name": "Google Pixel 3a",
+    "releaseYear": 2019,
+    "category": "legacy",
+    "processor": "Qualcomm Snapdragon 670",
+    "gpu": "Adreno 615",
+    "displayInches": 5.6,
+    "resolution": "2220x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 3000,
+    "osAtLaunch": "Android 9",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/16043605?hl=en-AS",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "processor",
+          "gpu",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google official Pixel hardware specifications.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-3-xl",
+    "manufacturer": "google",
+    "name": "Google Pixel 3 XL",
+    "releaseYear": 2018,
+    "category": "legacy",
+    "processor": "Qualcomm Snapdragon 845",
+    "gpu": "Adreno 630",
+    "displayInches": 6.3,
+    "resolution": "2960x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 3430,
+    "osAtLaunch": "Android 9",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/16043605?hl=en-419Open",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "processor",
+          "gpu",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google official Pixel hardware specifications.",
+    "variant": "XL",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-note10-plus",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy Note10+",
+    "releaseYear": 2019,
+    "category": "legacy",
+    "processor": "Samsung Exynos 9825",
+    "gpu": "Mali-G76 MP12",
+    "displayInches": 6.8,
+    "resolution": "3040x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4300,
+    "osAtLaunch": "Android 9, One UI",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/global/introducing-galaxy-note10-designed-to-bring-passions-to-life-with-next-level-power",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Regional processor variants exist; this record represents the Exynos model.",
+    "variant": "Plus Exynos variant",
+    "conflicts": []
+  }
 
 ];
