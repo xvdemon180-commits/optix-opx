@@ -42,7 +42,9 @@ export default function App() {
     oneplus:"https://cdn.simpleicons.org/oneplus/ffffff", oppo:"https://cdn.simpleicons.org/oppo/ffffff",
     realme:"https://cdn.simpleicons.org/realme/ffffff", vivo:"https://cdn.simpleicons.org/vivo/ffffff",
     huawei:"https://cdn.simpleicons.org/huawei/ffffff", honor:"https://cdn.simpleicons.org/honor/ffffff",
-    infinix:"https://cdn.simpleicons.org/infinix/ffffff", tecno:"https://cdn.simpleicons.org/tecno/ffffff"
+    infinix:"https://cdn.simpleicons.org/infinix/ffffff", tecno:"https://cdn.simpleicons.org/tecno/ffffff",
+    sony:"https://cdn.simpleicons.org/sony/ffffff", nokia:"https://cdn.simpleicons.org/nokia/ffffff",
+    nothing:"https://cdn.simpleicons.org/nothing/ffffff", meizu:"https://cdn.simpleicons.org/meizu/ffffff"
   };
   const deviceImageUrls: Record<string,string> = {
     "apple-iphone-13":"https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/157/15727/15727229.jpg",
@@ -94,8 +96,8 @@ export default function App() {
     "samsung-galaxy-a25-5g":"https://www.virginmegastore.ae/en/electronics-accessories/mobiles-accessories/mobile-phones/smartphones/samsung-galaxy-a25-5g-smartphone-6gb-128gb-dual-sim---light-blue/p/333482",
     "google-pixel-7a":"https://www.imobily.eu/google-pixel-7a-8gb-128gb-sea-29767.html"
   };
-  const manufacturerNames: Record<string,string> = { apple:"Apple",google:"Google",asus:"ASUS",samsung:"Samsung",motorola:"Motorola",xiaomi:"Xiaomi",redmi:"Redmi",poco:"POCO",oneplus:"OnePlus",oppo:"OPPO",realme:"realme",vivo:"vivo",huawei:"HUAWEI",honor:"HONOR",infinix:"Infinix",tecno:"TECNO" };
-  const manufacturerMarks: Record<string,string> = { apple:"●",google:"G",asus:"A",samsung:"S",motorola:"M",xiaomi:"mi",redmi:"R",poco:"PO",oneplus:"1+",oppo:"O",realme:"r",vivo:"v",huawei:"H",honor:"H",infinix:"i",tecno:"T" };
+  const manufacturerNames: Record<string,string> = { apple:"Apple",google:"Google",asus:"ASUS",samsung:"Samsung",motorola:"Motorola",xiaomi:"Xiaomi",redmi:"Redmi",poco:"POCO",oneplus:"OnePlus",oppo:"OPPO",realme:"realme",vivo:"vivo",huawei:"HUAWEI",honor:"HONOR",infinix:"Infinix",tecno:"TECNO",sony:"Sony",nokia:"Nokia",nothing:"Nothing",meizu:"Meizu" };
+  const manufacturerMarks: Record<string,string> = { apple:"●",google:"G",asus:"A",samsung:"S",motorola:"M",xiaomi:"mi",redmi:"R",poco:"PO",oneplus:"1+",oppo:"O",realme:"r",vivo:"v",huawei:"H",honor:"H",infinix:"i",tecno:"T",sony:"S",nokia:"N",nothing:"N",meizu:"M" };
     const manufacturers = [...new Set(devices.map(device=>device.manufacturer))].sort((a,b)=>(manufacturerNames[a]||a).localeCompare(manufacturerNames[b]||b));
   const filteredDevices = useMemo(()=>devices.filter(device=>device.manufacturer===selectedMaker && (device.name+" "+(device.processor||"")).toLowerCase().includes(query.toLowerCase())),[selectedMaker,query]);
   const selectedDeviceRecord = devices.find(device=>device.id===selectedDevice) ?? null;
