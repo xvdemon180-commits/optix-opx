@@ -9,6 +9,39 @@
 </head>
 <body>
   <div id="root"></div>
+  <script>
+    (() => {
+      const showBootError = (title, detail) => {
+        const root = document.getElementById("root");
+        if (!root || root.dataset.opxReady === "true") return;
+        root.innerHTML = "";
+        const panel = document.createElement("main");
+        panel.style.cssText = "min-height:100vh;background:#080b12;color:#edf1f8;padding:40px 22px;font:16px Arial;direction:rtl";
+        const card = document.createElement("section");
+        card.style.cssText = "max-width:720px;margin:8vh auto;padding:28px;border:1px solid #344154;border-radius:18px;background:#101722";
+        const heading = document.createElement("h1");
+        heading.textContent = title;
+        const message = document.createElement("p");
+        message.textContent = "تعذر تشغيل واجهة OPTIX OPX. تفاصيل التشخيص:";
+        const pre = document.createElement("pre");
+        pre.style.cssText = "white-space:pre-wrap;overflow-wrap:anywhere;color:#ffcf9b;background:#080b12;padding:16px;border-radius:10px";
+        pre.textContent = String(detail || "لم يصل التطبيق إلى مرحلة التشغيل.");
+        const reload = document.createElement("button");
+        reload.textContent = "إعادة تحميل الموقع";
+        reload.style.cssText = "padding:12px 18px;border:0;border-radius:9px;background:#9bc8ff;color:#08111e;font-weight:700";
+        reload.onclick = () => location.reload();
+        card.append(heading,message,pre,reload);
+        panel.append(card);
+        root.append(panel);
+      };
+      window.addEventListener("error", event => showBootError("حدث خطأ أثناء تحميل الموقع", event.message || event.filename || "Unknown script error"));
+      window.addEventListener("unhandledrejection", event => showBootError("تعذر إكمال تشغيل الموقع", event.reason?.stack || event.reason?.message || event.reason));
+      window.setTimeout(() => {
+        const root = document.getElementById("root");
+        if (root && !root.hasChildNodes()) showBootError("واجهة الموقع لم تبدأ", "لم يتم تحميل React داخل الصفحة خلال 8 ثوانٍ. تحقق من تحميل ملفات JavaScript ومسار GitHub Pages.");
+      }, 8000);
+    })();
+  </script>
   <script type="module" src="/src/main.tsx"></script>
 </body>
 </html>
