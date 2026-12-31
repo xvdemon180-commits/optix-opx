@@ -9254,5 +9254,178 @@ export const devices: DeviceRecord[] = [
     "variant": "Pro",
     "conflicts": []
   }
+,
+
+  {
+    "id": "samsung-galaxy-a14-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A14 5G",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "Samsung Exynos 1330",
+    "gpu": "Mali-G68 MP2",
+    "displayInches": 6.6,
+    "resolution": "2408x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      4,
+      6
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, One UI 5.0",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a14-5g-black-128gb-sm-a146pzkgmea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf 5G variant; chipset may vary by region. Verify exact SKU before using chipset-specific tuning.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a33-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A33 5G",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "Samsung Exynos 1280",
+    "gpu": "Mali-G68",
+    "displayInches": 6.4,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 12, One UI 4.1",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a33-5g?tab=specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; RAM variants vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a42-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A42 5G",
+    "releaseYear": 2020,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 750G",
+    "gpu": "Adreno 619",
+    "displayInches": 6.6,
+    "resolution": "1600x720",
+    "refreshHz": 60,
+    "ramGb": [
+      6
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 10, One UI 2.5",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/sa_en/business/smartphones/galaxy-a/galaxy-a42-5g-sm-a426bzagmea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Saudi/Gulf 5G model.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "realme-9i",
+    "manufacturer": "realme",
+    "name": "realme 9i",
+    "releaseYear": 2022,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 680",
+    "gpu": "Adreno 610",
+    "displayInches": 6.6,
+    "resolution": "2412x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      4,
+      6
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11, realme UI 2.0",
+    "sources": [
+      {
+        "url": "https://www.realme.com/global/realme-9i/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "ramGb",
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; RAM configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "oppo-a58",
+    "manufacturer": "oppo",
+    "name": "OPPO A58",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "MediaTek Helio G85",
+    "gpu": "Mali-G52 MC2",
+    "displayInches": 6.72,
+    "resolution": "2400x1080",
+    "refreshHz": null,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, ColorOS 13.1",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-a/a58/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global CPH2577 model; refresh rate not confirmed on cited official page.",
+    "variant": "4G",
+    "conflicts": []
+  }
 
 ];
