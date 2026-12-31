@@ -4091,5 +4091,255 @@ export const devices: DeviceRecord[] = [
     "variant": "Pro Max",
     "conflicts": []
   }
+,
+
+  {
+    "id": "google-pixel-9-pro-xl",
+    "manufacturer": "google",
+    "name": "Google Pixel 9 Pro XL",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Google Tensor G4",
+    "gpu": null,
+    "displayInches": 6.8,
+    "resolution": "2992x1344",
+    "refreshHz": 120,
+    "ramGb": [
+      16
+    ],
+    "batteryMah": 5060,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/7158570?hl=en-AS",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google typical battery capacity. GPU model not named in the cited specifications.",
+    "variant": "Pro XL",
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-8",
+    "manufacturer": "google",
+    "name": "Google Pixel 8",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Google Tensor G3",
+    "gpu": null,
+    "displayInches": 6.2,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4575,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/7158570?hl=en-GB",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google typical battery capacity; GPU not specified in cited hardware page.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-8-pro",
+    "manufacturer": "google",
+    "name": "Google Pixel 8 Pro",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Google Tensor G3",
+    "gpu": null,
+    "displayInches": 6.7,
+    "resolution": "2992x1344",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5050,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/7158570?hl=en-GB",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google typical battery capacity; GPU not specified in cited hardware page.",
+    "variant": "Pro",
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-7",
+    "manufacturer": "google",
+    "name": "Google Pixel 7",
+    "releaseYear": 2022,
+    "category": "flagship",
+    "processor": "Google Tensor G2",
+    "gpu": null,
+    "displayInches": 6.3,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4355,
+    "osAtLaunch": "Android 13",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/7158570?hl=en",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "processor",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google typical battery capacity; GPU not specified in cited hardware page.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-7-pro",
+    "manufacturer": "google",
+    "name": "Google Pixel 7 Pro",
+    "releaseYear": 2022,
+    "category": "flagship",
+    "processor": "Google Tensor G2",
+    "gpu": null,
+    "displayInches": 6.7,
+    "resolution": "3120x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/7158570?hl=en-gb",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "processor",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google typical battery capacity; GPU not specified in cited hardware page.",
+    "variant": "Pro",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s24-plus",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S24+",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Samsung Exynos 2400",
+    "gpu": "Samsung Xclipse 940",
+    "displayInches": 6.7,
+    "resolution": "3120x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4900,
+    "osAtLaunch": "Android 14, One UI 6.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/smartphones/galaxy-s/galaxy-s24-plus-onyx-black-256gb-sm-s926bzkbmea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf SM-S926B configuration. Chipset can vary by market; this entry represents the Exynos regional variant.",
+    "variant": "Gulf Exynos variant",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s23-ultra",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S23 Ultra",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 2 for Galaxy",
+    "gpu": "Adreno 740",
+    "displayInches": 6.8,
+    "resolution": "3088x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, One UI 5.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/business/smartphones/galaxy-s/galaxy-s23-ultra-green-256gb-sm-s918bzgcmea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf 12GB+256GB configuration; battery is typical capacity.",
+    "variant": "Gulf",
+    "conflicts": []
+  }
 
 ];
