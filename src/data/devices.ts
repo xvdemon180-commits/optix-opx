@@ -8641,5 +8641,181 @@ export const devices: DeviceRecord[] = [
     "variant": null,
     "conflicts": []
   }
+,
+
+  {
+    "id": "samsung-galaxy-a23-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A23 5G",
+    "releaseYear": 2022,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 695",
+    "gpu": "Adreno 619",
+    "displayInches": 6.6,
+    "resolution": "2408x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      4,
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 12, One UI 4.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a23-5g-awesome-black-64gb-sm-a236ezkumea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf 5G model; RAM options vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a22-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A22 5G",
+    "releaseYear": 2021,
+    "category": "budget",
+    "processor": "MediaTek Dimensity 700",
+    "gpu": "Mali-G57 MC2",
+    "displayInches": 6.6,
+    "resolution": "2408x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      4,
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11, One UI Core 3.1",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a22_5g?tab=specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "5G model; RAM availability varies by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a12",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A12",
+    "releaseYear": 2020,
+    "category": "budget",
+    "processor": "Samsung Exynos 850",
+    "gpu": "Mali-G52 MP1",
+    "displayInches": 6.5,
+    "resolution": "1600x720",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 10, One UI 2.5",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/sg/business/smartphones/galaxy-a/galaxy-a12-sm-a127-sm-a127fzkhxsp/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Singapore SM-A127F 4G SKU; chipset may differ in some markets.",
+    "variant": "4G",
+    "conflicts": []
+  },
+  {
+    "id": "redmi-9",
+    "manufacturer": "redmi",
+    "name": "Redmi 9",
+    "releaseYear": 2020,
+    "category": "budget",
+    "processor": "MediaTek Helio G80",
+    "gpu": "Mali-G52 MC2",
+    "displayInches": 6.53,
+    "resolution": "2340x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      3,
+      4
+    ],
+    "batteryMah": 5020,
+    "osAtLaunch": "Android 10, MIUI 11",
+    "sources": [
+      {
+        "url": "https://www.mi.com/bd/redmi-9/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Bangladesh/global model; RAM options vary by region.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "realme-8-pro",
+    "manufacturer": "realme",
+    "name": "realme 8 Pro",
+    "releaseYear": 2021,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 720G",
+    "gpu": "Adreno 618",
+    "displayInches": 6.4,
+    "resolution": "2400x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 11, realme UI 2.0",
+    "sources": [
+      {
+        "url": "https://www.realme.com/global/realme-8-pro/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "ramGb",
+          "displayInches",
+          "resolution",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; memory options vary by market.",
+    "variant": "Pro",
+    "conflicts": []
+  }
 
 ];
