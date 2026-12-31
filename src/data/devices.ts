@@ -10944,5 +10944,304 @@ export const devices: DeviceRecord[] = [
     "variant": "Pro",
     "conflicts": []
   }
+,
+
+  {
+    "id": "apple-iphone-se-1",
+    "manufacturer": "apple",
+    "name": "Apple iPhone SE (1st generation)",
+    "releaseYear": 2016,
+    "category": "legacy",
+    "processor": "Apple A9",
+    "gpu": null,
+    "displayInches": 4,
+    "resolution": "1136x640",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 9.3",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-gb/112005",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM or battery capacity in the technical specifications.",
+    "variant": "1st generation",
+    "conflicts": []
+  },
+  {
+    "id": "apple-iphone-5s",
+    "manufacturer": "apple",
+    "name": "Apple iPhone 5s",
+    "releaseYear": 2013,
+    "category": "legacy",
+    "processor": "Apple A7",
+    "gpu": null,
+    "displayInches": 4,
+    "resolution": "1136x640",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "iOS 7",
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-us/111973",
+        "type": "official",
+        "fields": [
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Apple does not publish RAM or battery capacity in the technical specifications.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s7",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S7",
+    "releaseYear": 2016,
+    "category": "legacy",
+    "processor": "Samsung Exynos 8890",
+    "gpu": "Mali-T880 MP12",
+    "displayInches": 5.1,
+    "resolution": "2560x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 3000,
+    "osAtLaunch": "Android 6.0",
+    "sources": [
+      {
+        "url": "https://api.samsungmobilepress.com/press-releases/samsung-unveils-next-generation-smartphones-at-the-core-of-its-connected-galaxy-experience",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Exynos regional configuration; chipset variants may differ by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s7-edge",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S7 edge",
+    "releaseYear": 2016,
+    "category": "legacy",
+    "processor": "Samsung Exynos 8890",
+    "gpu": "Mali-T880 MP12",
+    "displayInches": 5.5,
+    "resolution": "2560x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 3600,
+    "osAtLaunch": "Android 6.0",
+    "sources": [
+      {
+        "url": "https://api.samsungmobilepress.com/press-releases/samsung-unveils-next-generation-smartphones-at-the-core-of-its-connected-galaxy-experience",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Exynos regional configuration; chipset variants may differ by market.",
+    "variant": "edge",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s6",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S6",
+    "releaseYear": 2015,
+    "category": "legacy",
+    "processor": "Samsung Exynos 7420",
+    "gpu": "Mali-T760 MP8",
+    "displayInches": 5.1,
+    "resolution": "2560x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      3
+    ],
+    "batteryMah": 2550,
+    "osAtLaunch": "Android 5.0",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/articles/beautifully-crafted-from-metal-and-glass-samsung-galaxy-s6-and-galaxy-s6-edge-define-whats-next-in-mobility",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Samsung launch specification; 3GB RAM and 2550mAh are model-family specifications.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s6-edge",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S6 edge",
+    "releaseYear": 2015,
+    "category": "legacy",
+    "processor": "Samsung Exynos 7420",
+    "gpu": "Mali-T760 MP8",
+    "displayInches": 5.1,
+    "resolution": "2560x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      3
+    ],
+    "batteryMah": 2600,
+    "osAtLaunch": "Android 5.0",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/articles/beautifully-crafted-from-metal-and-glass-samsung-galaxy-s6-and-galaxy-s6-edge-define-whats-next-in-mobility",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Samsung launch specification; edge model has a separate battery capacity from standard S6.",
+    "variant": "edge",
+    "conflicts": []
+  },
+  {
+    "id": "motorola-moto-g7",
+    "manufacturer": "motorola",
+    "name": "Motorola Moto G7",
+    "releaseYear": 2019,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 632",
+    "gpu": "Adreno 506",
+    "displayInches": 6.2,
+    "resolution": null,
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 3000,
+    "osAtLaunch": "Android 9",
+    "sources": [
+      {
+        "url": "https://en-gb.support.motorola.com/app/answers/detail/a_id/143891/~/moto-g7-specifications",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Motorola official support specification confirms Full HD+ display; pixel resolution left unknown in this record.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "redmi-5",
+    "manufacturer": "redmi",
+    "name": "Redmi 5",
+    "releaseYear": 2017,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 450",
+    "gpu": "Adreno 506",
+    "displayInches": 5.7,
+    "resolution": "1440x720",
+    "refreshHz": 60,
+    "ramGb": [
+      2,
+      3
+    ],
+    "batteryMah": 3300,
+    "osAtLaunch": "Android 7.1, MIUI 9",
+    "sources": [
+      {
+        "url": "https://www.mi.com/fr/redmi-5/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global/France model; memory configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "redmi-5-plus",
+    "manufacturer": "redmi",
+    "name": "Redmi 5 Plus",
+    "releaseYear": 2017,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 625",
+    "gpu": "Adreno 506",
+    "displayInches": 5.99,
+    "resolution": "2160x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      3,
+      4
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 7.1, MIUI 9",
+    "sources": [
+      {
+        "url": "https://www.mi.co.id/id/redmi-5-plus/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global/Indonesia model; RAM variants vary by market.",
+    "variant": "Plus",
+    "conflicts": []
+  }
 
 ];
