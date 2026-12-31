@@ -4341,5 +4341,156 @@ export const devices: DeviceRecord[] = [
     "variant": "Gulf",
     "conflicts": []
   }
+,
+
+  {
+    "id": "xiaomi-14-ultra",
+    "manufacturer": "xiaomi",
+    "name": "Xiaomi 14 Ultra",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 3",
+    "gpu": "Adreno GPU",
+    "displayInches": 6.73,
+    "resolution": "3200x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      16
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14, HyperOS",
+    "sources": [
+      {
+        "url": "https://www.mi.com/om/product/xiaomi-14-ultra/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Oman product specification page; 16GB+512GB configuration. Battery typical capacity.",
+    "variant": "Oman",
+    "conflicts": []
+  },
+  {
+    "id": "redmi-note-13-pro-plus-5g",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 13 Pro+ 5G",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 7200-Ultra",
+    "gpu": "Mali-G610",
+    "displayInches": 6.67,
+    "resolution": "2712x1220",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, MIUI 14",
+    "sources": [
+      {
+        "url": "https://www.mi.com/ae-en/product/redmi-note-13-pro-plus-5g/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "UAE global-market configuration; RAM and storage combinations vary by region.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "poco-f5",
+    "manufacturer": "poco",
+    "name": "POCO F5",
+    "releaseYear": 2023,
+    "category": "performance",
+    "processor": "Qualcomm Snapdragon 7+ Gen 2",
+    "gpu": "Adreno GPU",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, MIUI 14 for POCO",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/poco-f5/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global POCO F5 specification; configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "poco-f5-pro",
+    "manufacturer": "poco",
+    "name": "POCO F5 Pro",
+    "releaseYear": 2023,
+    "category": "performance",
+    "processor": "Qualcomm Snapdragon 8+ Gen 1",
+    "gpu": "Adreno GPU",
+    "displayInches": 6.67,
+    "resolution": "3200x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5160,
+    "osAtLaunch": "Android 13, MIUI 14 for POCO",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/poco-f5-pro/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global POCO F5 Pro specification; listed RAM/storage configurations.",
+    "variant": null,
+    "conflicts": []
+  }
 
 ];
