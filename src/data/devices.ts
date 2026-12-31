@@ -6513,5 +6513,185 @@ export const devices: DeviceRecord[] = [
     "variant": null,
     "conflicts": []
   }
+,
+
+  {
+    "id": "motorola-edge-40",
+    "manufacturer": "motorola",
+    "name": "Motorola Edge 40",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 8020",
+    "gpu": "Mali-G77 MC9",
+    "displayInches": 6.55,
+    "resolution": "2400x1080",
+    "refreshHz": 144,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4400,
+    "osAtLaunch": "Android 13",
+    "sources": [
+      {
+        "url": "https://www.motorola.in/smartphones-motorola-edge-40/p?skuId=335",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Motorola India 8GB+256GB variant.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "motorola-edge-30-pro",
+    "manufacturer": "motorola",
+    "name": "Motorola Edge 30 Pro",
+    "releaseYear": 2022,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 1",
+    "gpu": "Adreno 730",
+    "displayInches": 6.7,
+    "resolution": "2400x1080",
+    "refreshHz": 144,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 4800,
+    "osAtLaunch": "Android 12",
+    "sources": [
+      {
+        "url": "https://www.motorola.in/smartphones-motorola-edge-30-pro/p",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Motorola India listing; memory configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "motorola-edge-40-neo",
+    "manufacturer": "motorola",
+    "name": "Motorola Edge 40 Neo",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 7030",
+    "gpu": "Mali-G610 MC3",
+    "displayInches": 6.55,
+    "resolution": null,
+    "refreshHz": 144,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13",
+    "sources": [
+      {
+        "url": "https://www.motorola.in/smartphones-motorola-edge-40-neo/p?skuId=363",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Motorola official India page. Exact pixel resolution and GPU omitted from this entry.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "motorola-edge-30",
+    "manufacturer": "motorola",
+    "name": "Motorola Edge 30",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 778G+",
+    "gpu": "Adreno 642L",
+    "displayInches": 6.5,
+    "resolution": "2400x1080",
+    "refreshHz": 144,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 4020,
+    "osAtLaunch": "Android 12",
+    "sources": [
+      {
+        "url": "https://www.motorola.in/smartphones-motorola-edge-30-3/p?skuId=264",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Motorola India official specifications.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "motorola-razr-50-ultra",
+    "manufacturer": "motorola",
+    "name": "Motorola Razr 50 Ultra",
+    "releaseYear": 2024,
+    "category": "foldable",
+    "processor": "Qualcomm Snapdragon 8s Gen 3",
+    "gpu": "Adreno 735",
+    "displayInches": 6.9,
+    "resolution": "2640x1080",
+    "refreshHz": 165,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://www.motorola.in/smartphones-motorola-razr-50-ultra/p?skuId=433",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Foldable: displayInches and resolution refer to the inner display. External display has a separate refresh-rate specification; confirm regional chipset/RAM before treating as universal.",
+    "variant": "Ultra",
+    "conflicts": []
+  }
 
 ];
