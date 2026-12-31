@@ -10181,5 +10181,285 @@ export const devices: DeviceRecord[] = [
     "variant": null,
     "conflicts": []
   }
+,
+
+  {
+    "id": "redmi-note-8",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 8",
+    "releaseYear": 2019,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 665",
+    "gpu": "Adreno 610",
+    "displayInches": 6.3,
+    "resolution": "2340x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      4,
+      6
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 9, MIUI 10",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/redmi-note-8/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; memory configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "redmi-note-7",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 7",
+    "releaseYear": 2019,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 660",
+    "gpu": "Adreno 512",
+    "displayInches": 6.3,
+    "resolution": "2340x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      3,
+      4
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 9, MIUI 10",
+    "sources": [
+      {
+        "url": "https://www.mi.com/uk/redmi-note-7/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global/UK model; RAM variants vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "xiaomi-mi-a3",
+    "manufacturer": "xiaomi",
+    "name": "Xiaomi Mi A3",
+    "releaseYear": 2019,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 665",
+    "gpu": "Adreno 610",
+    "displayInches": 6.088,
+    "resolution": "1560x720",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 4030,
+    "osAtLaunch": "Android 9, Android One",
+    "sources": [
+      {
+        "url": "https://www.mi.com/uk/mi-a3/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Android One model; listed 4GB RAM configuration.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-m31",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy M31",
+    "releaseYear": 2020,
+    "category": "midrange",
+    "processor": "Samsung Exynos 9611",
+    "gpu": "Mali-G72 MP3",
+    "displayInches": 6.4,
+    "resolution": "2340x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      6
+    ],
+    "batteryMah": 6000,
+    "osAtLaunch": "Android 10, One UI 2.0",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/in/samsung-launches-the-megamonster-galaxy-m31-in-india",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "ramGb",
+          "processor",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "India launch configuration; other regional variants may differ.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-m21",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy M21",
+    "releaseYear": 2020,
+    "category": "midrange",
+    "processor": "Samsung Exynos 9611",
+    "gpu": "Mali-G72 MP3",
+    "displayInches": 6.4,
+    "resolution": "2340x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      4,
+      6
+    ],
+    "batteryMah": 6000,
+    "osAtLaunch": "Android 10, One UI 2.0",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/in/samsung-launches-wattamonster-galaxy-m21-with-6000mah-battery-48mp-camera-and-samoled-display",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "processor",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "India launch family; memory configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "vivo-y12",
+    "manufacturer": "vivo",
+    "name": "vivo Y12",
+    "releaseYear": 2019,
+    "category": "budget",
+    "processor": "MediaTek Helio P22",
+    "gpu": "PowerVR GE8320",
+    "displayInches": 6.35,
+    "resolution": "1544x720",
+    "refreshHz": 60,
+    "ramGb": [
+      3
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 9, Funtouch OS 9",
+    "sources": [
+      {
+        "url": "https://www.vivo.com/sa/en/products/param/y12",
+        "type": "official",
+        "fields": [
+          "processor",
+          "ramGb",
+          "batteryMah",
+          "displayInches",
+          "resolution",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Saudi/global 3GB+64GB model.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "huawei-y9-prime-2019",
+    "manufacturer": "huawei",
+    "name": "HUAWEI Y9 Prime 2019",
+    "releaseYear": 2019,
+    "category": "midrange",
+    "processor": "Huawei Kirin 710F",
+    "gpu": "Mali-G51 MP4",
+    "displayInches": 6.59,
+    "resolution": "2340x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 9, EMUI 9.1",
+    "sources": [
+      {
+        "url": "https://consumer.huawei.com/ae-en/community/details/topicId-106798/",
+        "type": "secondary",
+        "fields": [
+          "releaseYear",
+          "displayInches",
+          "resolution",
+          "processor",
+          "gpu",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Specification transcribed from Huawei Community; awaiting confirmation against an official product-specification page.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "oppo-a5-2020",
+    "manufacturer": "oppo",
+    "name": "OPPO A5 2020",
+    "releaseYear": 2019,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 665",
+    "gpu": "Adreno 610",
+    "displayInches": 6.5,
+    "resolution": "1600x720",
+    "refreshHz": 60,
+    "ramGb": [
+      3,
+      4
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 9, ColorOS 6.0.1",
+    "sources": [
+      {
+        "url": "https://ipics.oppo.com/oppo_nl/answer/Quick_Guide_OPPO_A5-2020_CPH1931-EU7.pdf#page=1",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "CPH1931 family; processor and memory configurations require confirmation for exact region.",
+    "variant": "2020",
+    "conflicts": []
+  }
 
 ];
