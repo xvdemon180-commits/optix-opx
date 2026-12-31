@@ -11243,5 +11243,252 @@ export const devices: DeviceRecord[] = [
     "variant": "Plus",
     "conflicts": []
   }
+,
+
+  {
+    "id": "google-pixel",
+    "manufacturer": "google",
+    "name": "Google Pixel (1st generation)",
+    "releaseYear": 2016,
+    "category": "legacy",
+    "processor": "Qualcomm Snapdragon 821",
+    "gpu": "Adreno 530",
+    "displayInches": 5,
+    "resolution": "1920x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 2770,
+    "osAtLaunch": "Android 7.1",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/16043605?hl=en-419Open",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google official Pixel hardware table; typical battery capacity.",
+    "variant": "1st generation",
+    "conflicts": []
+  },
+  {
+    "id": "google-pixel-xl",
+    "manufacturer": "google",
+    "name": "Google Pixel XL",
+    "releaseYear": 2016,
+    "category": "legacy",
+    "processor": "Qualcomm Snapdragon 821",
+    "gpu": "Adreno 530",
+    "displayInches": 5.5,
+    "resolution": "2560x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 3450,
+    "osAtLaunch": "Android 7.1",
+    "sources": [
+      {
+        "url": "https://support.google.com/pixelphone/answer/16043605?hl=en-419Open",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Google official Pixel hardware table; typical battery capacity.",
+    "variant": "XL",
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-6t",
+    "manufacturer": "oneplus",
+    "name": "OnePlus 6T",
+    "releaseYear": 2018,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 845",
+    "gpu": "Adreno 630",
+    "displayInches": 6.41,
+    "resolution": "2340x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      6,
+      8,
+      10
+    ],
+    "batteryMah": 3700,
+    "osAtLaunch": "Android 9, OxygenOS",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/global/6t/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; McLaren edition has a 10GB RAM configuration.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a8-2018",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A8 (2018)",
+    "releaseYear": 2018,
+    "category": "midrange",
+    "processor": "Samsung Exynos 7885",
+    "gpu": "Mali-G71 MP2",
+    "displayInches": 5.6,
+    "resolution": "2220x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 3000,
+    "osAtLaunch": "Android 7.1.1",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/articles/samsung-introduces-the-galaxy-a8-and-a8-with-dual-front-camera-large-infinity-display-and-added-everyday-features",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "2018 global model.",
+    "variant": "A8",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a8-plus-2018",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A8+ (2018)",
+    "releaseYear": 2018,
+    "category": "midrange",
+    "processor": "Samsung Exynos 7885",
+    "gpu": "Mali-G71 MP2",
+    "displayInches": 6,
+    "resolution": "2220x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      4,
+      6
+    ],
+    "batteryMah": 3500,
+    "osAtLaunch": "Android 7.1.1",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/articles/samsung-introduces-the-galaxy-a8-and-a8-with-dual-front-camera-large-infinity-display-and-added-everyday-features",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "2018 global model; 4GB and 6GB RAM variants.",
+    "variant": "A8+",
+    "conflicts": []
+  },
+  {
+    "id": "sony-xperia-xz3",
+    "manufacturer": "sony",
+    "name": "Sony Xperia XZ3",
+    "releaseYear": 2018,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 845",
+    "gpu": "Adreno 630",
+    "displayInches": 6,
+    "resolution": "2880x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      4
+    ],
+    "batteryMah": 3330,
+    "osAtLaunch": "Android 9",
+    "sources": [
+      {
+        "url": "https://www.sony.co.uk/electronics/support/mobile-phones-tablets-mobile-phones/xperia-xz3/specifications",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch",
+          "processor"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Sony official support specification.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "huawei-mate-20-pro",
+    "manufacturer": "huawei",
+    "name": "HUAWEI Mate 20 Pro",
+    "releaseYear": 2018,
+    "category": "flagship",
+    "processor": "Huawei Kirin 980",
+    "gpu": "Mali-G76 MP10",
+    "displayInches": 6.39,
+    "resolution": "3120x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 4200,
+    "osAtLaunch": "Android 9, EMUI 9.0",
+    "sources": [
+      {
+        "url": "https://consumer.huawei.com/jp/phones/mate20-pro/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Huawei official Japan specification; RAM configurations differ by region.",
+    "variant": "Pro",
+    "conflicts": []
+  }
 
 ];
