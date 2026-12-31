@@ -68,4 +68,3 @@ export default function App() {
     <footer><a className="brand footer-brand" href="#home"><span className="brand-mark"><Crosshair size={20}/></span><span>OPTIX <b>OPX</b><small>PLAY SMARTER. AIM BETTER.</small></span></a><span>{t.footer}</span><a href="#home" className="back-top">{lang==="ar"?"العودة للأعلى":"Back to top"} ↑</a></footer>
   </div>;
 }
-function ArrowLeftFix(){return <ArrowRight size={17}/>;}
