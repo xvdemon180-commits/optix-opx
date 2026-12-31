@@ -2537,5 +2537,287 @@ export const devices: DeviceRecord[] = [
     "notes": "4G variant; Camon 30 5G uses Dimensity 7020. RAM is the reviewed unit only; other options may exist.",
     "variant": "4G",
     "conflicts": []
+  },
+
+  {
+    "id": "sony-xperia-1-vi",
+    "manufacturer": "sony",
+    "name": "Sony Xperia 1 VI",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": null,
+    "gpu": null,
+    "displayInches": 6.5,
+    "resolution": "1080x2340",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": null,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://www.sony.co.uk/electronics/support/mobile-phones-tablets-mobile-phones/xperia-1-vi-512gb/specifications",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz"
+        ],
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://www.sony.com/electronics/support/mobile-phones-tablets-mobile-phones/xperia-1-v-256gb/articles/SX243901",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "Processor, GPU and battery capacity are left unknown in this record because the cited official pages used here do not establish them.",
+    "variant": "512GB",
+    "conflicts": []
+  },
+  {
+    "id": "sony-xperia-10-vi",
+    "manufacturer": "sony",
+    "name": "Sony Xperia 10 VI",
+    "releaseYear": 2024,
+    "category": "midrange",
+    "processor": null,
+    "gpu": null,
+    "displayInches": 6.1,
+    "resolution": "2520x1080",
+    "refreshHz": 60,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://www.sony.co.uk/electronics/support/mobile-phones-tablets-mobile-phones/xperia-10-vi/specifications",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz"
+        ],
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://www.sony.com/electronics/support/mobile-phones-tablets-mobile-phones/xperia-1-v-256gb/articles/SX243901",
+        "type": "official",
+        "fields": [
+          "releaseYear",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "Unconfirmed hardware fields remain null rather than inferred from third-party listings.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "nokia-xr21",
+    "manufacturer": "nokia",
+    "name": "Nokia XR21",
+    "releaseYear": 2023,
+    "category": "rugged",
+    "processor": null,
+    "gpu": null,
+    "displayInches": 6.49,
+    "resolution": "1080x2400",
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": null,
+    "sources": [
+      {
+        "url": "https://www.hmd.com/en_int/nokia-xr-21/specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "Only display specifications shown on the cited HMD page have been populated; other fields remain unknown.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "nokia-g60-5g",
+    "manufacturer": "nokia",
+    "name": "Nokia G60 5G",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": null,
+    "gpu": null,
+    "displayInches": 6.58,
+    "resolution": "1080x2400",
+    "refreshHz": 120,
+    "ramGb": null,
+    "batteryMah": null,
+    "osAtLaunch": null,
+    "sources": [
+      {
+        "url": "https://www.hmd.com/en_int/nokia-g-60/specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "Only display specifications shown on the cited HMD page have been populated; other fields remain unknown.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "nothing-phone-1",
+    "manufacturer": "nothing",
+    "name": "Nothing Phone (1)",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": null,
+    "gpu": null,
+    "displayInches": 6.55,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": null,
+    "osAtLaunch": null,
+    "sources": [
+      {
+        "url": "https://checkout.nothing.tech/pages/phone-1",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "Official product page confirms display and RAM configurations. Processor, battery and launch OS are not populated in this source-backed batch.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "meizu-21",
+    "manufacturer": "meizu",
+    "name": "Meizu 21",
+    "releaseYear": 2023,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 3",
+    "gpu": "Adreno 750",
+    "displayInches": 6.55,
+    "resolution": "2340x1080",
+    "refreshHz": null,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 4800,
+    "osAtLaunch": null,
+    "sources": [
+      {
+        "url": "https://www.meizu.com/global/product/meizu-21/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "RAM entries reflect listed configurations. Refresh rate and launch OS were not filled because they were not confirmed by the cited page.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "meizu-21-note",
+    "manufacturer": "meizu",
+    "name": "Meizu 21 Note",
+    "releaseYear": 2024,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 8 Gen 2",
+    "gpu": "Adreno 740",
+    "displayInches": 6.78,
+    "resolution": "2780x1264",
+    "refreshHz": 144,
+    "ramGb": [
+      16
+    ],
+    "batteryMah": 5500,
+    "osAtLaunch": null,
+    "sources": [
+      {
+        "url": "https://www.meizu.com/global/product/meizu-21-note/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "The manufacturer describes an adaptive 144Hz (1–120Hz) display and up to 2160Hz touch sampling in select games; touch sampling is not used as a sensitivity multiplier.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "meizu-note-21",
+    "manufacturer": "meizu",
+    "name": "Meizu Note 21",
+    "releaseYear": 2024,
+    "category": "budget",
+    "processor": "Unisoc T606",
+    "gpu": null,
+    "displayInches": null,
+    "resolution": null,
+    "refreshHz": null,
+    "ramGb": [
+      4,
+      8
+    ],
+    "batteryMah": null,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://www.meizu.com/global/product/meizu-note-21/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "ramGb",
+          "osAtLaunch"
+        ],
+        "accessed": "2026-12-31"
+      }
+    ],
+    "notes": "Official source lists processor, Android 14 and RAM configurations. Display, GPU and battery are left unknown.",
+    "variant": null,
+    "conflicts": []
   }
+
+
 ];
