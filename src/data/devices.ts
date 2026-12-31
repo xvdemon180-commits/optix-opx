@@ -8817,5 +8817,226 @@ export const devices: DeviceRecord[] = [
     "variant": "Pro",
     "conflicts": []
   }
+,
+
+  {
+    "id": "motorola-moto-g100",
+    "manufacturer": "motorola",
+    "name": "Motorola Moto G100",
+    "releaseYear": 2021,
+    "category": "performance",
+    "processor": "Qualcomm Snapdragon 870",
+    "gpu": "Adreno 650",
+    "displayInches": 6.7,
+    "resolution": "2520x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11",
+    "sources": [
+      {
+        "url": "https://motorola-global-en-uk--uat.custhelp.com/app/answers/detail/a_id/164167/~/specifications--moto-g100",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Motorola official support specification.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "motorola-moto-g200-5g",
+    "manufacturer": "motorola",
+    "name": "Motorola Moto G200 5G",
+    "releaseYear": 2021,
+    "category": "performance",
+    "processor": "Qualcomm Snapdragon 888+",
+    "gpu": "Adreno 660",
+    "displayInches": 6.8,
+    "resolution": "2460x1080",
+    "refreshHz": 144,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 11",
+    "sources": [
+      {
+        "url": "https://motorola-global-en-uk--uat.custhelp.com/app/answers/detail/a_id/164166",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Motorola official support specification.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "oppo-reno8-pro-5g",
+    "manufacturer": "oppo",
+    "name": "OPPO Reno8 Pro 5G",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 8100-MAX",
+    "gpu": "Arm Mali-G610 MC6",
+    "displayInches": 6.7,
+    "resolution": "2412x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 12, ColorOS 12.1",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-reno/reno8-pro-5g/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; memory configurations vary by region.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "oppo-reno7-pro-5g",
+    "manufacturer": "oppo",
+    "name": "OPPO Reno7 Pro 5G",
+    "releaseYear": 2021,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 1200-MAX",
+    "gpu": "ARM Mali-G77 MC9",
+    "displayInches": 6.5,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 11, ColorOS 12",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/ae/smartphones/series-reno/reno7-pro-5g/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global CPH2293 model.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "vivo-v25",
+    "manufacturer": "vivo",
+    "name": "vivo V25",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 900",
+    "gpu": "Mali-G68 MC4",
+    "displayInches": 6.44,
+    "resolution": "2404x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 12, Funtouch OS 12",
+    "sources": [
+      {
+        "url": "https://www.vivo.com/en/products/param/v25",
+        "type": "official",
+        "fields": [
+          "processor",
+          "ramGb",
+          "batteryMah",
+          "displayInches",
+          "resolution",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; display refresh rate should be confirmed for the exact regional variant.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "vivo-v27",
+    "manufacturer": "vivo",
+    "name": "vivo V27",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 7200",
+    "gpu": "Mali-G610 MC4",
+    "displayInches": 6.78,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 4600,
+    "osAtLaunch": "Android 13, Funtouch OS 13",
+    "sources": [
+      {
+        "url": "https://www.vivo.com/om/en/products/param/v27",
+        "type": "official",
+        "fields": [
+          "processor",
+          "ramGb",
+          "batteryMah",
+          "displayInches",
+          "resolution",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Oman/global variant; refresh rate to be verified against exact regional model.",
+    "variant": "Oman",
+    "conflicts": []
+  }
 
 ];
