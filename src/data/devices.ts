@@ -5223,5 +5223,226 @@ export const devices: DeviceRecord[] = [
     "variant": "4G",
     "conflicts": []
   }
+,
+
+  {
+    "id": "redmi-12",
+    "manufacturer": "redmi",
+    "name": "Redmi 12",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "MediaTek Helio G88",
+    "gpu": "Arm Mali-G52",
+    "displayInches": 6.79,
+    "resolution": "2460x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      4,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, MIUI 14",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/redmi-12/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; configurations vary by region.",
+    "variant": "4G",
+    "conflicts": []
+  },
+  {
+    "id": "redmi-12-5g",
+    "manufacturer": "redmi",
+    "name": "Redmi 12 5G",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "Qualcomm Snapdragon 4 Gen 2",
+    "gpu": "Adreno GPU",
+    "displayInches": 6.79,
+    "resolution": "2460x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      4,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, MIUI 14",
+    "sources": [
+      {
+        "url": "https://www.mi.com/global/product/redmi-12-5g/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global 5G model; memory configurations vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "redmi-13",
+    "manufacturer": "redmi",
+    "name": "Redmi 13",
+    "releaseYear": 2024,
+    "category": "budget",
+    "processor": "MediaTek Helio G91-Ultra",
+    "gpu": "Mali-G52 MC2",
+    "displayInches": 6.79,
+    "resolution": "2460x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5030,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://www.mi.com/om/product/redmi-13/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Oman official specification; RAM configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "infinix-hot-40-pro",
+    "manufacturer": "infinix",
+    "name": "Infinix HOT 40 Pro",
+    "releaseYear": 2023,
+    "category": "budget",
+    "processor": "MediaTek Helio G99",
+    "gpu": "Mali-G57 MC2",
+    "displayInches": 6.78,
+    "resolution": null,
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13, XOS 13",
+    "sources": [
+      {
+        "url": "https://www.infinixmobility.com/specs/hot-40-pro",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Official Infinix page confirms Helio G99, Mali-G57 MC2, 120Hz FHD+ display and 5000mAh battery; exact pixel resolution left unknown.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "infinix-note-30-vip",
+    "manufacturer": "infinix",
+    "name": "Infinix NOTE 30 VIP",
+    "releaseYear": 2023,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 8050",
+    "gpu": "ARM Mali-G77 MC9",
+    "displayInches": 6.67,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 13",
+    "sources": [
+      {
+        "url": "https://www.infinixmobility.com/specs/note-30-vip",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Official NOTE 30 VIP listing; 12GB RAM plus extended RAM is not counted as physical RAM.",
+    "variant": "X6710",
+    "conflicts": []
+  },
+  {
+    "id": "tecno-spark-30-pro",
+    "manufacturer": "tecno",
+    "name": "TECNO SPARK 30 Pro",
+    "releaseYear": 2024,
+    "category": "budget",
+    "processor": "MediaTek Helio G100",
+    "gpu": null,
+    "displayInches": 6.78,
+    "resolution": "2436x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 14",
+    "sources": [
+      {
+        "url": "https://www.tecno.com/phones/tech-specs/techspecs/spark-30-pro/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Official TECNO specification. Physical RAM is 8GB; advertised 16GB includes 8GB extended RAM.",
+    "variant": null,
+    "conflicts": []
+  }
 
 ];
