@@ -6,6 +6,10 @@
   <meta name="theme-color" content="#080b12" />
   <meta name="description" content="OPTIX OPX — Play Smarter. Aim Better." />
   <title>OPTIX OPX — New App Preview</title>
+  <style>
+    html, body, #root { min-height: 100%; margin: 0; background: #080b12; }
+    body { min-width: 320px; }
+  </style>
 </head>
 <body>
   <div id="root"></div>
@@ -14,7 +18,6 @@
       const showBootError = (title, detail) => {
         const root = document.getElementById("root");
         if (!root || root.dataset.opxReady === "true" || root.hasChildNodes()) return;
-        root.innerHTML = "";
         const panel = document.createElement("main");
         panel.style.cssText = "min-height:100vh;background:#080b12;color:#edf1f8;padding:40px 22px;font:16px Arial;direction:rtl";
         const card = document.createElement("section");
@@ -30,7 +33,7 @@
         reload.textContent = "إعادة تحميل الموقع";
         reload.style.cssText = "padding:12px 18px;border:0;border-radius:9px;background:#9bc8ff;color:#08111e;font-weight:700";
         reload.onclick = () => location.reload();
-        card.append(heading,message,pre,reload);
+        card.append(heading, message, pre, reload);
         panel.append(card);
         root.append(panel);
       };
@@ -42,6 +45,6 @@
       }, 8000);
     })();
   </script>
-  <script type="module" src="/src/main.tsx"></script>
+  <script type="module" src="./src/main.tsx"></script>
 </body>
 </html>
