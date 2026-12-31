@@ -7878,5 +7878,283 @@ export const devices: DeviceRecord[] = [
     "variant": "4G",
     "conflicts": []
   }
+,
+
+  {
+    "id": "samsung-galaxy-s10e",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S10e",
+    "releaseYear": 2019,
+    "category": "legacy",
+    "processor": "Samsung Exynos 9820",
+    "gpu": "Mali-G76 MP12",
+    "displayInches": 5.8,
+    "resolution": "2280x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 3100,
+    "osAtLaunch": "Android 9, One UI",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/media-assets/galaxy_s10?tab=specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Exynos regional configuration; chipset differs by market.",
+    "variant": "e",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s10",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S10",
+    "releaseYear": 2019,
+    "category": "legacy",
+    "processor": "Samsung Exynos 9820",
+    "gpu": "Mali-G76 MP12",
+    "displayInches": 6.1,
+    "resolution": "3040x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 3400,
+    "osAtLaunch": "Android 9, One UI",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/media-assets/galaxy_s10?tab=specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Exynos regional configuration; chipset differs by market.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-s10-plus",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy S10+",
+    "releaseYear": 2019,
+    "category": "legacy",
+    "processor": "Samsung Exynos 9820",
+    "gpu": "Mali-G76 MP12",
+    "displayInches": 6.4,
+    "resolution": "3040x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 4100,
+    "osAtLaunch": "Android 9, One UI",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/global/samsung-raises-the-bar-with-galaxy-s10-more-screen-cameras-and-choices",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Exynos regional configuration; chipset differs by market.",
+    "variant": "Plus",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-note9",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy Note9",
+    "releaseYear": 2018,
+    "category": "legacy",
+    "processor": "Samsung Exynos 9810",
+    "gpu": "Mali-G72 MP18",
+    "displayInches": 6.4,
+    "resolution": "2960x1440",
+    "refreshHz": 60,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 8.1, Samsung Experience",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/articles/the-new-super-powerful-galaxy-note9-for-those-who-want-it-all",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Regional chipset variants exist; this record represents Exynos model.",
+    "variant": "Exynos",
+    "conflicts": []
+  },
+  {
+    "id": "redmi-note-8-pro",
+    "manufacturer": "redmi",
+    "name": "Redmi Note 8 Pro",
+    "releaseYear": 2019,
+    "category": "midrange",
+    "processor": "MediaTek Helio G90T",
+    "gpu": "Arm Mali-G76 MC4",
+    "displayInches": 6.53,
+    "resolution": "2340x1080",
+    "refreshHz": 60,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 9, MIUI 10",
+    "sources": [
+      {
+        "url": "https://www.mi.com/in/redmi-note-8-pro/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "India/global hardware family; memory configurations vary by region.",
+    "variant": null,
+    "conflicts": []
+  },
+  {
+    "id": "oppo-find-x3-pro",
+    "manufacturer": "oppo",
+    "name": "OPPO Find X3 Pro",
+    "releaseYear": 2021,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 888",
+    "gpu": "Adreno 660",
+    "displayInches": 6.7,
+    "resolution": "3216x1440",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 11, ColorOS 11.2",
+    "sources": [
+      {
+        "url": "https://www.oppo.com/en/smartphones/series-find-x/find-x3-pro/specs/",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; display and memory details require regional variant confirmation.",
+    "variant": "Pro",
+    "conflicts": []
+  },
+  {
+    "id": "vivo-x60-pro",
+    "manufacturer": "vivo",
+    "name": "vivo X60 Pro",
+    "releaseYear": 2021,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 870",
+    "gpu": "Adreno 650",
+    "displayInches": 6.56,
+    "resolution": "2376x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      12
+    ],
+    "batteryMah": 4200,
+    "osAtLaunch": "Android 11, Funtouch OS 11.1",
+    "sources": [
+      {
+        "url": "https://www.vivo.com/om/en/products/param/x60pro",
+        "type": "official",
+        "fields": [
+          "processor",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Oman official specification.",
+    "variant": "Pro",
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-8",
+    "manufacturer": "oneplus",
+    "name": "OnePlus 8",
+    "releaseYear": 2020,
+    "category": "flagship",
+    "processor": "Qualcomm Snapdragon 865",
+    "gpu": "Adreno 650",
+    "displayInches": 6.55,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      8,
+      12
+    ],
+    "batteryMah": 4300,
+    "osAtLaunch": "Android 10, OxygenOS",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/global/8/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; RAM configurations vary by market.",
+    "variant": null,
+    "conflicts": []
+  }
 
 ];
