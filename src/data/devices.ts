@@ -8156,5 +8156,215 @@ export const devices: DeviceRecord[] = [
     "variant": null,
     "conflicts": []
   }
+,
+
+  {
+    "id": "samsung-galaxy-a73-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A73 5G",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 778G",
+    "gpu": "Adreno 642L",
+    "displayInches": 6.7,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 12, One UI 4.1",
+    "sources": [
+      {
+        "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a73-5g?tab=specs",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "refreshHz",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf/global variants; RAM options vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a53-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A53 5G",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "Samsung Exynos 1280",
+    "gpu": "Mali-G68",
+    "displayInches": 6.5,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 5000,
+    "osAtLaunch": "Android 12, One UI 4.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a53-5g-awesome-blue-128gb-sm-a536elbdmea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf model; refresh rate and battery are part of the Galaxy A53 5G specification family.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "samsung-galaxy-a52s-5g",
+    "manufacturer": "samsung",
+    "name": "Samsung Galaxy A52s 5G",
+    "releaseYear": 2021,
+    "category": "midrange",
+    "processor": "Qualcomm Snapdragon 778G",
+    "gpu": "Adreno 642L",
+    "displayInches": 6.5,
+    "resolution": "2400x1080",
+    "refreshHz": 120,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 11, One UI 3.1",
+    "sources": [
+      {
+        "url": "https://www.samsung.com/sa_en/business/smartphones/galaxy-a/galaxy-a52s-5g-sm-a528bzwomea/",
+        "type": "official",
+        "fields": [
+          "displayInches",
+          "resolution",
+          "ramGb"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Gulf/Saudi 8GB model.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-nord-2-5g",
+    "manufacturer": "oneplus",
+    "name": "OnePlus Nord 2 5G",
+    "releaseYear": 2021,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 1200-AI",
+    "gpu": "ARM Mali-G77 MC9",
+    "displayInches": 6.43,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      6,
+      8,
+      12
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 11, OxygenOS 11.3",
+    "sources": [
+      {
+        "url": "https://www.oneplus.com/by/nord-2-5g/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Global model; RAM configurations vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "oneplus-nord-ce-2-5g",
+    "manufacturer": "oneplus",
+    "name": "OnePlus Nord CE 2 5G",
+    "releaseYear": 2022,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 900",
+    "gpu": "ARM Mali-G68 MC4",
+    "displayInches": 6.43,
+    "resolution": "2400x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      6,
+      8
+    ],
+    "batteryMah": 4500,
+    "osAtLaunch": "Android 11, OxygenOS",
+    "sources": [
+      {
+        "url": "https://www.oneplus.in/nord-ce-2-5g/specs",
+        "type": "official",
+        "fields": [
+          "processor",
+          "gpu",
+          "displayInches",
+          "resolution",
+          "refreshHz",
+          "ramGb",
+          "batteryMah",
+          "osAtLaunch"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "India/global model; memory configurations vary by market.",
+    "variant": "5G",
+    "conflicts": []
+  },
+  {
+    "id": "vivo-v21-5g",
+    "manufacturer": "vivo",
+    "name": "vivo V21 5G",
+    "releaseYear": 2021,
+    "category": "midrange",
+    "processor": "MediaTek Dimensity 800U",
+    "gpu": "Mali-G57 MC3",
+    "displayInches": 6.44,
+    "resolution": "2404x1080",
+    "refreshHz": 90,
+    "ramGb": [
+      8
+    ],
+    "batteryMah": 4000,
+    "osAtLaunch": "Android 11, Funtouch OS 11.1",
+    "sources": [
+      {
+        "url": "https://www.vivo.com/om/en/products/param/v21",
+        "type": "official",
+        "fields": [
+          "processor",
+          "ramGb",
+          "batteryMah"
+        ],
+        "accessed": "2027-01-01"
+      }
+    ],
+    "notes": "Oman official model; display refresh and exact resolution should be confirmed against the regional specification page before use in device-specific tuning.",
+    "variant": "5G",
+    "conflicts": []
+  }
 
 ];
