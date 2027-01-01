@@ -87,3 +87,48 @@ footer{max-width:1200px;margin:auto;padding:28px 5%;display:flex;align-items:cen
 .opx-hud-arrows button { min-width:36px; min-height:34px; border:1px solid var(--line,rgba(255,255,255,.16)); border-radius:8px; color:inherit; background:rgba(255,255,255,.045); cursor:pointer; font:inherit; }
 .opx-hud-arrows button:hover { background:rgba(255,255,255,.12); }
 @media(max-width:560px) { .opx-hud-editor { padding:13px; } .opx-hud-stage { height:245px; } .opx-hud-tools { align-items:stretch; flex-direction:column; } .opx-hud-arrows button { flex:1; } }
+
+
+/* Immersive arena scene and draggable HUD controls */
+.opx-hud-stage{height:auto;aspect-ratio:16/9;min-height:250px;max-width:900px;border-radius:15px;isolation:isolate;background:#182a32;touch-action:pan-y}
+.opx-world-sky,.opx-world-mountains,.opx-world-hills,.opx-world-ground,.opx-world-path{position:absolute;inset:0;pointer-events:none}
+.opx-world-sky{z-index:-5;background:linear-gradient(180deg,#6e9ca7 0%,#b5c6b5 48%,#e0bc86 100%)}
+.opx-world-sun{position:absolute;z-index:-4;width:12%;aspect-ratio:1;left:68%;top:13%;border-radius:50%;background:radial-gradient(circle,#fff4cb 0 28%,rgba(255,230,170,.3) 68%,transparent 72%);filter:blur(1px)}
+.opx-world-mountains{z-index:-3;clip-path:polygon(0 53%,12% 34%,22% 48%,38% 25%,52% 49%,68% 31%,82% 48%,94% 29%,100% 42%,100% 100%,0 100%);background:linear-gradient(145deg,#526e6b,#40564f 55%,#66745a)}
+.opx-world-hills{z-index:-2;top:39%;background:linear-gradient(180deg,transparent 0 8%,#778765 9%,#536d4f 58%,#344b3c 100%);clip-path:polygon(0 15%,15% 0,30% 19%,48% 6%,65% 20%,82% 0,100% 13%,100% 100%,0 100%)}
+.opx-world-ground{z-index:-1;top:65%;background:linear-gradient(180deg,#7d8057,#414f39 70%,#26382e)}
+.opx-world-path{z-index:0;top:58%;left:35%;width:34%;height:44%;background:linear-gradient(180deg,rgba(195,177,130,.2),rgba(190,161,111,.72));clip-path:polygon(43% 0,57% 0,100% 100%,0 100%);filter:blur(2px)}
+.opx-world-tree{position:absolute;z-index:0;bottom:19%;width:8%;height:32%;pointer-events:none;opacity:.9}
+.opx-world-tree:before{content:"";position:absolute;bottom:0;left:44%;width:13%;height:40%;background:#443b2d}
+.opx-world-tree:after{content:"";position:absolute;left:0;top:0;width:100%;height:72%;background:#263f35;clip-path:polygon(50% 0,100% 76%,72% 70%,100% 100%,0 100%,28% 70%,0 76%)}
+.opx-world-tree.tree-one{left:5%;height:37%;width:10%}
+.opx-world-tree.tree-two{right:5%;height:44%;width:12%}
+.opx-world-tree.tree-three{left:28%;height:22%;width:6%;opacity:.7}
+.opx-hud-topline{z-index:5;inset:8px 12px auto;color:rgba(255,255,255,.82);text-shadow:0 1px 4px #18252a;font-weight:800}
+.opx-hud-compass{position:absolute;z-index:5;top:11%;left:50%;transform:translateX(-50%);display:flex;gap:clamp(10px,3vw,28px);padding:5px 13px;border-radius:20px;color:#fff;background:rgba(12,22,24,.32);font-size:clamp(8px,1.1vw,11px);letter-spacing:.12em;pointer-events:none}
+.opx-hud-minimap{position:absolute;z-index:5;right:2.5%;top:20%;width:clamp(42px,8vw,76px);aspect-ratio:1;border:2px solid rgba(255,255,255,.72);border-radius:50%;background:radial-gradient(circle at 65% 30%,#b5ba83 0 8%,transparent 9%),linear-gradient(35deg,#526f4b 0 35%,#a2a078 36% 52%,#466b5b 53%);box-shadow:0 2px 10px #1b292a80}
+.opx-hud-minimap i{position:absolute;left:45%;top:42%;width:7px;height:7px;border-radius:50%;background:#f5e7a9;box-shadow:0 0 0 3px #fff5}
+.opx-hud-minimap b{position:absolute;right:5px;bottom:3px;color:#fff;font-size:7px;text-shadow:0 1px 3px #000}
+.opx-hud-center-mark{position:absolute;z-index:2;left:50%;top:52%;width:14px;height:14px;transform:translate(-50%,-50%);opacity:.5;pointer-events:none}
+.opx-hud-center-mark:before,.opx-hud-center-mark:after{content:"";position:absolute;background:#fff}
+.opx-hud-center-mark:before{width:1px;height:14px;left:6px}.opx-hud-center-mark:after{height:1px;width:14px;top:6px}
+.opx-hud-character{position:absolute;z-index:1;left:49%;bottom:14%;width:5%;height:22%;transform:translateX(-50%);pointer-events:none;filter:drop-shadow(0 3px 2px #16231d)}
+.opx-hud-character i{position:absolute;left:34%;top:0;width:32%;aspect-ratio:1;border-radius:50%;background:#26343a}
+.opx-hud-character b{position:absolute;left:22%;top:25%;width:56%;height:40%;border-radius:35% 35% 20% 20%;background:linear-gradient(90deg,#26383a,#53605a,#273b3b)}
+.opx-hud-character em{position:absolute;left:20%;bottom:0;width:60%;height:39%;border-left:5px solid #26343a;border-right:5px solid #26343a}
+.opx-hud-control-layer{position:absolute;z-index:7;inset:0}
+.opx-hud-control{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:0;min-height:0;padding:3px;border:1px solid rgba(255,255,255,.78);border-radius:50%;color:#fff;background:rgba(20,31,35,.48);box-shadow:0 2px 7px #0005;backdrop-filter:blur(3px);transform:translate(-50%,-50%);font-size:11px;cursor:grab;touch-action:none;user-select:none}
+.opx-hud-control:active{cursor:grabbing}
+.opx-hud-control small{font-size:clamp(6px,.75vw,9px);font-weight:800;line-height:1;text-shadow:0 1px 3px #000;pointer-events:none}
+.opx-hud-control.active{border:2px solid #fff;background:rgba(36,73,83,.78);box-shadow:0 0 0 3px rgba(255,255,255,.25),0 3px 12px #0008}
+.opx-hud-move{border-radius:50%;background:radial-gradient(circle,rgba(25,39,42,.42) 0 32%,rgba(15,27,29,.62) 34% 100%)}
+.opx-hud-jump,.opx-hud-interact{background:rgba(51,91,78,.65)}
+.opx-hud-bag,.opx-hud-map,.opx-hud-settings{background:rgba(28,44,48,.62)}
+.opx-hud-status{border-radius:12px;background:rgba(43,66,54,.7)}
+.opx-hud-bottom-note{position:absolute;z-index:4;bottom:7px;left:50%;transform:translateX(-50%);font-size:7px;letter-spacing:.13em;color:#fff9;text-shadow:0 1px 3px #000;pointer-events:none;white-space:nowrap}
+.opx-hud-adjustments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+.opx-hud-adjustments label{display:grid;grid-template-columns:1fr auto;gap:7px;padding:12px;border:1px solid var(--line,rgba(255,255,255,.12));border-radius:10px;font-size:11px}
+.opx-hud-adjustments label input{grid-column:1/-1;width:100%;accent-color:var(--accent,#aebdca)}
+.opx-hud-adjustments label b{font-variant-numeric:tabular-nums}
+.opx-hud-adjustments>button{grid-column:1/-1;min-height:40px;border:1px solid var(--line,rgba(255,255,255,.18));border-radius:9px;color:inherit;background:rgba(255,255,255,.05);cursor:pointer}
+@media(max-width:560px){.opx-hud-stage{min-height:210px}.opx-world-tree{bottom:17%}.opx-hud-character{bottom:13%}.opx-hud-adjustments{grid-template-columns:1fr}.opx-hud-adjustments>button{grid-column:1}}
