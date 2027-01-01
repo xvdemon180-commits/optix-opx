@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { devices } from "./data/devices";
 import { buildSensitivityProfile, sensitivityProfiles, type SensitivityProfileId } from "./data/sensitivity";
 import { ArrowUpLeft, ArrowRight, ChevronDown, Crosshair, Gamepad2, Gauge, Menu, Moon, Search, ShieldCheck, Smartphone, Target, X, Zap } from "lucide-react";
@@ -25,6 +25,9 @@ const copy = {
   }
 };
 export default function App() {
+  useEffect(() => {
+    document.getElementById("root")?.setAttribute("data-opx-ready", "true");
+  }, []);
   const [lang,setLang]=useState<Lang>("ar");
   const [theme,setTheme]=useState<Theme>("space");
   const [game,setGame]=useState<Game|null>(null);
@@ -140,7 +143,7 @@ export default function App() {
                 <button className="opx-copy-profile" onClick={()=>selectedSensitivity&&navigator.clipboard?.writeText(`OPTIX OPX / Free Fire / ${selectedDeviceRecord.name} / ${selectedProfile}\nGeneral: ${selectedSensitivity.general}\nRed Dot: ${selectedSensitivity.redDot}\n2X Scope: ${selectedSensitivity.scope2x}\n4X Scope: ${selectedSensitivity.scope4x}\nSniper Scope: ${selectedSensitivity.sniperScope}\nFree Look: ${selectedSensitivity.freeLook}`)}>{lang==="ar"?"نسخ إعدادات الحساسية":"Copy sensitivity settings"}</button>
               </section><p className="detail-note">{selectedDeviceRecord.notes}</p><div className="device-sources"><b>{lang==="ar"?"مصادر الصور والمواصفات":"IMAGE & SPECIFICATION SOURCES"}</b>{deviceImageSources[selectedDeviceRecord.id]&&<a href={deviceImageSources[selectedDeviceRecord.id]} target="_blank" rel="noreferrer">{lang==="ar"?"مصدر صورة المنتج":"Product image source"}</a>}{selectedDeviceRecord.sources.map((source,index)=><a key={source.url+"-"+index} href={source.url} target="_blank" rel="noreferrer">{source.type==="official"?"Official source":"Secondary source"} · {source.fields.join(", ")}</a>)}</div></div>}
         </div>}
-        <div className="device-footnote"><ShieldCheck size={16}/>{lang==="ar"?"الكتالوج يحتوي على 50 موديلًا. أضفنا صورًا مطابقة لمجموعة من الموديلات، وبقية الأجهزة تحمل علامة «الصورة قيد الإضافة» بدل عرض صورة هاتف غير صحيح.":"50 models are catalogued. Model-specific product photos are currently available for a verified subset; remaining models are clearly marked PHOTO PENDING rather than showing an incorrect phone image."}</div>
+        <div className="device-footnote"><ShieldCheck size={16}/>{lang==="ar"?"الكتالوج يحتوي على {devices.length} موديلًا. أضفنا صورًا مطابقة لمجموعة من الموديلات، وبقية الأجهزة تحمل علامة «الصورة قيد الإضافة» بدل عرض صورة هاتف غير صحيح.":"{devices.length} models are catalogued. Model-specific product photos are currently available for a verified subset; remaining models are clearly marked PHOTO PENDING rather than showing an incorrect phone image."}</div>
       </section>
       <section className="integrity-section" id="about"><div className="section-wrap integrity-inner"><div className="integrity-icon"><ShieldCheck size={30}/></div><div><span className="section-kicker">04 — OUR STANDARD</span><h2>{t.integrity}</h2><p>{t.integrityDesc}</p></div><div className="integrity-side"><span>DATA / 100%</span><b>NO GUESSWORK.</b><small>{t.statusDesc}</small></div></div></section>
     </main>
