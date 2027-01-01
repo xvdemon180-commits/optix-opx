@@ -132,3 +132,16 @@ footer{max-width:1200px;margin:auto;padding:28px 5%;display:flex;align-items:cen
 .opx-hud-adjustments label b{font-variant-numeric:tabular-nums}
 .opx-hud-adjustments>button{grid-column:1/-1;min-height:40px;border:1px solid var(--line,rgba(255,255,255,.18));border-radius:9px;color:inherit;background:rgba(255,255,255,.05);cursor:pointer}
 @media(max-width:560px){.opx-hud-stage{min-height:210px}.opx-world-tree{bottom:17%}.opx-hud-character{bottom:13%}.opx-hud-adjustments{grid-template-columns:1fr}.opx-hud-adjustments>button{grid-column:1}}
+
+/* HUD editor: presets, visibility and alignment grid */
+.opx-hud-stage.with-grid:after{content:"";position:absolute;z-index:3;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.09) 1px,transparent 1px);background-size:5% 5%;opacity:.32}
+.opx-hud-presets{display:grid;gap:9px;margin-top:15px;padding:13px;border:1px solid var(--line,rgba(255,255,255,.13));border-radius:11px;background:rgba(255,255,255,.025)}
+.opx-hud-subhead{font-size:10px;font-weight:800;letter-spacing:.1em;opacity:.68}
+.opx-hud-preset-buttons{display:flex;flex-wrap:wrap;gap:7px}
+.opx-hud-preset-buttons button{min-height:34px;padding:6px 11px;border:1px solid var(--line,rgba(255,255,255,.16));border-radius:8px;color:inherit;background:rgba(255,255,255,.045);font:inherit;font-size:11px;cursor:pointer}
+.opx-hud-preset-buttons button.active,.opx-hud-preset-buttons button:hover{border-color:rgba(190,215,235,.7);background:rgba(130,165,195,.18)}
+.opx-hud-visibility{display:flex;flex-wrap:wrap;gap:7px}
+.opx-hud-visibility label{display:flex;align-items:center;gap:6px;padding:6px 9px;border:1px solid var(--line,rgba(255,255,255,.12));border-radius:7px;font-size:10px;cursor:pointer}
+.opx-hud-visibility input{accent-color:#a9c5d9}
+.opx-hud-stage[style*="9 / 16"]{min-height:420px}
+@media(max-width:560px){.opx-hud-stage[style*="9 / 16"]{min-height:390px}.opx-hud-preset-buttons button{flex:1}}
