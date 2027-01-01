@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { devices } from "./data/devices";
 import { buildSensitivityProfile, sensitivityProfiles, type SensitivityProfileId, type SensitivityValues } from "./data/sensitivity";
-import { ArrowUpLeft, ArrowRight, ChevronDown, Crosshair, Gamepad2, Gauge, Menu, Moon, Search, ShieldCheck, Smartphone, Target, X, Zap } from "lucide-react";
+import { ArrowUpLeft, ArrowRight, Backpack, ChevronDown, Compass, Crosshair, Footprints, Gamepad2, Gauge, Hand, Heart, Map, Menu, MessageCircle, Moon, PersonStanding, Search, Settings, ShieldCheck, Smartphone, Target, Users, X, Zap } from "lucide-react";
 
 type Lang = "ar" | "en";
 type Game = "ff" | "ffmax";
@@ -38,10 +38,10 @@ export default function App() {
   const [selectedProfile,setSelectedProfile]=useState<SensitivityProfileId>("one-tap");
   const [customSensitivity,setCustomSensitivity]=useState<Partial<SensitivityValues>>({});
   const [fingerLayout,setFingerLayout]=useState<2|3|4>(3);
-  const [fireButtonSize,setFireButtonSize]=useState(52);
-  const [selectedHud,setSelectedHud]=useState("fire");
-  const [hudPositions,setHudPositions]=useState<Record<string,{x:number;y:number}>>({
-    fire:{x:84,y:70},scope:{x:84,y:42},jump:{x:72,y:73},crouch:{x:67,y:84},joystick:{x:17,y:70},wall:{x:91,y:83}
+  const [selectedHud,setSelectedHud]=useState("move");
+  const [hudOpacity,setHudOpacity]=useState(84);
+  const [hudPositions,setHudPositions]=useState<Record<string,{x:number;y:number;size:number}>>({
+    move:{x:13,y:76,size:130},jump:{x:86,y:75,size:105},crouch:{x:77,y:85,size:92},sprint:{x:23,y:58,size:90},bag:{x:93,y:35,size:86},map:{x:91,y:14,size:92},emote:{x:73,y:22,size:82},interact:{x:62,y:82,size:92},team:{x:10,y:18,size:90},status:{x:48,y:10,size:100},settings:{x:96,y:10,size:78}
   });
   const t=copy[lang];
   const manufacturerLogoUrls: Record<string,string> = {
@@ -119,10 +119,12 @@ export default function App() {
   const dir=lang==="ar"?"rtl":"ltr";
   const navIds=["home","devices","configs","about"];
   const themeName=useMemo(()=>({space:lang==="ar"?"فضاء عميق":"Deep Space",forest:lang==="ar"?"غابة واقعية":"Realistic Forest",minimal:lang==="ar"?"مستقبلي بسيط":"Minimal Futuristic"}[theme]),[theme,lang]);
-  const hudItems=[{id:"fire",ar:"إطلاق",en:"FIRE"},{id:"scope",ar:"تصويب",en:"SCOPE"},{id:"jump",ar:"قفز",en:"JUMP"},{id:"crouch",ar:"انحناء",en:"CROUCH"},{id:"joystick",ar:"حركة",en:"MOVE"},{id:"wall",ar:"جدار",en:"WALL"}];
+  const hudItems=[{id:"move",ar:"الحركة",en:"MOVE",Icon:Footprints},{id:"jump",ar:"قفز",en:"JUMP",Icon:PersonStanding},{id:"crouch",ar:"انحناء",en:"CROUCH",Icon:PersonStanding},{id:"sprint",ar:"ركض",en:"SPRINT",Icon:Zap},{id:"bag",ar:"الحقيبة",en:"BAG",Icon:Backpack},{id:"map",ar:"الخريطة",en:"MAP",Icon:Map},{id:"emote",ar:"تعبير",en:"EMOTE",Icon:MessageCircle},{id:"interact",ar:"تفاعل",en:"INTERACT",Icon:Hand},{id:"team",ar:"الفريق",en:"TEAM",Icon:Users},{id:"status",ar:"الحالة",en:"STATUS",Icon:Heart},{id:"settings",ar:"إعدادات",en:"SETTINGS",Icon:Settings}];
   const screenInches=selectedDeviceRecord?.displayInches??null;
   const layoutHint=screenInches===null?(lang==="ar"?"اختر هاتفًا لعرض توصية تقريبية.":"Select a phone to see an approximate layout suggestion.") : screenInches<6.3?(lang==="ar"?"الشاشة صغيرة نسبيًا: ابدأ بتوزيع إصبعين أو ثلاثة.":"Compact display: start by trying 2–3 fingers.") : screenInches>=6.8?(lang==="ar"?"الشاشة كبيرة نسبيًا: جرّب 3 أو 4 أصابع.":"Larger display: try 3 or 4 fingers."):(lang==="ar"?"حجم متوسط: توزيع 3 أصابع نقطة بداية مناسبة للتجربة.":"Mid-size display: 3 fingers is a reasonable starting point.");
-  const moveHud=(dx:number,dy:number)=>setHudPositions(current=>({...current,[selectedHud]:{x:Math.max(5,Math.min(95,(current[selectedHud]?.x??50)+dx)),y:Math.max(8,Math.min(92,(current[selectedHud]?.y??50)+dy))}}));
+  const moveHud=(dx:number,dy:number)=>setHudPositions(current=>({...current,[selectedHud]:{...current[selectedHud],x:Math.max(4,Math.min(96,(current[selectedHud]?.x??50)+dx)),y:Math.max(6,Math.min(94,(current[selectedHud]?.y??50)+dy))}}));
+  const resizeSelectedHud=(size:number)=>setHudPositions(current=>({...current,[selectedHud]:{...current[selectedHud],size}}));
+  const resetHud=()=>setHudPositions({move:{x:13,y:76,size:130},jump:{x:86,y:75,size:105},crouch:{x:77,y:85,size:92},sprint:{x:23,y:58,size:90},bag:{x:93,y:35,size:86},map:{x:91,y:14,size:92},emote:{x:73,y:22,size:82},interact:{x:62,y:82,size:92},team:{x:10,y:18,size:90},status:{x:48,y:10,size:100},settings:{x:96,y:10,size:78}});
     return <div className={`app theme-${theme}`} dir={dir}>
     <header className="topbar"><a className="brand" href="#home" aria-label="OPTIX OPX home"><span className="brand-mark"><Crosshair size={22}/></span><span>OPTIX <b>OPX</b><small>PLAY SMARTER. AIM BETTER.</small></span></a>
       <nav className="desktop-nav">{t.nav.map((n,i)=><a key={n} href={`#${navIds[i]}`}>{n}</a>)}</nav>
@@ -160,28 +162,39 @@ export default function App() {
                    </div>
                  </div>
                  <div className="opx-hud-editor">
-                   <div className="opx-control-heading"><b>{lang==="ar"?"معاينة HUD التفاعلية":"INTERACTIVE HUD PREVIEW"}</b><small>{lang==="ar"?"اختر زرًا ثم حرّكه بالأسهم لترتيب تخطيطك. هذه معاينة وليست استيرادًا مباشرًا للعبة.":"Select a control, then move it with the arrows. This is a visual mockup, not a direct in-game import."}</small></div>
-                   <p className="opx-layout-hint">{layoutHint}</p>
-                   <div className="opx-hud-stage" aria-label="HUD layout preview">
-                     <div className="opx-hud-topline"><span>OPTIX / HUD LAB</span><span>{screenInches?screenInches+'"':"DEVICE PREVIEW"}</span></div>
-                     {hudItems.map(item=><button type="button" key={item.id} className={`opx-hud-control ${selectedHud===item.id?"active":""} ${item.id==="fire"?"opx-hud-fire":""}`} style={{left:`${hudPositions[item.id].x}%`,top:`${hudPositions[item.id].y}%`,width:item.id==="fire"?`${fireButtonSize/2+18}px`:undefined,height:item.id==="fire"?`${fireButtonSize/2+18}px`:undefined}} onClick={()=>setSelectedHud(item.id)} aria-pressed={selectedHud===item.id}>{lang==="ar"?item.ar:item.en}</button>)}
+                   <div className="opx-control-heading"><b>{lang==="ar"?"محرر ساحة اللعب التفاعلي":"INTERACTIVE ARENA HUD EDITOR"}</b><small>{lang==="ar"?"اسحب أي عنصر مباشرة داخل المشهد، أو حدده وحركه بالأسهم. اضبط الحجم والشفافية.":"Drag any element around the scene, or select it and use the arrows. Adjust size and opacity."}</small></div>
+                   <p className="opx-layout-hint">{layoutHint} {lang==="ar"?"المشهد مرسوم خصيصًا للمعاينة وليس لقطة من اللعبة.":"Original illustrative scene — not an in-game screenshot."}</p>
+                   <div className="opx-hud-stage" aria-label="Interactive mobile game HUD preview">
+                     <div className="opx-world-sky"></div><div className="opx-world-sun"></div><div className="opx-world-mountains"></div><div className="opx-world-hills"></div>
+                     <div className="opx-world-tree tree-one"></div><div className="opx-world-tree tree-two"></div><div className="opx-world-tree tree-three"></div>
+                     <div className="opx-world-ground"></div><div className="opx-world-path"></div>
+                     <div className="opx-hud-topline"><span>OPX / ARENA SIMULATION</span><span>{screenInches?screenInches+'"':"DEVICE PREVIEW"} · 16:9</span></div>
+                     <div className="opx-hud-compass"><span>NW</span><span>N</span><span>NE</span><span>E</span><span>SE</span></div>
+                     <div className="opx-hud-minimap"><i></i><b>MAP</b></div>
+                     <div className="opx-hud-center-mark"><span></span></div>
+                     <div className="opx-hud-character"><i></i><b></b><em></em></div>
+                     <div className="opx-hud-control-layer">
+                       {hudItems.map(item=>{const Icon=item.Icon;const pos=hudPositions[item.id];return <button type="button" key={item.id} className={`opx-hud-control opx-hud-${item.id} ${selectedHud===item.id?"active":""}`} style={{left:`${pos.x}%`,top:`${pos.y}%`,width:`${(item.id==="move"?66:52)*pos.size/100}px`,height:`${(item.id==="move"?66:52)*pos.size/100}px`,opacity:hudOpacity/100}} onPointerDown={event=>{setSelectedHud(item.id);event.currentTarget.setPointerCapture(event.pointerId);}} onPointerMove={event=>{if(!event.currentTarget.hasPointerCapture(event.pointerId))return;const bounds=event.currentTarget.parentElement?.getBoundingClientRect();if(!bounds)return;const x=Math.max(4,Math.min(96,((event.clientX-bounds.left)/bounds.width)*100));const y=Math.max(6,Math.min(94,((event.clientY-bounds.top)/bounds.height)*100));setHudPositions(current=>({...current,[item.id]:{...current[item.id],x,y}}));}} onPointerUp={event=>{if(event.currentTarget.hasPointerCapture(event.pointerId))event.currentTarget.releasePointerCapture(event.pointerId);}} onPointerCancel={event=>{if(event.currentTarget.hasPointerCapture(event.pointerId))event.currentTarget.releasePointerCapture(event.pointerId);}} onClick={()=>setSelectedHud(item.id)} aria-pressed={selectedHud===item.id} title={lang==="ar"?item.ar:item.en}><Icon size={18}/><small>{lang==="ar"?item.ar:item.en}</small></button>})}
+                     </div>
+                     <div className="opx-hud-bottom-note">LIVE LAYOUT PREVIEW · DRAG TO MOVE</div>
                    </div>
                    <div className="opx-hud-tools">
                      <div className="opx-hud-selected">{lang==="ar"?"العنصر المحدد":"SELECTED"}: <b>{lang==="ar"?hudItems.find(item=>item.id===selectedHud)?.ar:hudItems.find(item=>item.id===selectedHud)?.en}</b></div>
                      <div className="opx-hud-arrows">
-                       <button type="button" onClick={()=>moveHud(0,-3)} aria-label="Move up">↑</button>
-                       <button type="button" onClick={()=>moveHud(-3,0)} aria-label="Move left">←</button>
-                       <button type="button" onClick={()=>moveHud(3,0)} aria-label="Move right">→</button>
-                       <button type="button" onClick={()=>moveHud(0,3)} aria-label="Move down">↓</button>
-                       <button type="button" onClick={()=>setHudPositions({fire:{x:84,y:70},scope:{x:84,y:42},jump:{x:72,y:73},crouch:{x:67,y:84},joystick:{x:17,y:70},wall:{x:91,y:83}})}>{lang==="ar"?"إعادة ترتيب":"Reset"}</button>
+                       <button type="button" onClick={()=>moveHud(0,-2)} aria-label="Move up">↑</button><button type="button" onClick={()=>moveHud(-2,0)} aria-label="Move left">←</button><button type="button" onClick={()=>moveHud(2,0)} aria-label="Move right">→</button><button type="button" onClick={()=>moveHud(0,2)} aria-label="Move down">↓</button><button type="button" onClick={resetHud}>{lang==="ar"?"إعادة الضبط":"Reset layout"}</button>
                      </div>
+                   </div>
+                   <div className="opx-hud-adjustments">
+                     <label>{lang==="ar"?"حجم العنصر المحدد":"SELECTED CONTROL SIZE"} <b>{Math.round(hudPositions[selectedHud]?.size??100)}%</b><input type="range" min="55" max="160" value={hudPositions[selectedHud]?.size??100} onChange={event=>resizeSelectedHud(Number(event.target.value))}/></label>
+                     <label>{lang==="ar"?"شفافية كل العناصر":"HUD OPACITY"} <b>{hudOpacity}%</b><input type="range" min="25" max="100" value={hudOpacity} onChange={event=>setHudOpacity(Number(event.target.value))}/></label>
+                     <button type="button" onClick={()=>navigator.clipboard?.writeText(JSON.stringify({device:selectedDeviceRecord?.name??null,fingerLayout,hudOpacity,controls:hudPositions},null,2))}>{lang==="ar"?"نسخ تخطيط HUD":"Copy HUD layout"}</button>
                    </div>
                  </div>
                  {selectedSensitivity&&<div className="opx-sensitivity-values">
                   {([{key:"general",label:"General",ar:"عام"},{key:"redDot",label:"Red Dot",ar:"النقطة الحمراء"},{key:"scope2x",label:"2X Scope",ar:"منظار 2X"},{key:"scope4x",label:"4X Scope",ar:"منظار 4X"},{key:"sniperScope",label:"Sniper Scope",ar:"منظار القناصة"},{key:"freeLook",label:"Free Look",ar:"النظرة الحرة"}] as const).map(item=><div className="opx-sensitivity-value opx-sensitivity-editor" key={item.key}><div className="opx-editor-label"><span>{lang==="ar"?item.ar:item.label}</span><b>{selectedSensitivity[item.key]}</b></div><input aria-label={lang==="ar"?item.ar:item.label} type="range" min="0" max="200" step="1" value={selectedSensitivity[item.key]} onChange={e=>setCustomSensitivity(current=>({...current,[item.key]:Number(e.target.value)}))}/><div className="opx-editor-scale"><small>0</small><small>200</small></div></div>)}
                 </div>}
                 <p className="opx-sensitivity-disclaimer">{lang==="ar"?"هذه قيم بداية تجريبية مولّدة بقواعد ثابتة من المواصفات المتاحة، وليست نتائج اختبار ميداني. ONE TAP يحافظ على General ≥ 185.":"Experimental starting values generated by deterministic rules from available specs, not field-tested results. ONE TAP enforces General ≥ 185."}</p>
-                <div className="opx-editor-actions"><button type="button" className="opx-reset-profile" onClick={()=>setCustomSensitivity({})}>{lang==="ar"?"استعادة القيم الأصلية":"Reset generated values"}</button><button className="opx-copy-profile" onClick={()=>selectedSensitivity&&navigator.clipboard?.writeText(`OPTIX OPX / ${game==="ffmax"?"Free Fire MAX":"Free Fire"} / ${selectedDeviceRecord.name} / ${selectedProfile}\nFinger layout: ${fingerLayout}\nFire button size: ${fireButtonSize}%\nHUD positions: ${JSON.stringify(hudPositions)}\nGeneral: ${selectedSensitivity.general}\nRed Dot: ${selectedSensitivity.redDot}\n2X Scope: ${selectedSensitivity.scope2x}\n4X Scope: ${selectedSensitivity.scope4x}\nSniper Scope: ${selectedSensitivity.sniperScope}\nFree Look: ${selectedSensitivity.freeLook}`)}>{lang==="ar"?"نسخ إعدادات الحساسية":"Copy sensitivity settings"}</button></div>
+                <div className="opx-editor-actions"><button type="button" className="opx-reset-profile" onClick={()=>setCustomSensitivity({})}>{lang==="ar"?"استعادة القيم الأصلية":"Reset generated values"}</button><button className="opx-copy-profile" onClick={()=>selectedSensitivity&&navigator.clipboard?.writeText(`OPTIX OPX / ${game==="ffmax"?"Free Fire MAX":"Free Fire"} / ${selectedDeviceRecord.name} / ${selectedProfile}\nFinger layout: ${fingerLayout}\nHUD opacity: ${hudOpacity}%\nHUD positions: ${JSON.stringify(hudPositions)}\nGeneral: ${selectedSensitivity.general}\nRed Dot: ${selectedSensitivity.redDot}\n2X Scope: ${selectedSensitivity.scope2x}\n4X Scope: ${selectedSensitivity.scope4x}\nSniper Scope: ${selectedSensitivity.sniperScope}\nFree Look: ${selectedSensitivity.freeLook}`)}>{lang==="ar"?"نسخ إعدادات الحساسية":"Copy sensitivity settings"}</button></div>
               </section><p className="detail-note">{selectedDeviceRecord.notes}</p><div className="device-sources"><b>{lang==="ar"?"مصادر الصور والمواصفات":"IMAGE & SPECIFICATION SOURCES"}</b>{deviceImageSources[selectedDeviceRecord.id]&&<a href={deviceImageSources[selectedDeviceRecord.id]} target="_blank" rel="noreferrer">{lang==="ar"?"مصدر صورة المنتج":"Product image source"}</a>}{selectedDeviceRecord.sources.map((source,index)=><a key={source.url+"-"+index} href={source.url} target="_blank" rel="noreferrer">{source.type==="official"?"Official source":"Secondary source"} · {source.fields.join(", ")}</a>)}</div></div>}
         </div>}
         <div className="device-footnote"><ShieldCheck size={16}/>{lang==="ar"?`الكتالوج يحتوي على ${devices.length} موديلًا. أضفنا صورًا مطابقة لمجموعة من الموديلات، وبقية الأجهزة تحمل علامة «الصورة قيد الإضافة» بدل عرض صورة هاتف غير صحيح.`:`${devices.length} models are catalogued. Model-specific product photos are currently available for a subset; remaining models are clearly marked PHOTO PENDING rather than showing an incorrect phone image.`}</div>
