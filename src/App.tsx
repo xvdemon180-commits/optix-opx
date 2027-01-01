@@ -40,6 +40,9 @@ export default function App() {
   const [fingerLayout,setFingerLayout]=useState<2|3|4>(3);
   const [selectedHud,setSelectedHud]=useState("move");
   const [hudOpacity,setHudOpacity]=useState(84);
+  const [hudGrid,setHudGrid]=useState(true);
+  const [hudAspect,setHudAspect]=useState<"wide"|"classic"|"tall">("wide");
+  const [hudVisible,setHudVisible]=useState<Record<string,boolean>>({move:true,jump:true,crouch:true,sprint:true,bag:true,map:true,emote:true,interact:true,team:true,status:true,settings:true});
   const [hudPositions,setHudPositions]=useState<Record<string,{x:number;y:number;size:number}>>({
     move:{x:13,y:76,size:130},jump:{x:86,y:75,size:105},crouch:{x:77,y:85,size:92},sprint:{x:23,y:58,size:90},bag:{x:93,y:35,size:86},map:{x:91,y:14,size:92},emote:{x:73,y:22,size:82},interact:{x:62,y:82,size:92},team:{x:10,y:18,size:90},status:{x:48,y:10,size:100},settings:{x:96,y:10,size:78}
   });
@@ -125,6 +128,8 @@ export default function App() {
   const moveHud=(dx:number,dy:number)=>setHudPositions(current=>({...current,[selectedHud]:{...current[selectedHud],x:Math.max(4,Math.min(96,(current[selectedHud]?.x??50)+dx)),y:Math.max(6,Math.min(94,(current[selectedHud]?.y??50)+dy))}}));
   const resizeSelectedHud=(size:number)=>setHudPositions(current=>({...current,[selectedHud]:{...current[selectedHud],size}}));
   const resetHud=()=>setHudPositions({move:{x:13,y:76,size:130},jump:{x:86,y:75,size:105},crouch:{x:77,y:85,size:92},sprint:{x:23,y:58,size:90},bag:{x:93,y:35,size:86},map:{x:91,y:14,size:92},emote:{x:73,y:22,size:82},interact:{x:62,y:82,size:92},team:{x:10,y:18,size:90},status:{x:48,y:10,size:100},settings:{x:96,y:10,size:78}});
+  const applyHudPreset=(preset:"balanced"|"left"|"compact")=>{const base={move:{x:13,y:76,size:130},jump:{x:86,y:75,size:105},crouch:{x:77,y:85,size:92},sprint:{x:23,y:58,size:90},bag:{x:93,y:35,size:86},map:{x:91,y:14,size:92},emote:{x:73,y:22,size:82},interact:{x:62,y:82,size:92},team:{x:10,y:18,size:90},status:{x:48,y:10,size:100},settings:{x:96,y:10,size:78}};if(preset==="left"){setHudPositions({...base,move:{x:87,y:76,size:130},jump:{x:14,y:75,size:105},crouch:{x:23,y:85,size:92},sprint:{x:77,y:58,size:90}});}else if(preset==="compact"){setHudPositions(Object.fromEntries(Object.entries(base).map(([id,p])=>[id,{...p,size:Math.round(p.size*.82)}])) as typeof base);}else setHudPositions(base);setHudVisible({move:true,jump:true,crouch:true,sprint:true,bag:true,map:true,emote:true,interact:true,team:true,status:true,settings:true});};
+  const toggleHudItem=(id:string)=>setHudVisible(current=>({...current,[id]:!current[id]}));
     return <div className={`app theme-${theme}`} dir={dir}>
     <header className="topbar"><a className="brand" href="#home" aria-label="OPTIX OPX home"><span className="brand-mark"><Crosshair size={22}/></span><span>OPTIX <b>OPX</b><small>PLAY SMARTER. AIM BETTER.</small></span></a>
       <nav className="desktop-nav">{t.nav.map((n,i)=><a key={n} href={`#${navIds[i]}`}>{n}</a>)}</nav>
@@ -159,17 +164,17 @@ export default function App() {
                  <div className="opx-hud-editor">
                    <div className="opx-control-heading"><b>{lang==="ar"?"محرر ساحة اللعب التفاعلي":"INTERACTIVE ARENA HUD EDITOR"}</b><small>{lang==="ar"?"اسحب أي عنصر مباشرة داخل المشهد، أو حدده وحركه بالأسهم. اضبط الحجم والشفافية.":"Drag any element around the scene, or select it and use the arrows. Adjust size and opacity."}</small></div>
                    <p className="opx-layout-hint">{layoutHint} {lang==="ar"?"المشهد مرسوم خصيصًا للمعاينة وليس لقطة من اللعبة.":"Original illustrative scene — not an in-game screenshot."}</p>
-                   <div className="opx-hud-stage" aria-label="Interactive mobile game HUD preview">
+                   <div className={`opx-hud-stage ${hudGrid?"with-grid":""}`} style={{aspectRatio:hudAspect==="wide"?"16 / 9":hudAspect==="classic"?"4 / 3":"9 / 16",maxWidth:hudAspect==="tall"?"390px":"900px"}} aria-label="Interactive mobile game HUD preview">
                      <div className="opx-world-sky"></div><div className="opx-world-sun"></div><div className="opx-world-mountains"></div><div className="opx-world-hills"></div>
                      <div className="opx-world-tree tree-one"></div><div className="opx-world-tree tree-two"></div><div className="opx-world-tree tree-three"></div>
                      <div className="opx-world-ground"></div><div className="opx-world-path"></div>
-                     <div className="opx-hud-topline"><span>OPX / ARENA SIMULATION</span><span>{screenInches?screenInches+'"':"DEVICE PREVIEW"} · 16:9</span></div>
+                     <div className="opx-hud-topline"><span>OPX / ARENA SIMULATION</span><span>{screenInches?screenInches+'"':"DEVICE PREVIEW"} · {hudAspect==="wide"?"16:9":hudAspect==="classic"?"4:3":"9:16"}</span></div>
                      <div className="opx-hud-compass"><span>NW</span><span>N</span><span>NE</span><span>E</span><span>SE</span></div>
                      <div className="opx-hud-minimap"><i></i><b>MAP</b></div>
                      <div className="opx-hud-center-mark"><span></span></div>
                      <div className="opx-hud-character"><i></i><b></b><em></em></div>
                      <div className="opx-hud-control-layer">
-                       {hudItems.map(item=>{const Icon=item.Icon;const pos=hudPositions[item.id];return <button type="button" key={item.id} className={`opx-hud-control opx-hud-${item.id} ${selectedHud===item.id?"active":""}`} style={{left:`${pos.x}%`,top:`${pos.y}%`,width:`${(item.id==="move"?66:52)*pos.size/100}px`,height:`${(item.id==="move"?66:52)*pos.size/100}px`,opacity:hudOpacity/100}} onPointerDown={event=>{setSelectedHud(item.id);event.currentTarget.setPointerCapture(event.pointerId);}} onPointerMove={event=>{if(!event.currentTarget.hasPointerCapture(event.pointerId))return;const bounds=event.currentTarget.parentElement?.getBoundingClientRect();if(!bounds)return;const x=Math.max(4,Math.min(96,((event.clientX-bounds.left)/bounds.width)*100));const y=Math.max(6,Math.min(94,((event.clientY-bounds.top)/bounds.height)*100));setHudPositions(current=>({...current,[item.id]:{...current[item.id],x,y}}));}} onPointerUp={event=>{if(event.currentTarget.hasPointerCapture(event.pointerId))event.currentTarget.releasePointerCapture(event.pointerId);}} onPointerCancel={event=>{if(event.currentTarget.hasPointerCapture(event.pointerId))event.currentTarget.releasePointerCapture(event.pointerId);}} onClick={()=>setSelectedHud(item.id)} aria-pressed={selectedHud===item.id} title={lang==="ar"?item.ar:item.en}><Icon size={18}/><small>{lang==="ar"?item.ar:item.en}</small></button>})}
+                       {hudItems.map(item=>{const Icon=item.Icon;const pos=hudPositions[item.id];if(!hudVisible[item.id])return null;return <button type="button" key={item.id} className={`opx-hud-control opx-hud-${item.id} ${selectedHud===item.id?"active":""}`} style={{left:`${pos.x}%`,top:`${pos.y}%`,width:`${(item.id==="move"?66:52)*pos.size/100}px`,height:`${(item.id==="move"?66:52)*pos.size/100}px`,opacity:hudOpacity/100}} onPointerDown={event=>{setSelectedHud(item.id);event.currentTarget.setPointerCapture(event.pointerId);}} onPointerMove={event=>{if(!event.currentTarget.hasPointerCapture(event.pointerId))return;const bounds=event.currentTarget.parentElement?.getBoundingClientRect();if(!bounds)return;const rawX=((event.clientX-bounds.left)/bounds.width)*100;const rawY=((event.clientY-bounds.top)/bounds.height)*100;const x=Math.max(4,Math.min(96,hudGrid?Math.round(rawX/2)*2:rawX));const y=Math.max(6,Math.min(94,hudGrid?Math.round(rawY/2)*2:rawY));setHudPositions(current=>({...current,[item.id]:{...current[item.id],x,y}}));}} onPointerUp={event=>{if(event.currentTarget.hasPointerCapture(event.pointerId))event.currentTarget.releasePointerCapture(event.pointerId);}} onPointerCancel={event=>{if(event.currentTarget.hasPointerCapture(event.pointerId))event.currentTarget.releasePointerCapture(event.pointerId);}} onClick={()=>setSelectedHud(item.id)} aria-pressed={selectedHud===item.id} title={lang==="ar"?item.ar:item.en}><Icon size={18}/><small>{lang==="ar"?item.ar:item.en}</small></button>})}
                      </div>
                      <div className="opx-hud-bottom-note">LIVE LAYOUT PREVIEW · DRAG TO MOVE</div>
                    </div>
@@ -179,10 +184,18 @@ export default function App() {
                        <button type="button" onClick={()=>moveHud(0,-2)} aria-label="Move up">↑</button><button type="button" onClick={()=>moveHud(-2,0)} aria-label="Move left">←</button><button type="button" onClick={()=>moveHud(2,0)} aria-label="Move right">→</button><button type="button" onClick={()=>moveHud(0,2)} aria-label="Move down">↓</button><button type="button" onClick={resetHud}>{lang==="ar"?"إعادة الضبط":"Reset layout"}</button>
                      </div>
                    </div>
-                   <div className="opx-hud-adjustments">
+                   <div className="opx-hud-presets">
+                      <div className="opx-hud-subhead">{lang==="ar"?"قوالب سريعة":"QUICK PRESETS"}</div>
+                      <div className="opx-hud-preset-buttons"><button type="button" onClick={()=>applyHudPreset("balanced")}>{lang==="ar"?"متوازن":"Balanced"}</button><button type="button" onClick={()=>applyHudPreset("left")}>{lang==="ar"?"عكس الاتجاه":"Left-handed"}</button><button type="button" onClick={()=>applyHudPreset("compact")}>{lang==="ar"?"مصغّر":"Compact"}</button></div>
+                      <div className="opx-hud-subhead">{lang==="ar"?"أبعاد المشهد":"PREVIEW ASPECT RATIO"}</div>
+                      <div className="opx-hud-preset-buttons"><button type="button" className={hudAspect==="wide"?"active":""} onClick={()=>setHudAspect("wide")}>16:9</button><button type="button" className={hudAspect==="classic"?"active":""} onClick={()=>setHudAspect("classic")}>4:3</button><button type="button" className={hudAspect==="tall"?"active":""} onClick={()=>setHudAspect("tall")}>9:16</button><button type="button" className={hudGrid?"active":""} onClick={()=>setHudGrid(!hudGrid)}>{lang==="ar"?"شبكة المحاذاة":"Snap grid"} {hudGrid?"ON":"OFF"}</button></div>
+                      <div className="opx-hud-subhead">{lang==="ar"?"إظهار العناصر":"VISIBLE ELEMENTS"}</div>
+                      <div className="opx-hud-visibility">{hudItems.map(item=><label key={item.id}><input type="checkbox" checked={!!hudVisible[item.id]} onChange={()=>toggleHudItem(item.id)}/><span>{lang==="ar"?item.ar:item.en}</span></label>)}</div>
+                    </div>
+                    <div className="opx-hud-adjustments">
                      <label>{lang==="ar"?"حجم العنصر المحدد":"SELECTED CONTROL SIZE"} <b>{Math.round(hudPositions[selectedHud]?.size??100)}%</b><input type="range" min="55" max="160" value={hudPositions[selectedHud]?.size??100} onChange={event=>resizeSelectedHud(Number(event.target.value))}/></label>
                      <label>{lang==="ar"?"شفافية كل العناصر":"HUD OPACITY"} <b>{hudOpacity}%</b><input type="range" min="25" max="100" value={hudOpacity} onChange={event=>setHudOpacity(Number(event.target.value))}/></label>
-                     <button type="button" onClick={()=>navigator.clipboard?.writeText(JSON.stringify({device:selectedDeviceRecord?.name??null,fingerLayout,hudOpacity,controls:hudPositions},null,2))}>{lang==="ar"?"نسخ تخطيط HUD":"Copy HUD layout"}</button>
+                     <button type="button" onClick={()=>navigator.clipboard?.writeText(JSON.stringify({device:selectedDeviceRecord?.name??null,fingerLayout,hudOpacity,controls:hudPositions,visible:hudVisible,aspect:hudAspect,grid:hudGrid},null,2))}>{lang==="ar"?"نسخ تخطيط HUD":"Copy HUD layout"}</button>
                    </div>
                  </div>
                  {selectedSensitivity&&<div className="opx-sensitivity-values">
