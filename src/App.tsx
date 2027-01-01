@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { devices } from "./data/devices";
-import { buildSensitivityProfile, sensitivityProfiles, type SensitivityProfileId } from "./data/sensitivity";
+import { buildSensitivityProfile, sensitivityProfiles, type SensitivityProfileId, type SensitivityValues } from "./data/sensitivity";
 import { ArrowUpLeft, ArrowRight, ChevronDown, Crosshair, Gamepad2, Gauge, Menu, Moon, Search, ShieldCheck, Smartphone, Target, X, Zap } from "lucide-react";
 
 type Lang = "ar" | "en";
@@ -36,6 +36,7 @@ export default function App() {
   const [selectedMaker,setSelectedMaker]=useState<string|null>(null);
   const [selectedDevice,setSelectedDevice]=useState<string|null>(null);
   const [selectedProfile,setSelectedProfile]=useState<SensitivityProfileId>("one-tap");
+  const [customSensitivity,setCustomSensitivity]=useState<Partial<SensitivityValues>>({});
   const t=copy[lang];
   const manufacturerLogoUrls: Record<string,string> = {
     apple:"https://cdn.simpleicons.org/apple/ffffff", google:"https://cdn.simpleicons.org/google/ffffff",
@@ -106,7 +107,8 @@ export default function App() {
     const manufacturers = [...new Set(devices.map(device=>device.manufacturer))].sort((a,b)=>(manufacturerNames[a]||a).localeCompare(manufacturerNames[b]||b));
   const filteredDevices = useMemo(()=>devices.filter(device=>device.manufacturer===selectedMaker && (device.name+" "+(device.processor||"")).toLowerCase().includes(query.toLowerCase())),[selectedMaker,query]);
   const selectedDeviceRecord = devices.find(device=>device.id===selectedDevice) ?? null;
-  const selectedSensitivity = selectedDeviceRecord ? buildSensitivityProfile(selectedDeviceRecord,selectedProfile) : null;
+  const generatedSensitivity = selectedDeviceRecord ? buildSensitivityProfile(selectedDeviceRecord,selectedProfile) : null;
+  const selectedSensitivity = generatedSensitivity ? {...generatedSensitivity,...customSensitivity} : null;
   const formatRam = (value: number | number[] | null) => value===null ? (lang==="ar"?"غير متاح":"Unknown") : Array.isArray(value) ? value.join(" / ")+" GB" : value+" GB";
   const dir=lang==="ar"?"rtl":"ltr";
   const navIds=["home","devices","configs","about"];
@@ -135,12 +137,12 @@ export default function App() {
                   <div><span className="section-kicker">OPX / {game==="ffmax"?"FREE FIRE MAX":"FREE FIRE"} LAB</span><h4>{lang==="ar"?"أنماط الحساسية":"SENSITIVITY PROFILES"}</h4><p>{lang==="ar"?"اختر أسلوب اللعب لعرض نقطة بداية محسوبة من مواصفات الجهاز.":"Choose a playstyle to generate a device-aware starting profile."}</p></div>
                   <span className="opx-experimental">{lang==="ar"?"تجريبي":"EXPERIMENTAL"}</span>
                 </div>
-                <div className="opx-profile-grid">{sensitivityProfiles.map(profile=><button key={profile.id} className={`opx-profile-button ${selectedProfile===profile.id?"active":""}`} onClick={()=>setSelectedProfile(profile.id)}><b>{lang==="ar"?profile.name:profile.nameEn}</b><small>{lang==="ar"?profile.description:profile.descriptionEn}</small></button>)}</div>
+                <div className="opx-profile-grid">{sensitivityProfiles.map(profile=><button key={profile.id} className={`opx-profile-button ${selectedProfile===profile.id?"active":""}`} onClick={()=>{setSelectedProfile(profile.id);setCustomSensitivity({});}}><b>{lang==="ar"?profile.name:profile.nameEn}</b><small>{lang==="ar"?profile.description:profile.descriptionEn}</small></button>)}</div>
                 {selectedSensitivity&&<div className="opx-sensitivity-values">
-                  {([{key:"general",label:"General"},{key:"redDot",label:"Red Dot"},{key:"scope2x",label:"2X Scope"},{key:"scope4x",label:"4X Scope"},{key:"sniperScope",label:"Sniper Scope"},{key:"freeLook",label:"Free Look"}] as const).map(item=><div className="opx-sensitivity-value" key={item.key}><span>{item.label}</span><b>{selectedSensitivity[item.key]}</b><div className="opx-value-track"><i style={{width:(selectedSensitivity[item.key]/200*100)+"%"}}/></div></div>)}
+                  {([{key:"general",label:"General",ar:"عام"},{key:"redDot",label:"Red Dot",ar:"النقطة الحمراء"},{key:"scope2x",label:"2X Scope",ar:"منظار 2X"},{key:"scope4x",label:"4X Scope",ar:"منظار 4X"},{key:"sniperScope",label:"Sniper Scope",ar:"منظار القناصة"},{key:"freeLook",label:"Free Look",ar:"النظرة الحرة"}] as const).map(item=><div className="opx-sensitivity-value opx-sensitivity-editor" key={item.key}><div className="opx-editor-label"><span>{lang==="ar"?item.ar:item.label}</span><b>{selectedSensitivity[item.key]}</b></div><input aria-label={lang==="ar"?item.ar:item.label} type="range" min="0" max="200" step="1" value={selectedSensitivity[item.key]} onChange={e=>setCustomSensitivity(current=>({...current,[item.key]:Number(e.target.value)}))}/><div className="opx-editor-scale"><small>0</small><small>200</small></div></div>)}
                 </div>}
                 <p className="opx-sensitivity-disclaimer">{lang==="ar"?"هذه قيم بداية تجريبية مولّدة بقواعد ثابتة من المواصفات المتاحة، وليست نتائج اختبار ميداني. ONE TAP يحافظ على General ≥ 185.":"Experimental starting values generated by deterministic rules from available specs, not field-tested results. ONE TAP enforces General ≥ 185."}</p>
-                <button className="opx-copy-profile" onClick={()=>selectedSensitivity&&navigator.clipboard?.writeText(`OPTIX OPX / ${game==="ffmax"?"Free Fire MAX":"Free Fire"} / ${selectedDeviceRecord.name} / ${selectedProfile}\nGeneral: ${selectedSensitivity.general}\nRed Dot: ${selectedSensitivity.redDot}\n2X Scope: ${selectedSensitivity.scope2x}\n4X Scope: ${selectedSensitivity.scope4x}\nSniper Scope: ${selectedSensitivity.sniperScope}\nFree Look: ${selectedSensitivity.freeLook}`)}>{lang==="ar"?"نسخ إعدادات الحساسية":"Copy sensitivity settings"}</button>
+                <div className="opx-editor-actions"><button type="button" className="opx-reset-profile" onClick={()=>setCustomSensitivity({})}>{lang==="ar"?"استعادة القيم الأصلية":"Reset generated values"}</button><button className="opx-copy-profile" onClick={()=>selectedSensitivity&&navigator.clipboard?.writeText(`OPTIX OPX / ${game==="ffmax"?"Free Fire MAX":"Free Fire"} / ${selectedDeviceRecord.name} / ${selectedProfile}\nGeneral: ${selectedSensitivity.general}\nRed Dot: ${selectedSensitivity.redDot}\n2X Scope: ${selectedSensitivity.scope2x}\n4X Scope: ${selectedSensitivity.scope4x}\nSniper Scope: ${selectedSensitivity.sniperScope}\nFree Look: ${selectedSensitivity.freeLook}`)}>{lang==="ar"?"نسخ إعدادات الحساسية":"Copy sensitivity settings"}</button></div>
               </section><p className="detail-note">{selectedDeviceRecord.notes}</p><div className="device-sources"><b>{lang==="ar"?"مصادر الصور والمواصفات":"IMAGE & SPECIFICATION SOURCES"}</b>{deviceImageSources[selectedDeviceRecord.id]&&<a href={deviceImageSources[selectedDeviceRecord.id]} target="_blank" rel="noreferrer">{lang==="ar"?"مصدر صورة المنتج":"Product image source"}</a>}{selectedDeviceRecord.sources.map((source,index)=><a key={source.url+"-"+index} href={source.url} target="_blank" rel="noreferrer">{source.type==="official"?"Official source":"Secondary source"} · {source.fields.join(", ")}</a>)}</div></div>}
         </div>}
         <div className="device-footnote"><ShieldCheck size={16}/>{lang==="ar"?`الكتالوج يحتوي على ${devices.length} موديلًا. أضفنا صورًا مطابقة لمجموعة من الموديلات، وبقية الأجهزة تحمل علامة «الصورة قيد الإضافة» بدل عرض صورة هاتف غير صحيح.`:`${devices.length} models are catalogued. Model-specific product photos are currently available for a subset; remaining models are clearly marked PHOTO PENDING rather than showing an incorrect phone image.`}</div>
