@@ -53,3 +53,20 @@ footer{max-width:1200px;margin:auto;padding:28px 5%;display:flex;align-items:cen
 .opx-reset-profile:hover { background:rgba(255,255,255,.07); }
 .opx-copy-profile { flex:1; }
 @media (max-width:560px) { .opx-editor-actions > button { width:100%; } }
+
+
+/* OPTIX OPX — control layout configuration */
+.opx-control-panel { margin:16px 0; padding:18px; border:1px solid var(--line,rgba(255,255,255,.12)); border-radius:14px; background:rgba(255,255,255,.025); }
+.opx-control-heading { display:flex; flex-direction:column; gap:5px; margin-bottom:14px; }
+.opx-control-heading small { opacity:.62; font-size:12px; }
+.opx-finger-options { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.opx-finger-option { display:flex; align-items:center; justify-content:center; gap:9px; min-height:54px; border:1px solid var(--line,rgba(255,255,255,.14)); border-radius:10px; color:inherit; background:transparent; cursor:pointer; font:inherit; transition:border-color .18s,background .18s; }
+.opx-finger-option b { font-size:22px; }
+.opx-finger-option span { font-size:10px; letter-spacing:.08em; opacity:.65; }
+.opx-finger-option.active { border-color:var(--accent,#aebdca); background:rgba(255,255,255,.09); box-shadow:inset 0 0 0 1px rgba(255,255,255,.08); }
+.opx-fire-size { margin-top:18px; }
+.opx-fire-size > div:first-child { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:10px; }
+.opx-fire-size label { font-size:12px; font-weight:600; letter-spacing:.04em; }
+.opx-fire-size > div:first-child b { font-variant-numeric:tabular-nums; }
+.opx-fire-size input[type="range"] { display:block; width:100%; accent-color:var(--accent,#aebdca); cursor:pointer; }
+@media(max-width:560px) { .opx-control-panel { padding:14px; } .opx-finger-options { gap:7px; } .opx-finger-option { flex-direction:column; gap:2px; } }
