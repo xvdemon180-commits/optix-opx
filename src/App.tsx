@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { devices } from "./data/devices";
 import { buildSensitivityProfile, sensitivityProfiles, type SensitivityProfileId, type SensitivityValues } from "./data/sensitivity";
-import { ArrowUpLeft, ArrowRight, Backpack, ChevronDown, Compass, Crosshair, Footprints, Gamepad2, Gauge, Hand, Heart, Map, Menu, MessageCircle, Moon, PersonStanding, Search, Settings, ShieldCheck, Smartphone, Target, Users, X, Zap } from "lucide-react";
+import { ArrowUpLeft, ArrowRight, Backpack, ChevronDown, Crosshair, Footprints, Gamepad2, Gauge, Hand, Heart, Map, Menu, MessageCircle, Moon, PersonStanding, Search, Settings, ShieldCheck, Smartphone, Target, Users, X, Zap } from "lucide-react";
 
 type Lang = "ar" | "en";
 type Game = "ff" | "ffmax";
@@ -151,14 +151,9 @@ export default function App() {
                 </div>
                 <div className="opx-profile-grid">{sensitivityProfiles.map(profile=><button key={profile.id} className={`opx-profile-button ${selectedProfile===profile.id?"active":""}`} onClick={()=>{setSelectedProfile(profile.id);setCustomSensitivity({});}}><b>{lang==="ar"?profile.name:profile.nameEn}</b><small>{lang==="ar"?profile.description:profile.descriptionEn}</small></button>)}</div>
                 <div className="opx-control-panel">
-                   <div className="opx-control-heading"><b>{lang==="ar"?"تخصيص أزرار التحكم":"CONTROL LAYOUT"}</b><small>{lang==="ar"?"اختر توزيع أصابعك وحجم زر الإطلاق":"Choose your finger layout and fire button size"}</small></div>
+                   <div className="opx-control-heading"><b>{lang==="ar"?"تخصيص أزرار التحكم":"CONTROL LAYOUT"}</b><small>{lang==="ar"?"اختر توزيع الأصابع، ثم خصّص كل عنصر من المحرر أدناه":"Choose your finger layout, then customize each element in the editor below"}</small></div>
                    <div className="opx-finger-options">
                      {([2,3,4] as const).map(count=><button type="button" key={count} className={`opx-finger-option ${fingerLayout===count?"active":""}`} aria-pressed={fingerLayout===count} onClick={()=>setFingerLayout(count)}><b>{count}</b><span>{lang==="ar"?"أصابع":"FINGERS"}</span></button>)}
-                   </div>
-                   <div className="opx-fire-size">
-                     <div><label htmlFor="opx-fire-size">{lang==="ar"?"حجم زر الإطلاق":"FIRE BUTTON SIZE"}</label><b>{fireButtonSize}%</b></div>
-                     <input id="opx-fire-size" type="range" min="20" max="100" step="1" value={fireButtonSize} onChange={e=>setFireButtonSize(Number(e.target.value))}/>
-                     <div className="opx-editor-scale"><small>20%</small><small>100%</small></div>
                    </div>
                  </div>
                  <div className="opx-hud-editor">
