@@ -44,16 +44,16 @@
         const detail = event.message || event.filename || "Resource or script loading error";
         window.setTimeout(() => {
           const root = document.getElementById("root");
-          if (!root || !root.innerText.trim()) report("خطأ في تحميل أو تشغيل الموقع", detail);
+          if (!root?.hasAttribute("data-opx-ready")) report("خطأ في تحميل أو تشغيل الموقع", detail);
         }, 250);
       }, true);
       window.addEventListener("unhandledrejection", event => {
         const root = document.getElementById("root");
-        if (!root || !root.innerText.trim()) report("تعذر إكمال تشغيل الموقع", event.reason?.stack || event.reason?.message || event.reason);
+        if (!root?.hasAttribute("data-opx-ready")) report("تعذر إكمال تشغيل الموقع", event.reason?.stack || event.reason?.message || event.reason);
       });
       window.setTimeout(() => {
         const root = document.getElementById("root");
-        if (!root || !root.innerText.trim()) report("واجهة الموقع لم تظهر", "مرّت 8 ثوانٍ دون محتوى مرئي من React. هذا التشخيص لا يغيّر ملفات التطبيق؛ يعرض فقط سبب الفشل إن توفر.");
+        if (!root?.hasAttribute("data-opx-ready")) report("واجهة الموقع لم تظهر", "مرّت 8 ثوانٍ دون تأكيد تشغيل React. ملف JavaScript قد لا يكون قد حُمّل أو تعذّر تنفيذه. افتح أدوات المطور Console لمعرفة الخطأ.");
       }, 8000);
     })();
   </script>
