@@ -15,33 +15,45 @@
   <div id="root"></div>
   <script>
     (() => {
-      const showBootError = (title, detail) => {
-        const root = document.getElementById("root");
-        if (!root || root.dataset.opxReady === "true" || root.hasChildNodes()) return;
-        const panel = document.createElement("main");
-        panel.style.cssText = "min-height:100vh;background:#080b12;color:#edf1f8;padding:40px 22px;font:16px Arial;direction:rtl";
-        const card = document.createElement("section");
-        card.style.cssText = "max-width:720px;margin:8vh auto;padding:28px;border:1px solid #344154;border-radius:18px;background:#101722";
+      let reported = false;
+      const report = (title, detail) => {
+        if (reported || document.getElementById("opx-runtime-diagnostic")) return;
+        reported = true;
+        const panel = document.createElement("section");
+        panel.id = "opx-runtime-diagnostic";
+        panel.dir = "rtl";
+        panel.style.cssText = "position:fixed;z-index:2147483647;inset:0;overflow:auto;box-sizing:border-box;padding:28px 18px;background:#080b12;color:#edf1f8;font:15px/1.7 Arial,sans-serif";
+        const card = document.createElement("div");
+        card.style.cssText = "max-width:760px;margin:7vh auto;padding:26px;border:1px solid #40516a;border-radius:16px;background:#111a27";
         const heading = document.createElement("h1");
         heading.textContent = title;
-        const message = document.createElement("p");
-        message.textContent = "تعذر تشغيل واجهة OPTIX OPX. تفاصيل التشخيص:";
+        const body = document.createElement("p");
+        body.textContent = "تم تحميل صفحة الموقع، لكن واجهة OPTIX OPX لم تعرض محتواها. هذه معلومات تساعدنا في تحديد سبب المشكلة:";
         const pre = document.createElement("pre");
-        pre.style.cssText = "white-space:pre-wrap;overflow-wrap:anywhere;color:#ffcf9b;background:#080b12;padding:16px;border-radius:10px";
-        pre.textContent = String(detail || "لم يصل التطبيق إلى مرحلة التشغيل.");
+        pre.style.cssText = "white-space:pre-wrap;overflow-wrap:anywhere;color:#ffd09c;background:#080b12;padding:14px;border-radius:9px;font:12px/1.6 monospace";
+        pre.textContent = String(detail || "لم يظهر أي محتوى من React خلال 8 ثوانٍ. قد يكون ملف JavaScript لم يُحمّل أو توقف أثناء التهيئة.");
         const reload = document.createElement("button");
         reload.textContent = "إعادة تحميل الموقع";
-        reload.style.cssText = "padding:12px 18px;border:0;border-radius:9px;background:#9bc8ff;color:#08111e;font-weight:700";
+        reload.style.cssText = "padding:12px 18px;border:0;border-radius:8px;background:#9bc8ff;color:#08111e;font-weight:700;cursor:pointer";
         reload.onclick = () => location.reload();
-        card.append(heading, message, pre, reload);
+        card.append(heading, body, pre, reload);
         panel.append(card);
-        root.append(panel);
+        document.body.append(panel);
       };
-      window.addEventListener("error", event => showBootError("حدث خطأ أثناء تحميل الموقع", event.message || event.filename || "Unknown script error"));
-      window.addEventListener("unhandledrejection", event => showBootError("تعذر إكمال تشغيل الموقع", event.reason?.stack || event.reason?.message || event.reason));
+      window.addEventListener("error", event => {
+        const detail = event.message || event.filename || "Resource or script loading error";
+        window.setTimeout(() => {
+          const root = document.getElementById("root");
+          if (!root || !root.innerText.trim()) report("خطأ في تحميل أو تشغيل الموقع", detail);
+        }, 250);
+      }, true);
+      window.addEventListener("unhandledrejection", event => {
+        const root = document.getElementById("root");
+        if (!root || !root.innerText.trim()) report("تعذر إكمال تشغيل الموقع", event.reason?.stack || event.reason?.message || event.reason);
+      });
       window.setTimeout(() => {
         const root = document.getElementById("root");
-        if (root && !root.hasChildNodes()) showBootError("واجهة الموقع لم تبدأ", "لم يتم تحميل React داخل الصفحة خلال 8 ثوانٍ. تحقق من تحميل ملفات JavaScript ومسار GitHub Pages.");
+        if (!root || !root.innerText.trim()) report("واجهة الموقع لم تظهر", "مرّت 8 ثوانٍ دون محتوى مرئي من React. هذا التشخيص لا يغيّر ملفات التطبيق؛ يعرض فقط سبب الفشل إن توفر.");
       }, 8000);
     })();
   </script>
