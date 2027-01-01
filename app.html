@@ -41,7 +41,7 @@
         document.body.append(panel);
       };
       window.addEventListener("error", event => {
-        const detail = event.message || event.filename || "Resource or script loading error";
+        const target = event.target;\n        const resource = target && (target.src || target.href);\n        const detail = event.message || event.filename || (resource ? `${target.tagName || "RESOURCE"} failed: ${resource}` : `Resource or script loading error; event=${event.type}; target=${target?.tagName || "unknown"}`);
         window.setTimeout(() => {
           const root = document.getElementById("root");
           if (!root?.hasAttribute("data-opx-ready")) report("خطأ في تحميل أو تشغيل الموقع", detail);
